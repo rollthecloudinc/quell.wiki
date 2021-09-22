@@ -47,3 +47,5 @@ Now with the rules set up on the panes visibility of panes is dynamic triggered 
 ## Final Page
 
 The initial rendering of this page is below. Notice how only the clickable asset to reveal the hidden pane(s) is displayed at first. This is because the initial state of "hhhhh" displayPane is "n". The only pane that matches that rule is this very first pane.
+
+![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/index.png)
