@@ -14,4 +14,8 @@ The "hhhhhh" context uses the "State" context plugin. The state context plugin p
 
 ## Content
 
-The page has 3 panes. Each pane is a snippet. A snippet provides a textarea for HTML or Markdown. Custom JavaScript can also be used alongside the snippet.
+The page has 3 panes. Each pane is a snippet. A snippet provides a textarea for HTML or Markdown. Custom JavaScript can also be used alongside the snippet. 
+
+The first snippet provides HTML for a paragraph that when clicked uses the the bridge to change the "hhhhh" state value for property displayPane to "y".
+
+![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/snippet_click_reveal.png)
