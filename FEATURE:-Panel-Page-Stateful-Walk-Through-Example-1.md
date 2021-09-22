@@ -12,10 +12,6 @@ The "hhhhhh" context uses the "State" context plugin. The state context plugin p
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/state_context.png)
 
-# Redux
-
-Context states are stored in the NgRx store using the data module. The actual name of entity in the store "GlobalState". The store is foundation that makes everything above possible. Contexts wrap around store changes to trigger repainting of page components that use a changed context.
-
 ## Content
 
 The page has 3 panes. Each pane is a snippet. A snippet provides a textarea for HTML or Markdown. Custom JavaScript can also be used alongside the snippet. 
@@ -67,3 +63,7 @@ When the paragraph is clicked the other content is displayed instead.
 When the paragraph is clicked again the initial rendering is restored.
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/page_index.png)
+
+# Redux
+
+Context states are stored in the NgRx store using the data module. The actual name of entity in the store "GlobalState". The store is foundation that makes everything above possible. Contexts wrap around store changes to trigger repainting of page components that use a changed context.
