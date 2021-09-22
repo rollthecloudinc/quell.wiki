@@ -74,7 +74,7 @@ Context states are stored in the NgRx store using the data module. The actual na
 
 The API bridge is its own topic. In a nutshell though the API bridge allows developers to expose methods to the outside world that evaluate within the Angular context. Therefore, users can write plain javascript to interact with Angular application. This interaction is limited to API methods exposed on the bridge. The Bridge itself is plugin based and fully extensible without hacking at existing code.
 
-Below is an example of how the bridge is extended inside the state module to allow writes.
+Below is an example of how the bridge is extended inside the state module to allow writes. Bridge Builder is the plugin type that used to extend the bridge with functionality. The build() function contains the logic to extend the bridge via standard JavaScript prototype chain.
 
 ```typescript
 export const stateBridgeFactory = (es: EntityServices, attributeSerializer: AttributeSerializerService) => {
