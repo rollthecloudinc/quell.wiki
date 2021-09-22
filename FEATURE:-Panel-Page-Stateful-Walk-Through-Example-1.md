@@ -41,3 +41,7 @@ Using rules on the first pane when the "hhhhh" state displayPane value equals "n
 The panes that follow use an inverse rule to control their visibility.
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/rule_y.png)
+
+Now with the rules set up on the panes visibility of panes is dynamic triggered through changes in the "hhhhh" state context.
+
+## Final Page
