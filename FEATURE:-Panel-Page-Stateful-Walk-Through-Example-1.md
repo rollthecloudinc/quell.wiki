@@ -19,3 +19,8 @@ The page has 3 panes. Each pane is a snippet. A snippet provides a textarea for 
 The first snippet provides HTML for a paragraph that when clicked uses the the bridge to change the "hhhhh" state value for property displayPane to "y".
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/snippet_click_reveal.png)
+
+The second pane provides similar markup but changes the "hhhhh" state back to the default "n" displayPane value. The last pane is a simple piece of content that will be revealed and hidden.
+
+![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/snippet_click_hide.png)
+![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/snippet_dynamic.png)
