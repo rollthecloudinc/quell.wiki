@@ -105,4 +105,12 @@ The bridge is the back bone of communication between internal and external scrip
 
 # Caveats
 
+Snippet content MUST currently include a token for the context being used as part of a pane rule.
+
+```html
+<span style="display: none;">[hhhhh.displayPane]</span>
+```
+
+This is necessary so that the discovery mechanism for contexts knows that the context is being used by the pane. Otherwise the context change detection cycle will not trigger. The cause of this is a gap in the context discovery logic for a panel. A gap that currently omits parsing rules for contexts that are used within panes for a panel.
+
 # Enhancements
