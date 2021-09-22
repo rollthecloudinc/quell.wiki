@@ -46,19 +46,19 @@ Now with the rules set up on the panes visibility of panes is dynamic triggered 
 
 # Page Render
 
-## hhhhh.displayPane = n
+### isplayPane == n
 
 The initial rendering of this page is below. Notice how only the clickable asset to reveal the hidden pane(s) is displayed at first. This is because the initial state of "hhhhh" displayPane is "n". The only pane that matches that rule is this very first pane.
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/page_index.png)
 
-## hhhhh.displayPane = y
+### displayPane == y
 
 When the paragraph is clicked the other content is displayed instead.
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/page_revealed.png)
 
-## hhhhh.displayPane = n
+### displayPane == n
 
 When the paragraph is clicked again the initial rendering is restored.
 
