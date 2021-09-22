@@ -27,3 +27,7 @@ The second pane provides similar markup but changes the "hhhhh" state back to th
 The last pane is a simple piece of content that will be revealed and hidden.
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/snippet_dynamic.png)
+
+Without anything more this page would just display all three panes. 
+
+## Rules
