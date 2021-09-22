@@ -45,3 +45,5 @@ The panes that follow use an inverse rule to control their visibility.
 Now with the rules set up on the panes visibility of panes is dynamic triggered through changes in the "hhhhh" state context.
 
 ## Final Page
+
+The initial rendering of this page is below. Notice how only the clickable asset to reveal the hidden pane(s) is displayed at first. This is because the initial state of "hhhhh" displayPane is "n". The only pane that matches that rule is this very first pane.
