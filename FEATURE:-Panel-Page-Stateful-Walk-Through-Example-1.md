@@ -67,3 +67,5 @@ When the paragraph is clicked again the initial rendering is restored.
 # Redux
 
 Context states are stored in the NgRx store using the data module. The actual name of entity in the store "GlobalState". The store is foundation that makes everything above possible. Contexts wrap around store changes to trigger repainting of page components that use a changed context.
+
+![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/redux.png)
