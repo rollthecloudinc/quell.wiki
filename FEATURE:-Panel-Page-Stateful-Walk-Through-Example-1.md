@@ -69,3 +69,7 @@ When the paragraph is clicked again the initial rendering is restored.
 Context states are stored in the NgRx store using the data module. The actual name of entity in the store "GlobalState". The store is foundation that makes everything above possible. Contexts wrap around store changes to trigger repainting of page components that use a changed context.
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/redux.png)
+
+# Bridge
+
+The API bridge is its own topic. In a nutshell though the API bridge allows developers to expose methods to the outside world that evaluate within the Angular context. Therefore, users can write plain javascript to interact with Angular application. This interaction is limited to API methods exposed on the bridge. The Bridge itself is plugin based and fully extensible without hacking at existing code.
