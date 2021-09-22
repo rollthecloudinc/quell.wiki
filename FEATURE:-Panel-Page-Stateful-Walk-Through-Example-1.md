@@ -8,6 +8,6 @@ New context "hhhhhh" has been added.
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/contexts_menu.png)
 
-The "hhhhhh" context uses the "State" context plugin. The state context plugin provides an input for users to specify using json a data object with default values.
+The "hhhhhh" context uses the "State" context plugin. The state context plugin provides a text area for json. The json used here will act as the default state for the named context.
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/state_context.png)
