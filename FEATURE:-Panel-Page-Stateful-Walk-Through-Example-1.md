@@ -37,3 +37,7 @@ Rules can be added to panes to control their visibility. All contexts of a page 
 Using rules on the first pane when the "hhhhh" state displayPane value equals "n" the pane is displayed. Otherwise the pane is hidden.
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/rule_n.png)
+
+The panes that follow use an inverse rule to control their visibility.
+
+![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/rule_y.png)
