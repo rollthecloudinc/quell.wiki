@@ -53,3 +53,7 @@ The initial rendering of this page is below. Notice how only the clickable asset
 When the paragraph is clicked the other content is displayed instead.
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/page_revealed.png)
+
+When the paragraph is clicked again the initial rendering is restored.
+
+![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/page_index.png)
