@@ -1,3 +1,5 @@
 Demonstrates usage of panel page global state integration via contexts system. Also provides example of using bridge API to communicate with angular application via external JavaScript. The end result is a panel page with a link to reveal and hide content. This is meant to be a simple example that demonstrates using state and bridge. Other more complex examples to follow could be using these capabilities to temporarily display a pane while content is loading in another one. Once deployed to prod images will also have links to live page to try out for ones self.
 
+# Panel Page Manager
+
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/contexts_menu.png)
