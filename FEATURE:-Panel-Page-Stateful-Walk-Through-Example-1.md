@@ -100,3 +100,5 @@ export const stateBridgeFactory = (es: EntityServices, attributeSerializer: Attr
   }); 
 };
 ```
+
+The bridge is the back bone of communication between internal and external scripts. External scripts are anything NOT included as part of the Angular build but added at runtime instead.
