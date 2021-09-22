@@ -73,3 +73,30 @@ Context states are stored in the NgRx store using the data module. The actual na
 # Bridge
 
 The API bridge is its own topic. In a nutshell though the API bridge allows developers to expose methods to the outside world that evaluate within the Angular context. Therefore, users can write plain javascript to interact with Angular application. This interaction is limited to API methods exposed on the bridge. The Bridge itself is plugin based and fully extensible without hacking at existing code.
+
+Below is an example of how the bridge is extended inside the state module to allow writes.
+
+```typescript
+export const stateBridgeFactory = (es: EntityServices, attributeSerializer: AttributeSerializerService) => {
+  return new BridgeBuilderPlugin<string>({
+    id: 'state',
+    title: 'State',
+    build: () => {
+      PublicApiBridgeService.prototype['writeState'] = (gs: GlobalState): Promise<GlobalState> => {
+        return new Promise(res => {
+          const svc = es.getEntityCollectionService('GlobalState');
+          /*svc.getByKey(f.id).pipe(
+            // catchError(() => of(new GlobalState({ id: f.id, value: attributeSerializer.serialize(f.state, 'root') }))),
+            switchMap(state => svc.upsert(new GlobalState({ id: f.id, value: attributeSerializer.serialize(f.state, 'root') })))
+          ).subscribe(state => {
+            res(state);
+          });*/
+          svc.upsert(new GlobalState({ id: gs.id, value: attributeSerializer.serialize(gs.value, 'root') })).pipe(
+            tap(state => res(state))
+          ).subscribe();
+        });
+      }
+    }
+  }); 
+};
+```
