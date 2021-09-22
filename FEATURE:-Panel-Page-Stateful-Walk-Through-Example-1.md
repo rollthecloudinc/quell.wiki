@@ -2,6 +2,9 @@ Demonstrates usage of panel page global state integration via contexts system. A
 
 # Page Builder
 
-## Context Menu
+## Contexts
 
 ![](https://smeskey-github-prod.s3.us-east-1.amazonaws.com/projects/druid/github/pp_state_walkthrough_example1/contexts_menu.png)
+
+### Explaination
+New context 
