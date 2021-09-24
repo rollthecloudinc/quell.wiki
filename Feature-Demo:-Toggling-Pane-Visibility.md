@@ -121,3 +121,7 @@ Snippet content MUST currently include a token for the context being used as par
 This is necessary so that the discovery mechanism for contexts knows that the context is being used by the pane. Otherwise the context change detection cycle will not trigger. The cause of this is a gap in the context discovery logic for a panel. A gap that currently omits parsing rules for contexts that are used within panes for a panel.
 
 # Enhancements
+
+### Content pane states.
+
+Content plugins will have state hoisted into the the scope of the containing pane. Users will be able to manipulate this state via a bridge method similar to how the state context. An example use case of this is providing asset loading progress for the media content pane. The media pane would expose state is manipulated within in the renderer so that users can create rules for for this state like hiding another pane with a throbber.
