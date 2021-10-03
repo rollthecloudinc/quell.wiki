@@ -1,1 +1,1 @@
-addwe
+Provide definition of terminology used throughout project context.
