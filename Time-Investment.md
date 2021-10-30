@@ -9,3 +9,9 @@ List of features and priorities internal use only.
 * !Kendo Grid and/or components integration - This is only an idea. Not planned.
 * !AgGrid – This is only an idea. Not planned.
 * Material Pagination integration into existing table solution using multiple content bindings approach. This is somewhat needed to allow data tables to be created that can be navigated using pagination without someone building their own pagination using links and a snippet.
+
+## Cleanup and Refactor
+
+* Factor snippet out of pages. It is currently its own module but needs to be completely decoupled from pages module.
+* Remove slice content plugin from pages module. The slice content plugin is no longer necessary. The data source content plugin provides the same feature set as slice and much more.
+* Factor panels content plugin out of pages. The plugin and handler lives in panels module. So I think the code in pages isn't even used but need to verify.
