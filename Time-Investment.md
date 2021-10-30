@@ -34,3 +34,11 @@ This can change but these are some of the ones that have been planned. There can
 * Tour of Heros
 * Product Page
 * Data Table
+
+I think I want three primary examples on the root readme.
+
+* Marvel character browser
+* Form building - formly kithen sink
+* Tour of Heros
+
+These three demos are more than enough to demonstrate the platforms current capabilities.
