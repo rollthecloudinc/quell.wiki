@@ -28,7 +28,7 @@ List of features and priorities internal use only.
 
 ## Publish Demos
 
-This can change but these are some of the ones that have been planned.
+This can change but these are some of the ones that have been planned. There can also be recipes that go over building reusable lower level features like forms, data tables, and achieving specific goals with certain features like states.
 
 * Marvel Character Browser
 * Tour of Heros
