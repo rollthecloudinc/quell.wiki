@@ -65,3 +65,5 @@ Panel page variants - extend panel pages inheriting existing content of parent p
 Create export of panel pages that can be ingested into test environment and ran through cyprus to validate functionality. Low level features will be represented as panel pages, exported and go through cyprus to test for regressions to intended functionality including visual presentation.
 
 Automate unit tests for models using mocking library probably.
+
+Establish pattern to test plugins.
