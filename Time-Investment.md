@@ -28,6 +28,8 @@ List of features and priorities internal use only.
 
 ## Publish Demos
 
+This can change but these are some of the ones that have been planned.
+
 * Marvel Character Browser
 * Tour of Heros
 * Product Page
