@@ -4,7 +4,7 @@ List of features and priorities internal use only.
 
 * Read and write to idb instead of remote APIs. This is nearly complete. Need to implement query for keyval crud adaptor. Once that is done register data service for panelpagelist using crud data service with idb so panel page discovery queries read from idb instead of remote elastic API abstracted by verti-go.
 * Implement caching and multi-request blocking for data service queries so that panel pages render with content properly when using ssr.
-* Dynamic entity metadata configurations. This could be done in the short term using factories for things that require persistence. Inside the environment config there could be a property to use a specific data service. Could also add conditions/rules to crud adaptors. I kind of like that. Adding rules to crud adaptor configurations sounds fun.
+* Dynamic entity metadata configurations. This could be done in the short term using factories for things that require persistence. Inside the environment config there could be a property to use a specific data service. Could also add conditions/rules to crud adaptors. I kind of like that. Adding rules to crud adaptor configurations sounds fun. A json engine rule could be optionally included as part of an adaptor metadat configuration to determine whether the adaptor is applied or not. That would open the door to other possibilities as well.
 
 ## Content Plugins
 
