@@ -21,3 +21,7 @@ List of features and priorities internal use only.
 
 * AWS InMemory crud adaptor - persistence to managed redis.
 * AWS Open Search crud adaptor - persistence to managed open search
+
+# Maps
+
+* Integrate AWS location into platform. Probably using a style plugin.
