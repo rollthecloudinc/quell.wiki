@@ -1,11 +1,11 @@
-## Builders
+## Builder
 
 create pages and forms
 
-## Designers
+## Designer
 
 style pages and work with builders to achieve business goals in pages.
 
-## editors
+## Editor
 
 create content and use forms to submit content but don't necessarily know how to translate business goals to panel page.
