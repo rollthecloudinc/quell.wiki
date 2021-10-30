@@ -25,3 +25,10 @@ List of features and priorities internal use only.
 # Maps
 
 * Integrate AWS location into platform. Probably using a style plugin.
+
+# Publish Demos
+
+* Marvel Character Browser
+* Tour of Heros
+* Product Page
+* Data Table
