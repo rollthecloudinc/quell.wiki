@@ -43,6 +43,6 @@ I think I want three primary examples on the root readme.
 
 These three demos are more than enough to demonstrate the platforms current capabilities.
 
-Inline CSS Editing
+## Inline CSS Editing
 
 Changes to CSS using browser dev tools automatically save to page css. So instead of needing to create custom stylesheets an upload them to s3 or whatever. Instead css that is added in edit mode could just be automatically published somehow. This would be a really neat and time saving feature.
