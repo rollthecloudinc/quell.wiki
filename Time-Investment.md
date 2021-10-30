@@ -22,11 +22,11 @@ List of features and priorities internal use only.
 * AWS InMemory crud adaptor - persistence to managed redis.
 * AWS Open Search crud adaptor - persistence to managed open search
 
-# Maps
+## Maps
 
 * Integrate AWS location into platform. Probably using a style plugin.
 
-# Publish Demos
+## Publish Demos
 
 * Marvel Character Browser
 * Tour of Heros
