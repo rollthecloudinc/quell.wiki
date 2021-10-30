@@ -16,3 +16,8 @@ List of features and priorities internal use only.
 * Remove slice content plugin from pages module. The slice content plugin is no longer necessary. The data source content plugin provides the same feature set as slice and much more.
 * Factor panels content plugin out of pages. The plugin and handler lives in panels module. So I think the code in pages isn't even used but need to verify.
 * Remove rest from pages module. Several demo pages rely on rest. Need to determine migration strategy It might just be recreating those pages using data sources and calling it the day. So the demo pages that need to be recreated using rest need to be identified and rebuilt. Once that is done probably can just remove rest since rest is part of data source now.
+
+## Crud Capabilities
+
+* AWS InMemory crud adaptor - persistence to managed redis.
+* AWS Open Search crud adaptor - persistence to managed open search
