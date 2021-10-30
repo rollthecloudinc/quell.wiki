@@ -1,3 +1,7 @@
+## Developer
+
+Programs new functionality within constraints of platform such as; adding new plugin definitions but not necessarily defining plugins.
+
 ## Builder
 
 create pages and forms
