@@ -59,3 +59,7 @@ Implicit solutions for logging, monitoring, and reporting metrics for editor and
 ## Panel Page Low Level Capabilities
 
 Panel page variants - extend panel pages inheriting existing content of parent page. Allow parent page to lock content or place restrictions on content that can be edited on page or child pages. This could be based on contexts like user info perhaps.
+
+## Testing
+
+Create export of panel pages that can be ingested into test environment and ran through cyprus to validate functionality. Low level features will be represented as panel pages, exported and go through cyprus to test for regressions to intended functionality including visual presentation.
