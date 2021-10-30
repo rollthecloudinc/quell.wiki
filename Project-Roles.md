@@ -4,7 +4,7 @@ Oversees all core programmatic changes to platform. Works with developers, build
 
 ## Developer
 
-Programs new functionality within constraints of platform such as; adding new plugin definitions but not necessarily defining plugins.
+Programs new functionality within constraints of platform such as; adding new plugin definitions but not necessarily defining plugins. Developers introducing new plugin definitions must work with Architect and get sign-off. Otherwise new plugin definitions are restricted and developers must work in constraints of platform.
 
 ## Builder
 
