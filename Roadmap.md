@@ -55,3 +55,7 @@ Changes to CSS using browser dev tools automatically save to page css. So instea
 ## Logging, Monitoring, and Metrics
 
 Implicit solutions for logging, monitoring, and reporting metrics for editor and pages.
+
+Panel Page Low Level Capabilities
+
+* Panel page variants - extend panel pages inheriting existing content of parent page. Allow parent page to lock content or place restrictions on content that can be edited on page or child pages. This could be based on contexts like user info perhaps.
