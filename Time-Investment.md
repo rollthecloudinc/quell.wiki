@@ -4,8 +4,8 @@ List of features and priorities internal use only.
 
 * Charts – Easily add all kinds of charts to pages using datasources. Probably Ngx Charts
 * carousel – probably going to use owl carousel unless more appropriate options comes around or is discovered.
-* formly repeating sections
-* ngx data grid
+* formly repeating sections - nesting entities can currently be achieved using data sources but it is a little slow and convoluted. Also requires custom JS to handle some of the behavior for managing the nested collection. Example being developed and pending for publish.
+* ngx data grid - tables can be created using multiple approaches but they all require a bit of custom code like css to achieve. Also they can become slow also limited in features. Makes sense to provide actual data grid option. This is not a high priority though at the moment.
 * !Kendo Grid and/or components integration
 * !AgGrid
 * Material Pagination integration into existing table solution using multiple content bindings approach.
