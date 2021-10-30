@@ -1,3 +1,7 @@
+## Architect
+
+Oversees all core programmatic changes to platform. Works with developers, builders, and designers to extend core capabilities possibly by introducing new plugins for developers to implement.
+
 ## Developer
 
 Programs new functionality within constraints of platform such as; adding new plugin definitions but not necessarily defining plugins.
