@@ -8,6 +8,8 @@ List of features and priorities internal use only.
 
 Instead of using rules for crud plugins offline boolean will be added to environment config. The offline flag will determine whether entities in the platform use idb for storage. This will be achieved by simply changing the metadata configuration based on whether offline mode is enabled.
 
+The few last critical pieces to add is operation filters on crud adaptors meta data. This will make it possible to use one adaptor and another for persistence without needing to create a custom data service. Also need to allow content merges. It would be nice to query data from multiple stores like s3 and idb but have entities in idb override those from s3. I don't think that will be difficult to achieve.
+
 ## Content Plugins
 
 * Charts – Easily add all kinds of charts to pages using datasources. Probably Ngx Charts
