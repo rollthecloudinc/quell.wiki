@@ -6,6 +6,8 @@ List of features and priorities internal use only.
 * Implement caching and multi-request blocking for data service queries so that panel pages render with content properly when using ssr.
 * Dynamic entity metadata configurations. This could be done in the short term using factories for things that require persistence. Inside the environment config there could be a property to use a specific data service. Could also add conditions/rules to crud adaptors. I kind of like that. Adding rules to crud adaptor configurations sounds fun. A json engine rule could be optionally included as part of an adaptor metadat configuration to determine whether the adaptor is applied or not. That would open the door to other possibilities as well.
 
+Instead of using rules for crud plugins offline boolean will be added to environment config. The offline flag will determine whether entities in the platform use idb for storage. This will be achieved by simply changing the metadata configuration based on whether offline mode is enabled.
+
 ## Content Plugins
 
 * Charts – Easily add all kinds of charts to pages using datasources. Probably Ngx Charts
