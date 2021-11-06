@@ -1,8 +1,6 @@
-codename: Sparkle
-
 ## Summary
 
-The metrics framework within the platform will be built using a combination of recent technologies.
+Sparkle is the metrics framework within the platform.
 
 ## Technologies:
 * AWS Neptune | https://docs.aws.amazon.com/neptune/latest/userguide/intro.html
