@@ -230,6 +230,7 @@ How to implement all this in Angular is still an unknown.
 * That can than be swapped out from gun to s3 to optional load to neptune.
 * GUN will provide the consistent interface to be able to "easily" change the implementation.
 
+
 * visitor BEGIN session
   * WITH browser
     * ENTERING panelpage[guid=a;version=1]
