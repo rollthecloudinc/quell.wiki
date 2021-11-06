@@ -46,6 +46,9 @@ The question remains of how to actually generate the graph client-side. There ar
 ### Info
 ### Error
 ### Warning
+### Visitor
+Represents a unique vistor. Uniqueness will be combination of ip, location info, browser, device for anonymous visits.
+### Session
 
 ## Edge
 
