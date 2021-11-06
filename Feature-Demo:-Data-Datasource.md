@@ -41,3 +41,5 @@ Once successfully saved the panel page is ready to viewed at the path specified 
 
 ![Reveal](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/panels_ds_final_initial_reveal.png)
 #
+
+Each item rendered is much more than just html content. Each item is a living breathing entity that can have further behaviors attached and also maintains state. Those topics are for another time but it's important to understand that each item is an individual component not just static content. This provides a mountain of possibilities all achieved without writing any code.
