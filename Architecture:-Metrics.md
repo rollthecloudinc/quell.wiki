@@ -56,6 +56,20 @@ Represents an individual browsing session where NO HARD REFRESH has occurred. Wh
 Represents NgRx store. I would like to replicate the state of the store as a graph. Also represent physical mutations of the state as part of graph architecture.
 ### Action
 Represents store action. This will include type and payload. The type could be a node label.
+### Browser
+The visitors browser.
+
+* edge:
+  * THROW
+  * SCROLL
+  * CLICK
+  * MOUSEOVER
+  * MOUSEOUT
+* to:
+  * ERROR
+  * ELEMENT
+
+### Element
 
 ## Edge
 
