@@ -1,1 +1,1 @@
-@todo
+Sparkle dashboards is the effort to visualize information collected by sparkle using existing content publishing framework plugins and components like datasources.
