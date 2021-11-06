@@ -11,6 +11,31 @@ The metrics framework within the platform will be built using a combination of r
 * AWS s3 | https://aws.amazon.com/s3/
 * Aura / Neo4j - Free test database hosted on the cloud and gremlin compatible. Also provides visualization tools. Perfect for dev.
 
+## Pathway
+
+Collection of issues that have lead to the decisions contained within this document.
+
+### Requirements
+
+Scratchpad focused primarily on flushing out specific requirements of:
+
+* monitoring
+* logging
+* tracing
+* tracking.
+
+https://github.com/ng-druid/platform/issues/68
+
+### Technology Evaluation + Graph Schema
+
+Scratchpad focused on evaluating graph solutions and initial development of schema.
+
+Evaluates:
+* Aura
+* Neptune
+
+https://github.com/ng-druid/platform/issues/121
+
 ## Infrastructure
 
 ### Neptune + s3
