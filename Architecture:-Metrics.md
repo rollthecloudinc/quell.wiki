@@ -116,10 +116,12 @@ input
             * RENDERING panelpage[guid=q;version=1]
               * RENDERING panel[guid=d;version=1]
                 * RENDERING pane[guid=v;version=3]
+                  * RENDERED ..
+                  * FOCUS
+                  * CLICK input
+                    * TYPE text[value=hello]
                 * RENDERED ..
                 * FOCUS ..
-                * CLICK input
-                  * TYPE text[value=hello]
               * RENDERED ..
               * FOCUS ..
             * RENDERED ..
