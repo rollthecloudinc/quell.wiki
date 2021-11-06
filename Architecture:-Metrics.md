@@ -64,7 +64,7 @@ Module that will provide crud adaptor for gremlin initially with http connection
 GOBble = consume | LIN = gremLIN | combined for Goblin - makes sense to me.
 
 Alternative naming:
-* bonehead
+* bonehead - gremlins are responsible for bonehead play.
 
 
 ## Vertex
