@@ -42,7 +42,9 @@ The question remains of how to actually generate the graph client-side. There ar
   * PanelPage
 
 ### Pane
+Represents a pane inside a panel. Panes can have various global and plugin specific interactions that convert to edges.
 ### Panel
+Represents a pane inside a panel. Panels can have various global and plugin specific interactions that convert to edges.
 ### Info
 ### Error
 ### Warning
