@@ -122,6 +122,9 @@ input
                   * VIEW ..
                   * FOCUS input
                     * TYPE text[value=hello]
+                  * RERENDERING pane[guid=v;version=3] - represents rerender?
+                    * RERENDERED ..
+                    * FOCUS
                 * RENDERED ..
                 * VIEW ..
               * RENDERED ..
