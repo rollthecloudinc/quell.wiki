@@ -224,6 +224,8 @@ Things can be rendered but go unviewed. Might be hidden or outside visibility un
 
 input 
 
+How to implement all this in Angular is still an unknown.
+
 * visitor BEGIN session
   * WITH browser
     * ENTERING panelpage[guid=a;version=1]
