@@ -20,4 +20,4 @@ The metrics framework within the platform will be built using a combination of r
 
 The question remains of how to actually generate the graph client-side. There are two possible solutions which are being evaluated for this. The first solution is to queue node creations and once queue reaches a certain threshold build csv file and push to s3. The other option is to  store the graph in memory using **GUN** which offers an entire framework for creating applications using a decentralized database. Research has revealed **GUN** has much to offer and provides a framework to reduce the time / complexity to build adaptors to custom storages. Therefore, it may make sense to invest time creating an integration with gun that be reused for many other purposes as well. This could be the testing ground for not only building serverless applications but decentralized, serverless applications using druid which would be pretty neat. I think it is worth exploring that route for the pure amount of value add extending the platform with de-centralized storage option.
 
-## Graph Schema / Constraints
+## Graph Schema
