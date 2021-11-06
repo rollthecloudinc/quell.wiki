@@ -66,7 +66,7 @@ GOBble = consume | LIN = gremLIN | combined for Goblin - makes sense to me.
 Alternative naming:
 * bonehead - gremlins are responsible for bonehead play.
 
-### ?
+### Flash
 
 Provide flint adaptor for pushing vertex and edge gremlin csv files to s3.
 
