@@ -103,4 +103,4 @@ visitor BEGIN session WITH browser ENTER panelpage
   * .. WITH browser
     * .. ENTER panelpage[guid=a;version=1]
       * .. EXIT panelpage
-        * .. ENTER panelpage[guid=b;version=2]
+    * .. ENTER panelpage[guid=b;version=2]
