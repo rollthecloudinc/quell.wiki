@@ -100,16 +100,18 @@ Initiate a scroll on browser or specific component / panel style like virtual li
 
 visitor BEGIN session WITH browser ENTER panelpage
 
+VIEW might be a little misleading because it only means the content has been placed in the view. The FOCUS edge will be used to tell whether something that has been placed in the view was in focus of the browser.
+
 * visitor BEGIN session
-  * .. WITH browser
-    * .. ENTER panelpage[guid=a;version=1]
-        * .. VIEW panel[guid=a;version=3]
-          * .. VIEW pane[guid=a;version=1]
-        * .. VIEW panel[guid=b;version=4]
-          * .. VIEW pane[guid=a;version=1]
-        * .. VIEW panel[guid=c;version=8]
-          * .. VIEW pane[guid=a;version=1]
-        * .. VIEW panel[guid=d;version=8]
-          * .. VIEW pane[guid=a;version=1]
-      * .. EXIT panelpage
-        * .. ENTER panelpage[guid=b;version=2]
+  * WITH browser
+    * ENTER panelpage[guid=a;version=1]
+        * VIEW panel[guid=a;version=3]
+          * VIEW pane[guid=a;version=1]
+        * VIEW panel[guid=b;version=4]
+          * VIEW pane[guid=a;version=1]
+        * VIEW panel[guid=c;version=8]
+          * VIEW pane[guid=a;version=1]
+        * VIEW panel[guid=d;version=8]
+          * VIEW pane[guid=a;version=1]
+      * EXIT panelpage
+        * ENTER panelpage[guid=b;version=2]
