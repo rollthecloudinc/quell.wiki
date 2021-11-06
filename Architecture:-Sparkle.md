@@ -74,9 +74,9 @@ Provide flint adaptor for pushing vertex and edge gremlin csv files to s3.
 
 Powder + Flash = Sparkle
 
-### ?
+### dtrickery | dbang | dtrix
 
-There will also need to be some modules to build and wireup vertex and edges to push to graph.
+Wire up metrix edge and vertex 
 
 ## Naming Ideas
 
