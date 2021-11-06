@@ -106,6 +106,8 @@ VIEW might be a little misleading because it only means the content has been pla
 Content must be rendered before it can be placed into focus.
 How to handle/represent rerenders?
 
+Things can be rendered but go unviewed. Might be hidden or outside visibility until or enacts an action user scrolls.
+
 input 
 
 * visitor BEGIN session
@@ -117,17 +119,17 @@ input
               * RENDERING panel[guid=d;version=1]
                 * RENDERING pane[guid=v;version=3]
                   * RENDERED ..
-                  * VISIBLE ..
+                  * VIEW ..
                   * CLICK input
                     * TYPE text[value=hello]
                 * RENDERED ..
-                * VISIBLE ..
+                * VIEW ..
               * RENDERED ..
-              * VISIBLE ..
+              * VIEW ..
             * RENDERED ..
-            * VISIBLE ..
+            * VIEW ..
           * RENDERED ..
-          * VISIBLE ..
+          * VIEW ..
         * VIEW panel[guid=b;version=4]
           * VIEW pane[guid=a;version=1]
         * VIEW panel[guid=c;version=8]
