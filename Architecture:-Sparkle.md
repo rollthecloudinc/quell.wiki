@@ -12,6 +12,11 @@ Sparkle is made up of a combination of of technologies ranging from cloud infras
   * https://github.com/gundb/gun-flint - micro framework to create GUNdb adaptor easily
 * AWS s3 | https://aws.amazon.com/s3/
 * Aura / Neo4j - Free test database hosted on the cloud and gremlin compatible. Also provides visualization tools. Perfect for dev.
+* Druid modules
+  * powder
+  * burn
+  * flash
+  * bang
 
 ## Pathway
 
