@@ -4,7 +4,7 @@ Sparkle is the metrics framework within the platform.
 
 Sparkle is made up of a combination of of technologies ranging from cloud infrastructure to independent Angular modules.
 
-Sparkle is also going to include angular modules that extend main publishing framework with visualization extensions and tools for collected data. Modules added for this purpose will be decoupled from metrics reusable throughout any supporting datasource or plugin for purposes beyond just interacting with sparkle collected info. 
+Sparkle is also going to include angular modules that extend main publishing framework with visualization extensions and tools for collected data. Modules added for this purpose will be decoupled from metrics reusable throughout any supporting datasource or plugin for purposes beyond just interacting with sparkle collected info. Off the top of my head this will include charting, location and analytical dashboards capabilities.
 
 ## Technologies:
 * AWS Neptune | https://docs.aws.amazon.com/neptune/latest/userguide/intro.html
