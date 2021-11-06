@@ -34,7 +34,12 @@ The question remains of how to actually generate the graph client-side. There ar
 ### PanelPage
 
 * properties: 
-  * 
+  * guid:string
+* edges:
+  * ENTER
+  * EXIT
+* to:
+  * PanelPage
 
 ### Pane
 ### Panel
