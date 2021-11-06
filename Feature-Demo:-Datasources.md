@@ -36,7 +36,7 @@ After saving clicking the horizontal bars in the top left corner will reveal a m
 
 ![GlobalProps](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/data_datasource_global_props.png)
 
-After saving props the upper left menu can be opened again to save the panel page. For the demo editor the save will store the panel page inside index db.
+After saving props the upper left menu can be opened again to save the panel page. For the demo editor the save will store the panel page inside index db. One important note about the save process is it should be extremely fast even when using an api. The panel page is stored in its natural form for both idb and currently implemented rest api. Saving these objects in their natural form instead of to something like a relational database provides much more flexibility and scalability benefits over traditional storage methods like MySql typically seen with older, legacy type applications. This is one of many things that makes Druid very different from traditional content publishing platforms. Druid uses modern cloud technology to facilitate scaling storage of entities like panel pages storing them in their natural form.
 
 ![Saved](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/save_data_datasource.png)
 #
