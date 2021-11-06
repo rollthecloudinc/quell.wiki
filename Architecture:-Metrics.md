@@ -38,8 +38,11 @@ The question remains of how to actually generate the graph client-side. There ar
 * edges:
   * ENTER
   * EXIT
+  * RENDER
 * to:
   * PanelPage
+  * Panel
+  * Pane
 
 ### Pane
 Represents a pane inside a panel. Panes can have various global and plugin specific interactions that convert to edges.
@@ -85,3 +88,4 @@ Exit a page like a person enters a space/building.
 ### SCROLL
 Initiate a scroll on browser or specific component / panel style like virtual list that implements scroll edge.
 ### DISPATCH
+### RENDER
