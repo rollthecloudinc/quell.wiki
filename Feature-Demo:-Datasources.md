@@ -40,3 +40,7 @@ After saving props the upper left menu can be opened again to save the panel pag
 
 ![Saved](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/save_data_datasource.png)
 #
+
+Once successfully saved the panel page is ready to viewed at the path specified in the properties dialog.
+
+![Reveal](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/panels_ds_final_initial_reveal.png)
