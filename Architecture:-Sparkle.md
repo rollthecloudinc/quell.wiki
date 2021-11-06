@@ -74,7 +74,7 @@ Provide flint adaptor for pushing vertex and edge gremlin csv files to s3.
 
 Powder + Flash = Sparkle
 
-### dtrickery | dbang | dtrix
+### Deceit
 
 Wire up metrix edge and vertex 
 
@@ -91,6 +91,10 @@ This represents a list of ideas for creating meaningful names for all components
 * pow - gun goes POW
 * flash - flash from barrel when gun goes off
 * sparkle - bring light to dark (gremlin and gun are "dark" and "bad"). 
+* trickery
+* trix
+* deceit
+* dbang
 
 ## Vertex
 
