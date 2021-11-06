@@ -77,6 +77,7 @@ This represents a list of ideas for creating meaningful names for all components
 * ignite - integrate with gun and flint - ignite a flint with a spark
 * pow - gun goes POW
 * flash - flash from barrel when gun goes off
+* sparkle - bring light to dark (gremlin and gun are "dark" and "bad"). 
 
 ## Vertex
 
