@@ -117,17 +117,17 @@ input
               * RENDERING panel[guid=d;version=1]
                 * RENDERING pane[guid=v;version=3]
                   * RENDERED ..
-                  * FOCUS
+                  * VISIBLE ..
                   * CLICK input
                     * TYPE text[value=hello]
                 * RENDERED ..
-                * FOCUS ..
+                * VISIBLE ..
               * RENDERED ..
-              * FOCUS ..
+              * VISIBLE ..
             * RENDERED ..
-            * FOCUS ..
+            * VISIBLE ..
           * RENDERED ..
-          * FOCUS ..
+          * VISIBLE ..
         * VIEW panel[guid=b;version=4]
           * VIEW pane[guid=a;version=1]
         * VIEW panel[guid=c;version=8]
