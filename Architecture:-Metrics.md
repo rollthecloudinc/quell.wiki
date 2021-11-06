@@ -57,7 +57,7 @@ The gremlin javascript adaptor should be compatible with aura.
 
 ## Angular
 
-### Goblin
+### Bonehead
 
 Module that will provide crud adaptor for gremlin initially with http connection option for gremlin server. This method of connectivity looks to be compatible with both Aura and Neptune. However, will be limited in usage to development since connecting directly to the Aura test database is quick and cheap but is limited in scalability and production performance.
 
@@ -74,6 +74,7 @@ Provide flint adaptor for pushing vertex and edge gremlin csv files to s3.
 
 This represents a list of ideas for creating meaningful names for all components within the metrics architecture. These are only meant to serve as ideas.
 
+* goblin - i think to generic better options
 * nut - if bolt adaptor needs to be integrated nut seems like a good name. A nut is used to hold down a bolt.
 * clown - gremlins clown around. A nut is a clown and a clown is a nut.
 * menace
