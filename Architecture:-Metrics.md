@@ -9,12 +9,15 @@ The metrics framework within the platform will be built using a combination of r
 * GUNdb | https://gun.eco/ – yes the website sucks BUT its awesome technology – if you can get past the website design...
   * https://github.com/gundb/gun-flint - micro framework to create GUNdb adaptor easily
 * AWS s3 | https://aws.amazon.com/s3/
+* Aura / Neo4j - Free test database hosted on the cloud and gremlin compatible. Also provides visualization tools. Perfect for dev.
 
 ## Infrastructure
 
 ### Neptune + s3
 
 **AWS Neptune** will serve as the database for logging, tracking, and monitoring metrics. Neptune requires data either be pushed to s3 or loaded from an existing data source like RDS. The path that has been chosen to load the data is to push gremlin formated csv files to s3. The reason for this decision is based on ease of development and costs. s3 provides a very cheap storage for information that is only readonly anyway. It is also easier to archive and restore data from s3. Also there is already an s3 integration part of crud that can be reused or used as a baseline for further development related to s3. The s3 crud adaptor might not be the best solution this since the current implementation is meant to push objects as json files to s3. Also the current crud interface does not implement methods to persist bulk objects up.
+
+This is a production grade solutions that will scale well and limit costs. However, Aura db is going to be used to develop locally and proof out the concept since it is completely free.
 
 ### GUNdb + Flint
 
