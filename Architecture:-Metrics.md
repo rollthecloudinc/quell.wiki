@@ -91,3 +91,10 @@ Exit a page like a person enters a space/building.
 Initiate a scroll on browser or specific component / panel style like virtual list that implements scroll edge.
 ### DISPATCH
 ### RENDER
+### BEGIN
+### END
+### WITH
+
+## Baseline / MVP
+
+visitor BEGIN session WITH browser ENTER panelpage
