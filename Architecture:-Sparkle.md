@@ -13,6 +13,7 @@ Sparkle is made up of a combination of of technologies ranging from cloud infras
 * AWS s3 | https://aws.amazon.com/s3/
 * Aura / Neo4j - Free test database hosted on the cloud and gremlin compatible. Also provides visualization tools. Perfect for dev.
 * Druid modules
+  * lock, stock, and barrel
   * powder
   * burn
   * flash
@@ -64,9 +65,17 @@ The gremlin javascript adaptor should be compatible with aura.
 
 ## Angular
 
-### lock
+### lock & stock & barrel
 
 Global models for vertex and edge.
+
+Vertex and edges will be distributed between these modules based on their category.
+
+The three top level categories are:
+
+* state mutations
+* global logging and monitoring
+* tracking experience metrics
 
 ### powder
 
