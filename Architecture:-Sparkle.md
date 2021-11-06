@@ -2,6 +2,8 @@
 
 Sparkle is the metrics framework within the platform.
 
+Sparkle is made up of a combination of of technologies ranging from cloud infrastructure to independent Angular modules.
+
 ## Technologies:
 * AWS Neptune | https://docs.aws.amazon.com/neptune/latest/userguide/intro.html
   * Tinkerpop | https://tinkerpop.apache.org/
