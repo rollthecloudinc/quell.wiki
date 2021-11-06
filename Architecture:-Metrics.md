@@ -60,7 +60,9 @@ Represents store action. This will include type and payload. The type could be a
 ## Edge
 
 ### ENTER
+Enter a page like a person enters a space/building.
 ### EXIT
+Exit a page like a person enters a space/building.
 ### THROW
 ### VISIT
 ### VIEW
