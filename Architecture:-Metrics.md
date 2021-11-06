@@ -55,6 +55,12 @@ Use Aura DB for local dev. Fast and cheap - free.
 
 The gremlin javascript adaptor should be compatible with aura.
 
+## Angular
+
+### Goblin
+
+Module that will provide crud adaptor for gremlin initially with http connection option for gremlin server. This method of connectivity looks to be compatible with both Aura and Neptune. However, will be limited in usage to development since connecting directly to the Aura test database is quick and cheap but is limited in scalability and production performance.
+
 ## Vertex
 
 ### Console
