@@ -66,6 +66,10 @@ GOBble = consume | LIN = gremLIN | combined for Goblin - makes sense to me.
 Alternative naming:
 * bonehead - gremlins are responsible for bonehead play.
 
+### ?
+
+Provide flint adaptor for pushing vertex and edge gremlin csv files to s3.
+
 ## Naming Ideas
 
 This represents a list of ideas for creating meaningful names for all components within the metrics architecture. These are only meant to serve as ideas.
@@ -74,7 +78,7 @@ This represents a list of ideas for creating meaningful names for all components
 * clown - gremlins clown around. A nut is a clown and a clown is a nut.
 * menace
 * bad - the bad module, i like that.
-* ignite - integrate with gun and flint - ignite a flint with a spark
+* ignite - integrate with gun and flint - ignite a flint with a spark - start something - the beginning
 * pow - gun goes POW
 * flash - flash from barrel when gun goes off
 * sparkle - bring light to dark (gremlin and gun are "dark" and "bad"). 
