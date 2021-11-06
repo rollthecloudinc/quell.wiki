@@ -94,8 +94,9 @@ Initiate a scroll on browser or specific component / panel style like virtual li
 ### BEGIN
 ### END
 ### WITH
-### View
+### VIEW
 ### ENTERED
+### TYPE
 
 ## Baseline / MVP
 
