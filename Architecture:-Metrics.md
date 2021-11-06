@@ -94,6 +94,7 @@ Initiate a scroll on browser or specific component / panel style like virtual li
 ### BEGIN
 ### END
 ### WITH
+### View
 
 ## Baseline / MVP
 
@@ -102,5 +103,9 @@ visitor BEGIN session WITH browser ENTER panelpage
 * visitor BEGIN session
   * .. WITH browser
     * .. ENTER panelpage[guid=a;version=1]
+        * .. VIEW panel[guid=a;version=3]
+        * .. VIEW panel[guid=b;version=4]
+        * .. VIEW panel[guid=c;version=8]
+        * .. VIEW panel[guid=d;version=8]
       * .. EXIT panelpage
     * .. ENTER panelpage[guid=b;version=2]
