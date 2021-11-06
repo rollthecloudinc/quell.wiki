@@ -70,7 +70,7 @@ The visitors browser.
   * ELEMENT
 
 ### Element
-The a low-level target for interaction. In a browser session this would be a DOMNode. This might be more complex than necessary. We also need to ask if it would be worth recreating the dom tree... now things a getting much more complex. I don't know about that.
+The a low-level target for interaction. In a browser session this would be a DOMNode. This might be more complex than necessary. We also need to ask if it would be worth recreating the dom tree... now things a getting much more complex. I don't know about that. I don't think there is much value logging every bit of interaction only categorized targeted interactions with important sources like entities or content contained within an entity.
 
 ## Edge
 
