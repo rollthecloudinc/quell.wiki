@@ -23,6 +23,10 @@ The question remains of how to actually generate the graph client-side. There ar
 ## Vertex
 
 ### Console
+
+edges: LOG
+to: Error, Info, Warning
+
 ### PanelPage
 ### Pane
 ### Panel
