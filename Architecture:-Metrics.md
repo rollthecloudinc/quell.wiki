@@ -33,6 +33,8 @@ The question remains of how to actually generate the graph client-side. There ar
 
 ### PanelPage
 
+How to manage changes to panel page but keeping tracking info intact. I think panel page would need to have a secondary guid for a version. That way the unique guid never changes and it is easy to aggregate. I think the pane and panels also need some type of unique guid and version as well.
+
 * properties: 
   * guid:string
 * edges:
