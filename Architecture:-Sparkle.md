@@ -6,6 +6,8 @@ Sparkle is made up of a combination of of technologies ranging from cloud infras
 
 Sparkle is also going to include angular modules that extend main publishing framework with visualization extensions and tools for collected data. Modules added for this purpose will be decoupled from metrics reusable throughout any supporting datasource or plugin for purposes beyond just interacting with sparkle collected info. Off the top of my head this will include charting, location and analytical dashboards capabilities.
 
+@todo: Comb through backlog of issues and pull applicable issues into sparkle like charting.
+
 ## Technologies:
 * AWS Neptune | https://docs.aws.amazon.com/neptune/latest/userguide/intro.html
   * Tinkerpop | https://tinkerpop.apache.org/
