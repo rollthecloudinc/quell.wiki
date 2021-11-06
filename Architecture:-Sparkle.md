@@ -14,6 +14,8 @@ To handle visualization effectively three main pieces are necessary.
 * filter, aggregate, and search graph (remote and client-side)
 * Represent data on charts and possibly on maps
 
+Probably need to build a workflow to facilitate loading a specific graph into a dedicated instance/db or locally via gun. This can be done to analyze small subsections of data like a single day or user over a day.
+
 ## Technologies:
 * AWS Neptune | https://docs.aws.amazon.com/neptune/latest/userguide/intro.html
   * Tinkerpop | https://tinkerpop.apache.org/
