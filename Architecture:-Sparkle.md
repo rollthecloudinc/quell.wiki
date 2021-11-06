@@ -94,7 +94,8 @@ This represents a list of ideas for creating meaningful names for all components
 * trickery
 * trix
 * deceit
-* dbang
+* bang
+* fool
 
 ## Vertex
 
