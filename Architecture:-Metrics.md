@@ -70,6 +70,7 @@ The visitors browser.
   * ELEMENT
 
 ### Element
+The a low-level target for interaction. In a browser session this would be a DOMNode. This might be more complex than necessary. We also need to ask if it would be worth recreating the dom tree... now things a getting much more complex. I don't know about that.
 
 ## Edge
 
