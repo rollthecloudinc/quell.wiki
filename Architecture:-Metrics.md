@@ -16,6 +16,7 @@ The metrics framework within the platform will be built using a combination of r
 Collection of issues that have lead to the decisions contained within this document.
 
 ### Requirements
+https://github.com/ng-druid/platform/issues/68
 
 Scratchpad focused primarily on flushing out specific requirements of:
 
@@ -24,17 +25,14 @@ Scratchpad focused primarily on flushing out specific requirements of:
 * tracing
 * tracking.
 
-https://github.com/ng-druid/platform/issues/68
-
 ### Technology Evaluation + Graph Schema
+https://github.com/ng-druid/platform/issues/121
 
 Scratchpad focused on evaluating graph solutions and initial development of schema.
 
 Evaluates:
 * Aura
 * Neptune
-
-https://github.com/ng-druid/platform/issues/121
 
 ## Infrastructure
 
