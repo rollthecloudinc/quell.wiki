@@ -103,6 +103,8 @@ visitor BEGIN session WITH browser ENTER panelpage
 
 VIEW might be a little misleading because it only means the content has been placed in the view. The FOCUS edge will be used to tell whether something that has been placed in the view was in focus of the browser.
 
+Content must be rendered before it can be placed into focus.
+
 * visitor BEGIN session
   * WITH browser
     * ENTERING panelpage[guid=a;version=1]
