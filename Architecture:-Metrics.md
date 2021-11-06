@@ -120,7 +120,7 @@ input
                 * RENDERING pane[guid=v;version=3]
                   * RENDERED ..
                   * VIEW ..
-                  * CLICK input
+                  * FOCUS input
                     * TYPE text[value=hello]
                 * RENDERED ..
                 * VIEW ..
