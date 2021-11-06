@@ -1,0 +1,1 @@
+Describes architecture of major features of the platform.
