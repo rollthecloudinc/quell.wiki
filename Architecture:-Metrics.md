@@ -111,8 +111,8 @@ VIEW might be a little misleading because it only means the content has been pla
             * RENDERING panelpage[guid=q;version=1]
               * RENDERING panel[guid=d;version=1]
                 * RENDERING pane[guid=v;version=3]
-                  * FOCUS ..
                 * RENDERED ..
+                * FOCUS ..
               * RENDERED ..
               * FOCUS ..
             * RENDERED ..
