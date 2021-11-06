@@ -50,6 +50,10 @@ The question remains of how to actually generate the graph client-side. There ar
 Represents a unique vistor. Uniqueness will be combination of ip, location info, browser, device for anonymous visits.
 ### Session
 Represents an individual browsing session where NO HARD REFRESH has occurred. When hard refresh occurs new unique session is created.
+### Store
+Represents NrRx store. I would like to replicate the state of the store as a graph. Also represents physical mutations of the state as part of graph architecture.
+### Action
+
 ## Edge
 
 ### ENTER
@@ -59,3 +63,4 @@ Represents an individual browsing session where NO HARD REFRESH has occurred. Wh
 ### VIEW
 ### FOCUS
 ### SCROLL
+### DISPATCH
