@@ -74,6 +74,10 @@ Provide flint adaptor for pushing vertex and edge gremlin csv files to s3.
 
 Powder + Flash = Sparkle
 
+### ?
+
+There will also need to be some modules to build and wireup vertex and edges to push to graph.
+
 ## Naming Ideas
 
 This represents a list of ideas for creating meaningful names for all components within the metrics architecture. These are only meant to serve as ideas.
