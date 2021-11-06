@@ -22,4 +22,4 @@ The question remains of how to actually generate the graph client-side. There ar
 
 ## Vertex
 
-### Edge
+## Edge
