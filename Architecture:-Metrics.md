@@ -99,8 +99,8 @@ Initiate a scroll on browser or specific component / panel style like virtual li
 
 visitor BEGIN session WITH browser ENTER panelpage
 
-visitor BEGIN session
-.. WITH browser
-.. ENTER panelpage[guid=a;version=1]
-.. EXIT panelpage
-.. ENTER panelpage[guid=b;version=2]
+* visitor BEGIN session
+  * .. WITH browser
+    * .. ENTER panelpage[guid=a;version=1]
+      * .. EXIT panelpage
+        * .. ENTER panelpage[guid=b;version=2]
