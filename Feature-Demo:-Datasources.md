@@ -4,4 +4,4 @@ There are several types of datasources provided by the platform core. Those vari
 
 ## Data
 
-The most simple datasource is the Data datasource. The datasource module provided this datasource to easily copy and paste a JSON array where each item will be rendered to every pane binding.
+The most simple datasource is the Data datasource. The datasource module provides this datasource to easily copy and paste a JSON array where each item will be rendered to every pane binding.
