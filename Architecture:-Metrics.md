@@ -74,7 +74,7 @@ This represents a list of ideas for creating meaningful names for all components
 * clown - gremlins clown around. A nut is a clown and a clown is a nut.
 * menace
 * bad - the bad module, i like that.
-
+* ignite - integrate with gun and flint - ignite a flint with a spark
 
 ## Vertex
 
