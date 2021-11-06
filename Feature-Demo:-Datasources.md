@@ -27,3 +27,7 @@ For a pane to be findable to bind to a datasource it must be named. Clicking on 
 
 ![PaneNaming](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/data_datasource_partial.png)
 #
+
+After naming the snippet pane the three vertical dots inside the datasource pane can be clicked to reveal a menu with an edit button. When the edit button is clicked the datasource settings can be modified. These settings include the bindings. All datasources will have an options to add bindings since that is what enables the datasource to be associated with other panes for rendering or chaining. Currently the focus is on rendering but datasouces can also be chained together to transform and massage data client-side. This will be discussed later in the document.
+
+![AddBinding](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/datasource_add_binding.png)
