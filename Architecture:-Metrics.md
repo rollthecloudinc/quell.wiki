@@ -104,6 +104,7 @@ visitor BEGIN session WITH browser ENTER panelpage
 VIEW might be a little misleading because it only means the content has been placed in the view. The FOCUS edge will be used to tell whether something that has been placed in the view was in focus of the browser.
 
 Content must be rendered before it can be placed into focus.
+How to handle/represent rerenders?
 
 * visitor BEGIN session
   * WITH browser
@@ -115,6 +116,7 @@ Content must be rendered before it can be placed into focus.
                 * RENDERING pane[guid=v;version=3]
                 * RENDERED ..
                 * FOCUS ..
+                * TYPE input
               * RENDERED ..
               * FOCUS ..
             * RENDERED ..
