@@ -35,3 +35,7 @@ After naming the snippet pane the three vertical dots inside the datasource pane
 After saving clicking the horizontal bars in the top left corner will reveal a menu. Clicking the properties link in that menu will provide the properties for the root panel page itself. Fill out those properties as seen below. The name, and title should be fairly straight-forward. The path is the path the panel page will be accessed. The css file settings can be ignored for now but allows for a stylesheet to be added when using the verti-go/framework rest persistence instead of index db. Probably more information than is needed at this point. The read permissions allow are set to start which means everyone. In theory that doesn't really matter because the demo stores everything in a local database and doesn't persist anything to a remote database for storage beyond a user browser session.
 
 ![GlobalProps](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/data_datasource_global_props.png)
+
+After saving props the upper left menu can be opened again to save the panel page. For the demo editor the save will store the panel page inside index db.
+
+!(Saved)[https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/save_data_datasource.png]
