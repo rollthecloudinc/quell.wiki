@@ -13,3 +13,7 @@ The most simple datasource is the Data datasource.
 The datasource module provides this datasource to easily copy and paste a JSON array of data.
 
 ![DataEditor](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/data_datasource_form.png)
+
+Items in a datasource can be displayed using none datasource content panes. The example provided here will use a snippet.
+
+![SnippetSelect](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/datasource_snippet_picker.png) 
