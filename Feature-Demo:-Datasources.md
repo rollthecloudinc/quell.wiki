@@ -18,7 +18,11 @@ Items in a datasource can be displayed using none datasource content panes. The 
 
 ![SnippetSelect](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/datasource_snippet_picker.png) 
 
-The snippet that will be created will render the title of each item as markdown.
+Snippet is created with a title token. Once wired to the datasource in the following steps when rendered the datasource will be looped through and the snippet defined here will be rendered for each item in the datasource. However, before that can be done there are a few more steps.
 
 ![MarkdownSnippet](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/datasource_data_snippet_content.png)
 #
+
+For a pane to be findable to bind to a datasource it must be named. Clicking on the three vertical dots to the left of the pane content type will reveal a menu with an option for props. When props is clicked a dialog will pop open allowing users to define properties for the name. Among those properties are name and title. Fill in a name and title for the panes as shown below. In theory the datasource doesn't require a title or name but it can make things easier to find when panel pages become more complex naming panes of all type something meaningful.
+
+![PaneNaming](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/data_datasource_partial.png)
