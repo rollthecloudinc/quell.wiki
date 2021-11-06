@@ -106,8 +106,14 @@ VIEW might be a little misleading because it only means the content has been pla
   * WITH browser
     * ENTER panelpage[guid=a;version=1]
         * VIEW panel[guid=a;version=3]
+          * FOCUS ..
           * VIEW pane[guid=a;version=1]
-            * FOCUS content? 
+            * FOCUS ..
+            * VIEW panelpage[guid=q;version=1]
+              * FOCUS ..
+              * VIEW panel[guid=d;version=1]
+                * VIEW pane[guid=v;version=3]
+                  * FOCUS ..
         * VIEW panel[guid=b;version=4]
           * VIEW pane[guid=a;version=1]
         * VIEW panel[guid=c;version=8]
