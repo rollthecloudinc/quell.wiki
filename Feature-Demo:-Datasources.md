@@ -1,1 +1,1 @@
-demo datasources
+Datasources provide the backbone to consume remote APIs and visualize data with the Druid editor and render to a page for consumption by visitors.
