@@ -64,7 +64,11 @@ The gremlin javascript adaptor should be compatible with aura.
 
 ## Angular
 
-### dpowder
+### lock
+
+Global models for vertex and edge.
+
+### powder
 
 Module that will provide crud adaptor for gremlin initially with http connection option for gremlin server. This method of connectivity looks to be compatible with both Aura and Neptune. However, will be limited in usage to development since connecting directly to the Aura test database is quick and cheap but is limited in scalability and production performance.
 
@@ -73,17 +77,17 @@ GOBble = consume | LIN = gremLIN | combined for Goblin - makes sense to me.
 Alternative naming:
 * bonehead - gremlins are responsible for bonehead play.
 
-### dburn
+### burn
 
 I think this is going to be needed for something to define things.
 
-### dflash
+### flash
 
 Provide flint adaptor for pushing vertex and edge gremlin csv files to s3.
 
 Powder + Flash = Sparkle
 
-### dbang
+### bang
 
 Wire up metrix edge and vertex 
 
