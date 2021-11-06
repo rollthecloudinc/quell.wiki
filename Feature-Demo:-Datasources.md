@@ -38,4 +38,4 @@ After saving clicking the horizontal bars in the top left corner will reveal a m
 
 After saving props the upper left menu can be opened again to save the panel page. For the demo editor the save will store the panel page inside index db.
 
-!(Saved)[https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/save_data_datasource.png]
+![Saved](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/save_data_datasource.png)
