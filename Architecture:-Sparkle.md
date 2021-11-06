@@ -74,7 +74,7 @@ Provide flint adaptor for pushing vertex and edge gremlin csv files to s3.
 
 Powder + Flash = Sparkle
 
-### deceit
+### dbang
 
 Wire up metrix edge and vertex 
 
