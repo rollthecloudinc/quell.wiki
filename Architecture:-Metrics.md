@@ -95,6 +95,7 @@ Initiate a scroll on browser or specific component / panel style like virtual li
 ### END
 ### WITH
 ### View
+### ENTERED
 
 ## Baseline / MVP
 
@@ -104,21 +105,27 @@ VIEW might be a little misleading because it only means the content has been pla
 
 * visitor BEGIN session
   * WITH browser
-    * ENTER panelpage[guid=a;version=1]
-        * VIEW panel[guid=a;version=3]
-          * FOCUS ..
-          * VIEW pane[guid=a;version=1]
-            * FOCUS ..
-            * VIEW panelpage[guid=q;version=1]
-              * FOCUS ..
-              * VIEW panel[guid=d;version=1]
-                * VIEW pane[guid=v;version=3]
+    * ENTERING panelpage[guid=a;version=1]
+        * RENDERING panel[guid=a;version=3]
+          * RENDERED ..
+          * RENDERING pane[guid=a;version=1]
+            * RENDERED ..
+            * RENDERING panelpage[guid=q;version=1]
+              * RENDERED ..
+              * RENDERING panel[guid=d;version=1]
+                * RENDERED ..
+                * RENDERING pane[guid=v;version=3]
                   * FOCUS ..
+              * FOCUS ..
+            * FOCUS ..
+          * FOCUS ..
         * VIEW panel[guid=b;version=4]
           * VIEW pane[guid=a;version=1]
         * VIEW panel[guid=c;version=8]
           * VIEW pane[guid=a;version=1]
         * VIEW panel[guid=d;version=8]
           * VIEW pane[guid=a;version=1]
-      * EXIT panelpage
+      * ENTERED ..
+      * EXITING panelpage
+        * EXITED ..
         * ENTER panelpage[guid=b;version=2]
