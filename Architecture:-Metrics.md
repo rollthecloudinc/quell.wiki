@@ -108,4 +108,4 @@ visitor BEGIN session WITH browser ENTER panelpage
         * .. VIEW panel[guid=c;version=8]
         * .. VIEW panel[guid=d;version=8]
       * .. EXIT panelpage
-    * .. ENTER panelpage[guid=b;version=2]
+      * .. ENTER panelpage[guid=b;version=2]
