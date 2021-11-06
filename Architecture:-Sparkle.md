@@ -8,6 +8,12 @@ Sparkle is also going to include angular modules that extend main publishing fra
 
 @todo: Comb through backlog of issues and pull applicable issues into sparkle like charting.
 
+To handle visualization effectively three main pieces are necessary.
+
+* query graph
+* filter, aggregate, and search graph (remote and client-side)
+* Represent data on charts and possibly on maps
+
 ## Technologies:
 * AWS Neptune | https://docs.aws.amazon.com/neptune/latest/userguide/intro.html
   * Tinkerpop | https://tinkerpop.apache.org/
