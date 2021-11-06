@@ -24,8 +24,8 @@ The question remains of how to actually generate the graph client-side. There ar
 
 Use Aura DB for local dev. Fast and cheap - free.
 
-Aura db http end-points: https://neo4j.com/developer/javascript/
-gremlin javascript adaptor: https://github.com/apache/tinkerpop/tree/master/gremlin-javascript/src/main/javascript/gremlin-javascript
+* Aura db http end-points: https://neo4j.com/developer/javascript/
+* gremlin javascript adaptor: https://github.com/apache/tinkerpop/tree/master/gremlin-javascript/src/main/javascript/gremlin-javascript
 
 The gremlin javascript adaptor should be compatible with aura.
 
