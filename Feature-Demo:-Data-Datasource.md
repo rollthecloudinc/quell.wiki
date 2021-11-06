@@ -2,11 +2,7 @@ Datasources provide the backbone to consume data/remote APIs and render to an ex
 
 ![Intro](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/datasource_intro_screen.png)
 
-There are several types of datasources provided by the platform core. The datasource that will be discussed in this document is the simpest of them all – Data.
-
-## Data
-
-The most simple datasource is the Data datasource.
+There are several types of datasources provided by the platform core. The most simple datasource is the Data datasource.
 
 ![DataIntro](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/datasource_data_picker.png)
 
