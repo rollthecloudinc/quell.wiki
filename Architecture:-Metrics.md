@@ -23,7 +23,7 @@ Scratchpad focused primarily on flushing out specific requirements of:
 * monitoring
 * logging
 * tracing
-* tracking.
+* tracking
 
 ### Technology Evaluation + Graph Schema
 https://github.com/ng-druid/platform/issues/121
