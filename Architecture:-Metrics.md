@@ -24,10 +24,18 @@ The question remains of how to actually generate the graph client-side. There ar
 
 ### Console
 
-* edges: LOG
-* to: Error, Info, Warning
+* edges:
+  * LOG
+* to: 
+  * Error
+  * Info
+  * Warning
 
 ### PanelPage
+
+* properties: 
+  * 
+
 ### Pane
 ### Panel
 ### Info
