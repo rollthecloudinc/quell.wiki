@@ -70,8 +70,8 @@ Alternative naming:
 
 This represents a list of ideas for creating meaningful names for all components within the metrics architecture. These are only meant to serve as ideas.
 
-nut - if bolt adaptor needs to be integrated nut seems like a good name. A nut is used to hold down a bolt.
-clown - gremlins clown around.
+* nut - if bolt adaptor needs to be integrated nut seems like a good name. A nut is used to hold down a bolt.
+* clown - gremlins clown around. A nut is a clown and a clown is a nut.
 
 
 ## Vertex
