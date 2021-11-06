@@ -1,3 +1,5 @@
+![Logo](https://smeskey-github-prod.s3.amazonaws.com/projects/druid/github/sparkle_logo_v2.png)
+
 ## Summary
 
 Sparkle is the metrics framework within the platform.
