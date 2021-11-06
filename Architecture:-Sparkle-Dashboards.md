@@ -3,3 +3,7 @@ Sparkle dashboards is the effort to visualize information collected by sparkle u
 ## Search
 
 ## Charts
+
+## Data grids
+
+## Excel Sheets
