@@ -106,6 +106,8 @@ VIEW might be a little misleading because it only means the content has been pla
 Content must be rendered before it can be placed into focus.
 How to handle/represent rerenders?
 
+input 
+
 * visitor BEGIN session
   * WITH browser
     * ENTERING panelpage[guid=a;version=1]
@@ -116,7 +118,8 @@ How to handle/represent rerenders?
                 * RENDERING pane[guid=v;version=3]
                 * RENDERED ..
                 * FOCUS ..
-                * TYPE input
+                * CLICK input
+                  * TYPE text[value=hello]
               * RENDERED ..
               * FOCUS ..
             * RENDERED ..
