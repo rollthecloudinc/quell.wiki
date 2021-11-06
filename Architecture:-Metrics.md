@@ -66,7 +66,7 @@ GOBble = consume | LIN = gremLIN | combined for Goblin - makes sense to me.
 Alternative naming:
 * bonehead - gremlins are responsible for bonehead play.
 
-### Naming Ideas
+## Naming Ideas
 
 This represents a list of ideas for creating meaningful names for all components within the metrics architecture. These are only meant to serve as ideas.
 
