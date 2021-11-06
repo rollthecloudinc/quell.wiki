@@ -107,17 +107,17 @@ VIEW might be a little misleading because it only means the content has been pla
   * WITH browser
     * ENTERING panelpage[guid=a;version=1]
         * RENDERING panel[guid=a;version=3]
-          * RENDERED ..
           * RENDERING pane[guid=a;version=1]
-            * RENDERED ..
             * RENDERING panelpage[guid=q;version=1]
-              * RENDERED ..
               * RENDERING panel[guid=d;version=1]
-                * RENDERED ..
                 * RENDERING pane[guid=v;version=3]
                   * FOCUS ..
+                * RENDERED ..
+              * RENDERED ..
               * FOCUS ..
+            * RENDERED ..
             * FOCUS ..
+          * RENDERED ..
           * FOCUS ..
         * VIEW panel[guid=b;version=4]
           * VIEW pane[guid=a;version=1]
