@@ -107,6 +107,7 @@ VIEW might be a little misleading because it only means the content has been pla
     * ENTER panelpage[guid=a;version=1]
         * VIEW panel[guid=a;version=3]
           * VIEW pane[guid=a;version=1]
+            * FOCUS content? 
         * VIEW panel[guid=b;version=4]
           * VIEW pane[guid=a;version=1]
         * VIEW panel[guid=c;version=8]
