@@ -36,3 +36,9 @@ sandwhich places near this hotel
 fastfood places near this hotel
 
 chains near this hotel.
+
+-- click mark and get details including walkable distance.
+
+future can add map and click create walkable route directions.
+
+-----------------------------------------------------------
