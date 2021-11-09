@@ -73,4 +73,4 @@ Therefore, each top level location selected requires new query.
 
 The map style needs to somehow know where to get its data from.
 
-Each result will be nested. Therefore, the map style would need to have configuration to allow multiple sets on one map from multiple nested panels. Otherwside it would not be possible to combine. Either that or a map can be cumaltive and doesn't erase data even if the panes no longer exist.
+Each result will be nested. Therefore, the map style would need to have configuration to allow multiple sets on one map from multiple nested panels. Otherwside it would not be possible to combine. Either that or a map can be cumaltive and doesn't erase data even if the panes no longer exist. There could be an option for a style to not redraw. For now that could be implemnted into the map. Where changes in data don't redraw the entire panel.
