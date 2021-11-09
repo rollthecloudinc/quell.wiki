@@ -81,3 +81,4 @@ address_form
 - formly input or auto suggest.-- that could work. - select - use location id. - use auto complete - easy
 - would be cool to allow multiple locations to be selected -- these become main land markers on map.
 - currenrly this just requires some additional code to do repeating fields that is already in a test/demo page.
+- the locations that are selected can probably just be displayed inline - like tags.
