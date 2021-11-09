@@ -43,4 +43,8 @@ future can add map and click create walkable route directions.
 
 save searches and recreate views easily - come back to later. Create view groups for a certain area or "trip".
 
------------------------------------------------------------
+Example of geo code:
+
+https://geocode.search.hereapi.com/v1/geocode?q=5975%20Richmond%20Hwy,%20Alexandria,%20VA%2022303&apiKey=x
+
+
