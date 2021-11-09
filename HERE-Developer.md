@@ -1,0 +1,1 @@
+This document will outline possible integrations with HERE Developer solutions.
