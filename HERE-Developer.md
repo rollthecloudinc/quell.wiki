@@ -86,4 +86,4 @@ address_form
 - It would neat if autocomplete had a way to pass in an alternative view using a panel binding. Right now its strictly limited to using tokens. Probably not critical but would be nice and has other useful methods.
 - I think the value for the auto complete or its ID will need to be the combination of lan,lng just like what will be passed into browse query.
 - Data model becomes array of strings ie. ['-12.0000,98.00000', '-1.77888,9.00000']
-- I think I can add a datasource that is a context to the form. Than have that context select the array of location selections.
+- I think I can add a datasource that is a context to the form. Than have that context bind to a select transform of the array of location selections.
