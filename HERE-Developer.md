@@ -49,4 +49,6 @@ https://geocode.search.hereapi.com/v1/geocode?q=5975%20Richmond%20Hwy,%20Alexand
 
 This requires the exact address. However, it would be useful to implement beta auto COMPLETE
 
+https://developer.here.com/documentation/geocoding-search-api/dev_guide/topics/endpoint-autocomplete-brief.html
+
 
