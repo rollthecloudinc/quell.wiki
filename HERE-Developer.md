@@ -11,3 +11,5 @@ Installation options for existing AWS account (dev and prod).
 Example reques.
 
 https://browse.search.hereapi.com/v1/browse?at=47.80049,3.57119&limit=2&categories=700-7600-0000,700-7600-0116&apiKey=x
+
+Create near locality search demo.
