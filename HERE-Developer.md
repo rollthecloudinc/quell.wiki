@@ -55,4 +55,22 @@ Find a place based on location context.
 
 What I can currently do is probably pop an address into a field. Feed that address into a geocode query. Grab the first item - need conditional? if met continue. Maybe not.
 
+At the top of the page is an input address. 
+In the left panel results show up.
+User can select location(s) from results.
+When location selected it becomes search context.
+I don't really think its going to be possible to do multiple searches.
 
+each item in search can be broken up into separate nested panels panels.
+
+or better yet each item in a collection 
+
+When result is clicked goes into collection - 
+
+browse:at accepts ONE location context via lat,lng
+
+Therefore, each top level location selected requires new query.
+
+The map style needs to somehow know where to get its data from.
+
+Each result will be nested. Therefore, the map style would need to have configuration to allow multiple sets on one map from multiple nested panels. Otherwside it would not be possible to combine. Either that or a map can be cumaltive and doesn't erase data even if the panes no longer exist.
