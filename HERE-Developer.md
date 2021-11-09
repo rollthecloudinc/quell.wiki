@@ -21,3 +21,9 @@ https://developer.here.com/documentation/geocoding-search-api/dev_guide/topics/e
 Also auto suggest possibly for quickly finding categories.
 
 https://developer.here.com/documentation/geocoding-search-api/dev_guide/topics/endpoint-autosuggest-brief.html
+
+I'm interested in seeing places around a marker by (lat and long or address).
+
+Lookup location - flag on map
+Easily add queries with flags for queries against location.
+For example find all walmarts, safeways relative to this hotel.
