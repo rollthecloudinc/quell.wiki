@@ -41,4 +41,6 @@ chains near this hotel.
 
 future can add map and click create walkable route directions.
 
+save searches and recreate views easily - come back to later. Create view groups for a certain area or "trip".
+
 -----------------------------------------------------------
