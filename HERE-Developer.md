@@ -17,3 +17,7 @@ Create near locality search demo.
 Browse is probably the primary end-point for our current purposes.
 
 https://developer.here.com/documentation/geocoding-search-api/dev_guide/topics/endpoint-browse-brief.html
+
+Also auto suggest possibly for quickly finding categories.
+
+https://developer.here.com/documentation/geocoding-search-api/dev_guide/topics/endpoint-autosuggest-brief.html
