@@ -7,3 +7,7 @@ https://developer.here.com/documentation/sdk-typescript/1.12.1/dev_guide/docs/wo
 Convert panel page form to layer / protobuf to be used to define a a layer / schema. Investigate how this could be achieved.
 
 Installation options for existing AWS account (dev and prod).
+
+Example reques.
+
+https://browse.search.hereapi.com/v1/browse?at=47.80049,3.57119&limit=2&categories=700-7600-0000,700-7600-0116&apiKey=x
