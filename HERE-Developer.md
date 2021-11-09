@@ -83,4 +83,4 @@ address_form
 - currenrly this just requires some additional code to do repeating fields that is already in a test/demo page.
 - the locations that are selected can probably just be displayed inline - like tags.
 - You could feed it all the ids via querystring input to regenrate the selections - if we want that. or by saved search possibly. This would save to idb currently.
-- It would neat if autocomplete had a way to pass in an alternative view using a panel binding. Right now its strictly limited to using tokens.
+- It would neat if autocomplete had a way to pass in an alternative view using a panel binding. Right now its strictly limited to using tokens. Probably not critical but would be nice and has other useful methods.
