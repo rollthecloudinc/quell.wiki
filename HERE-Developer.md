@@ -13,3 +13,7 @@ Example reques.
 https://browse.search.hereapi.com/v1/browse?at=47.80049,3.57119&limit=2&categories=700-7600-0000,700-7600-0116&apiKey=x
 
 Create near locality search demo.
+
+Browse is probably the primary end-point for our current purposes.
+
+https://developer.here.com/documentation/geocoding-search-api/dev_guide/topics/endpoint-browse-brief.html
