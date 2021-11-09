@@ -30,3 +30,9 @@ For example find all walmarts, safeways relative to this hotel.
 
 I need hotel - geo code - 
 Use lat and long to plugin to query
+
+sandwhich places near this hotel
+
+fastfood places near this hotel
+
+chains near this hotel.
