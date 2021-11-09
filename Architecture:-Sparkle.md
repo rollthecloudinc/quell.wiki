@@ -133,6 +133,10 @@ This represents a list of ideas for creating meaningful names for all components
 * bang
 * fool
 
+## GDPR guidelines
+
+Investigate GDPR compliance guidelines and produce strategy to satisfy requirements.
+
 ## Vertex
 
 ### Console
