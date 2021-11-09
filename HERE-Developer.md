@@ -85,3 +85,4 @@ address_form
 - You could feed it all the ids via querystring input to regenrate the selections - if we want that. or by saved search possibly. This would save to idb currently.
 - It would neat if autocomplete had a way to pass in an alternative view using a panel binding. Right now its strictly limited to using tokens. Probably not critical but would be nice and has other useful methods.
 - I think the value for the auto complete or its ID will need to be the combination of lan,lng just like what will be passed into browse query.
+- Data model becomes array of strings ie. ['-12.0000,98.00000', '-1.77888,9.00000']
