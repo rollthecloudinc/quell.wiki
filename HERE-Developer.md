@@ -79,3 +79,4 @@ Location Explorer - name of demo
 
 address_form
 - formly input or auto suggest.-- that could work. - select - use location id. - use auto complete - easy
+- would be cool to allow multiple locations to be selected -- these become main land markers on map.
