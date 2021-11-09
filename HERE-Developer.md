@@ -51,4 +51,6 @@ This requires the exact address. However, it would be useful to implement beta a
 
 https://developer.here.com/documentation/geocoding-search-api/dev_guide/topics/endpoint-autocomplete-brief.html
 
+Find a place based on location context.
+
 
