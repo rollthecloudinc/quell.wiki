@@ -27,3 +27,6 @@ I'm interested in seeing places around a marker by (lat and long or address).
 Lookup location - flag on map
 Easily add queries with flags for queries against location.
 For example find all walmarts, safeways relative to this hotel.
+
+I need hotel - geo code - 
+Use lat and long to plugin to query
