@@ -53,4 +53,6 @@ https://developer.here.com/documentation/geocoding-search-api/dev_guide/topics/e
 
 Find a place based on location context.
 
+What I can currently do is probably pop an address into a field. Feed that address into a geocode query. Grab the first item - need conditional? if met continue. Maybe not.
+
 
