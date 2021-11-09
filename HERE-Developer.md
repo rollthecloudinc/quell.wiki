@@ -87,4 +87,4 @@ address_form
 - I think the value for the auto complete or its ID will need to be the combination of lan,lng just like what will be passed into browse query.
 - Data model becomes array of strings ie. ['-12.0000,98.00000', '-1.77888,9.00000']
 - I think I can add a datasource that is a context to the form. Than have that context bind to a select transform of the array of location selections.
-- form needs to be able to be selected
+- form needs to be able to be use as context.
