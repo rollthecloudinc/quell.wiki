@@ -47,4 +47,6 @@ Example of geo code:
 
 https://geocode.search.hereapi.com/v1/geocode?q=5975%20Richmond%20Hwy,%20Alexandria,%20VA%2022303&apiKey=x
 
+This requires the exact address. However, it would be useful to implement beta auto suggest.
+
 
