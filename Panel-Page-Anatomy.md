@@ -1,0 +1,1 @@
+This document will describe the anatomy of a panel page document object.
