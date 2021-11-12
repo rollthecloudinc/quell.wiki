@@ -1,1 +1,1 @@
-This document will describe the anatomy of a panel page document object. The document will explain key terminology such as; panel page, panel, pane, content plugin, settings, nested page, path, css file, layout, etc.
+This document will describe the anatomy of a panel page document object. The document will explain key terminology such as; panel page, panel, pane, content plugin, settings, nested page, path, css file, layout, layout settings, etc.
