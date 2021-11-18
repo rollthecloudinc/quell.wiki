@@ -1,0 +1,1 @@
+Stream delegation approach to building reactive applications.
