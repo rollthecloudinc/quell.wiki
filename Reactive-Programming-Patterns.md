@@ -9,3 +9,7 @@ Describe object destructing pattern used throughout platform.
 ## Reactive Lifecycles
 
 Describe converting lifecycle hooks into reactive streams.
+
+## Playback Pattern (idea)
+
+Referencing current and previous observable input without declaring variables.
