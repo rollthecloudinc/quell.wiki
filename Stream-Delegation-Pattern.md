@@ -1,1 +1,1 @@
-Stream delegation approach to building reactive applications.
+Stream delegation approach to building reactive applications. Thinking of entire application in terms of async event chain.
