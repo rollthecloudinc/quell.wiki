@@ -2,6 +2,9 @@
 
 Describe the stream delegation pattern used throughout the platform.
 
+* Delegating events to streams
+* Attaching behavior to event streams
+
 ## Object Destructuring Pattern
 
 Describe object destructing pattern used throughout platform.
