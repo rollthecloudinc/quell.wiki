@@ -4,3 +4,4 @@ This document will describe strategies to translate all types of digital content
 ## Photos
 ## Videos
 ## Media Galleries
+## Navigation Menus
