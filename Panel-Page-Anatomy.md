@@ -1,3 +1,3 @@
 This document will describe the anatomy of a panel page document object. The document will explain key terminology such as; panel page, panel, pane, content plugin, settings, nested page, path, css file, layout, layout settings, style, style settings, etc.
 
-In Druid layout, content, and data exist as one forming a multi-dimensional, symbiotic relationship. Content publishers are empowered to layout and design content through a library of open source, extensible plugins.
+In Druid layout, content, and data exist as one forming a multi-dimensional, symbiotic relationship. Content publishers are empowered to layout and design content through a library of open source, extensible plugins. The Druid core provides plugins for arranging, uploading, and styling a diverse range web experiences. The web experiences which the platform supports is dynamic in nature and can be extended by creating custom plugins outside of the platform source code.
