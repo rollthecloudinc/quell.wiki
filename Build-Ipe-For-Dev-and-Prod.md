@@ -46,3 +46,5 @@ serverless deploy
 ```
 
 Serverless framework setup includes configuring for the target aws environment.
+
+With all this mind and working fairly well. The next step will be to further automate the deployment process. Most likely this will be done using github actions. It is important though to list in detail the entire process to have an understanding of how this can all be moved to an automated deployment mechanism. One that could potentially be reused or extended for other druid applications.
