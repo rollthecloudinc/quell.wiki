@@ -69,6 +69,8 @@ Navigate to cloudfront. Edit the distribution origin serving the current ipe rel
 
 The distribution status will change to pending as it updates cloud resources. Once the distribution status is complete it will be enabled. Once the distribution is enabled navigate to the invalidations tab. Create a new invalidation for files on the distribution using the pattern "/*".
 
+NOTE: I think that the static assets could be served directly from an s3 bucket instead. This would eliminate the need for cloudfront. Eliminating the need to cloudfront could also ptenetial eliminate the need for a vpc. The majority of costs associated with aws is for the vpc. Eliminating the vpc would provide significant cost reduction.
+
 ## Serverless Framework
 
 https://www.serverless.com/
