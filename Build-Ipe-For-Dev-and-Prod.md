@@ -33,4 +33,8 @@ Some background information on how the deployment is structured. The application
 
 The next part of this is to login to the target (dev or prod) AWS account.
 
-Navigate to s3. The bucket differs per environment. In dev the bucket is classifieds-ui-dev and prod its classifieds-ui-prod. Inside the bucket is a directory called apps. Inside that directory is a directory named ipe. Under the ipe directory is all the releases. The releases are named by the date of the release. Create a new directory for a release. Upload ONLY the client build files inside dist/ipe excluding the server and lambda directory if it exists inside the distribution.
+Navigate to s3. The bucket differs per environment. In dev the bucket is classifieds-ui-dev and prod its classifieds-ui-prod. Inside the bucket is a directory called apps. Inside that directory is a directory named ipe. Under the ipe directory is all the releases. The releases are named by the date of the release. Create a new directory for a release. Upload ONLY the client build files inside dist/ipe excluding the server and lambda directory if it exists inside the distribution. Copy the name of the new release directory.
+
+Navigate to cloudfront. Edit the distribution origin serving the current ipe release. Replace the previous release directory with the one that have been copied. Save the origin.
+
+The distribution status will change to pending as it updates cloud resources. Once the distribution status is complete it will be enabled. Once the distribution is enabled navigate to the invalidations tab. Create a new invalidation for files on the distribution using the pattern "/*".
