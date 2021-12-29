@@ -6,9 +6,10 @@ technologies:
 * Angular + Univeral Express
 * Serverless Framework | https://www.serverless.com/
 * AWS
-  * Cloudfront
-  * Lambda
-  * API Gateway
+  * Cloudfront | https://aws.amazon.com/cloudfront/
+  * s3 | https://aws.amazon.com/s3/
+  * Lambda | https://aws.amazon.com/lambda/
+  * API Gateway | https://aws.amazon.com/api-gateway/
 
 ## Architecture
 
@@ -51,9 +52,13 @@ The next part of this is to login to the target (dev or prod) AWS account.
 
 ### AWS s3
 
+https://aws.amazon.com/s3/
+
 Navigate to s3. The bucket differs per environment. In dev the bucket is classifieds-ui-dev and prod its classifieds-ui-prod. Inside the bucket is a directory called apps. Inside that directory is a directory named ipe. Under the ipe directory is all the releases. The releases are named by the date of the release. Create a new directory for a release. Upload ONLY the client build files inside dist/ipe excluding the server and lambda directory if it exists inside the distribution. Copy the name of the new release directory.
 
 ### AWS Cloudfront
+
+https://aws.amazon.com/cloudfront/
 
 Navigate to cloudfront. Edit the distribution origin serving the current ipe release. Replace the previous release directory with the one that have been copied. Save the origin.
 
