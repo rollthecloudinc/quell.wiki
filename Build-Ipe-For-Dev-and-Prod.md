@@ -19,3 +19,12 @@ cd bin
 chmod +x build.sh
 ./build.sh
 ```
+
+Build client, server, and lambda application.
+Replace xxx with cloudfront distribution for client assets.
+
+```bash
+ng run ipe:build --deployUrl="https://xxx.cloudfront.net/"
+ng run ipe:server --deployUrl="https://xxx.cloudfront.net/"
+ng run ipe:lambda:dev  --deployUrl="https://xxx.cloudfront.net/"
+```
