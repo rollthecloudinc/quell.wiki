@@ -44,3 +44,5 @@ The current manual modification process is now complete for aws. The last thing 
 ```bash
 serverless deploy
 ```
+
+Serverless framework setup includes configuring for the target aws environment.
