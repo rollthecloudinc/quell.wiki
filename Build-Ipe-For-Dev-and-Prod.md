@@ -4,11 +4,11 @@ This document will explain how to build and deploy the ipe project to production
 
 technologies:
 * Angular + Univeral Express
-* Serverless Framework
-* AWS s3
-* AWS Cloudfront
-* AWS Lambda
-* API Gateway
+* Serverless Framework | https://www.serverless.com/
+* AWS
+  * Cloudfront
+  * Lambda
+  * API Gateway
 
 ## Architecture
 
@@ -60,6 +60,8 @@ Navigate to cloudfront. Edit the distribution origin serving the current ipe rel
 The distribution status will change to pending as it updates cloud resources. Once the distribution status is complete it will be enabled. Once the distribution is enabled navigate to the invalidations tab. Create a new invalidation for files on the distribution using the pattern "/*".
 
 ## Serverless Framework
+
+https://www.serverless.com/
 
 The current manual modification process is now complete for aws. The last thing to do is upload the lambda to serve the univeral express angular application. To do this requires install serverless framework. Serverless framework should be install globally. After srverless express framework is installed a single command will deploy the lambda.
 
