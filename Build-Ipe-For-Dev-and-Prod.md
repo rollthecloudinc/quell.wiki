@@ -11,3 +11,11 @@ Install npm dependencies
 cd druid
 npm install
 ```
+
+Build druid core libraries
+
+```
+cd bin
+chmod +x build.sh
+./build.sh
+```
