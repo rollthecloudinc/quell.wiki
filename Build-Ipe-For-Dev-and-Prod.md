@@ -5,3 +5,9 @@ Clone github repo
 ```bash
 git clone git@github.com:ng-druid/platform.git druid
 ```
+
+Install npm dependencies
+```bash
+cd druid
+npm install
+```
