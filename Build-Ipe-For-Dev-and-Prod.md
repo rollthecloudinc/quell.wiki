@@ -68,6 +68,10 @@ The distribution status will change to pending as it updates cloud resources. On
 
 https://www.serverless.com/
 
+AWS services indirectly used:
+* Lambda | https://aws.amazon.com/lambda/
+* Api Gateway (http) | https://aws.amazon.com/api-gateway/
+
 The current manual modification process is now complete for aws. The last thing to do is upload the lambda to serve the univeral express angular application. To do this requires install serverless framework. Serverless framework should be install globally. After srverless express framework is installed a single command will deploy the lambda.
 
 ```bash
