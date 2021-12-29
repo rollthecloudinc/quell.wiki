@@ -38,3 +38,9 @@ Navigate to s3. The bucket differs per environment. In dev the bucket is classif
 Navigate to cloudfront. Edit the distribution origin serving the current ipe release. Replace the previous release directory with the one that have been copied. Save the origin.
 
 The distribution status will change to pending as it updates cloud resources. Once the distribution status is complete it will be enabled. Once the distribution is enabled navigate to the invalidations tab. Create a new invalidation for files on the distribution using the pattern "/*".
+
+The current manual modification process is now complete for aws. The last thing to do is upload the lambda to serve the univeral express angular application. To do this requires install serverless framework. Serverless framework should be install globally. After srverless express framework is installed a single command will deploy the lambda.
+
+```bash
+serverless deploy
+```
