@@ -28,3 +28,5 @@ ng run ipe:build --deployUrl="https://xxx.cloudfront.net/"
 ng run ipe:server --deployUrl="https://xxx.cloudfront.net/"
 ng run ipe:lambda:dev  --deployUrl="https://xxx.cloudfront.net/"
 ```
+
+Some background information on how the deployment is structured. The application is broken up into a express application and client side application. The client-side assets including all the JavaScript files will be placed on s3. There is a cloudfront edge distribution that makes those files publicly available. The application can run from the cloudfront distribution domain. However, doing so limits the application to only running in the browser. The second part of the deployment deploys a universal express application as a lambda. This enables the application to served from a lambda using server-side rendering for search optimization and supporting permalinks with preview content since the initial pages content will be physically rendered onto the page as html. 
