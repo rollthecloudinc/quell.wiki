@@ -4,7 +4,7 @@ This document will explain how to build and deploy the ipe project to production
 
 technologies:
 * Angular + Univeral Express
-* Serverless framework
+* Serverless Framework
 * AWS s3
 * AWS Cloudfront
 * AWS Lambda
