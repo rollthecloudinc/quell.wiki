@@ -5,6 +5,7 @@ This document will explain how to build and deploy the ipe project to production
 concepts
 * Deploy client-side Angular app on s3 / cdn and cloudfront edge distribution
 * Deploy Universal express Angular app on lambda with api gateway using serverless framework
+* Connecting Universal express app with client-side optimized cdn static build files.
 
 technologies:
 * Angular + Univeral Express
