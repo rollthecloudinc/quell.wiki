@@ -1,1 +1,1 @@
-w
+This document will explain how to build and deploy the ipe project to production. The document will also serve as a reference to deploy other independent projects using druid.
