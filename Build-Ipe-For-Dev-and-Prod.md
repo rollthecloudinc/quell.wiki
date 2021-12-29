@@ -1,6 +1,6 @@
 ## Summary
 
-This document will explain how to build and deploy the ipe project to dev and production aws environments. The document will also serve as a reference to deploy other independent projects using druid.
+This document will explain how to build and deploy the ipe project to dev and production aws environments. The document will also serve as a reference to deploy other independent projects using druid and even angular in general.
 
 concepts
 * Deploy client-side Angular app on s3 / cdn and cloudfront edge distribution
