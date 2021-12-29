@@ -8,7 +8,7 @@ technologies:
 * AWS s3
 * AWS Cloudfront
 * AWS Lambda
-* API gateway
+* API Gateway
 
 ## Architecture
 
