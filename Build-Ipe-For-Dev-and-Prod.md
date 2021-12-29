@@ -2,6 +2,14 @@
 
 This document will explain how to build and deploy the ipe project to production. The document will also serve as a reference to deploy other independent projects using druid.
 
+technologies:
+* Angular + Univeral Express
+* Serverless framework
+* AWS s3
+* AWS Cloudfront
+* AWS Lambda
+* API gateway
+
 ## Architecture
 
 Some background information on how the deployment is structured. The application is broken up into a express application and client side application. The client-side assets including all the JavaScript files will be placed on s3. There is a cloudfront edge distribution that makes those files publicly available. The application can run from the cloudfront distribution domain. However, doing so limits the application to only running in the browser. The second part of the deployment deploys a universal express application as a lambda. This enables the application to served from a lambda using server-side rendering for search optimization and supporting permalinks with preview content since the initial pages content will be physically rendered onto the page as html. Serving static assets from s3 significantly optimizes the application in contract to regenerating those assets with the lambda each and every time. The application also seems to run much more efficiently using cdn tom serve the assets linked to in the html responsible for the modern single page experience.
