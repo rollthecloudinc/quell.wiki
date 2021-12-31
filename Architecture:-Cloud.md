@@ -23,4 +23,6 @@ CDN for application static assets like images, css, and javascript files.
 
 ## Lambda
 
+https://aws.amazon.com/lambda/
+
 Renders serverless Angular universal application.
