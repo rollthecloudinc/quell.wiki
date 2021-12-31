@@ -12,7 +12,7 @@ Authentication and authorization for users.
 
 https://aws.amazon.com/opensearch-service/
 
-Search capabilities.
+Search capabilities and foundation for dynamic route discovery.
 
 ## S3
 
