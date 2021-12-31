@@ -13,3 +13,7 @@ Thread Reference: https://stackoverflow.com/questions/52270397/angular-6-angular
 Finally some progress:
 
 https://github.com/angular/angular/issues/20520
+
+Possible implementation code:
+
+https://gist.github.com/alvarotf/95ba4ad6355be50d28b338d51dec1683
