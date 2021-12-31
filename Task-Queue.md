@@ -17,3 +17,5 @@ https://github.com/angular/angular/issues/20520
 Possible implementation code:
 
 https://gist.github.com/alvarotf/95ba4ad6355be50d28b338d51dec1683
+
+Some of the state from the server side application needs to also be transfered over to reduce duplication and optimize. For example the requests to grab the panelpagelist items that are used to route the application should probably be transfered from the backend.
