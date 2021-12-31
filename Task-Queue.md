@@ -7,3 +7,5 @@ Universal server is not waiting long enough to allow page rendering. Need to ide
 Someone in a thread made an interesting point as to what could be the cause of this.
 
 > Yeah I did understand the problem, but this is often caused because of a server side error during SSR (not talking about the API, but the nodejs process doing SSR). If everything is fine server side, I'm not sure what could be causing the issue. 
+
+Thread Reference: https://stackoverflow.com/questions/52270397/angular-6-angular-universal-not-waiting-on-content-api-call
