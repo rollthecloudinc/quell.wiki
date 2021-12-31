@@ -25,4 +25,7 @@ CDN for application static assets like images, css, and javascript files.
 
 https://aws.amazon.com/lambda/
 
-Renders serverless Angular universal application.
+Hosts server-less function to render Angular universal express application.
+
+## API Gateway
+
