@@ -23,3 +23,19 @@ Some of the state from the server side application needs to also be transfered o
 I'm concerned though that when the pages catchall guard navigates to the requested page the server side is short circuiting causing the page to render prematurely. Need to investigate if this is indeed the case.
 
 The cause of the routing short circuit is resolving false on the gaurd. Even though the redirect is called when the canActivate gaurd resolves as false the page is "done" rendering. A url tree probably needs to be used instead.
+
+Query string params being included as part of params to panelpagelistitems open search template. This is causing an error. The query string params should be excluded. We could consider making them part of the match but that isn't currently supported anyway.
+
+```javascript
+  originalAction: {
+    type: '[PanelPageListItem] @ngrx/data/query-many',
+    payload: {
+      entityName: 'PanelPageListItem',
+      entityOp: '@ngrx/data/query-many',
+      data: 'path={"term":{"path.keyword":{"value":"/formly"}}}&path={"term":{"path.keyword":{"value":"/formly/kitchensink"}}}&path={"term":{"path.keyword":{"value":"/formly/kitchensink/v1?hello=world"}}}&site=ipe',
+      correlationId: 'CRID2'
+    }
+  }
+```
+
+
