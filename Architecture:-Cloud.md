@@ -13,3 +13,7 @@ Provides search capabilities.
 ## S3
 
 Provides document and natural form entity storage.
+Provides CDN for application static assets like images, css, and javascript files.
+
+## Lambda
+
