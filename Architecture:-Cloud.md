@@ -17,3 +17,4 @@ CDN for application static assets like images, css, and javascript files.
 
 ## Lambda
 
+Renders serverless Angular universal application.
