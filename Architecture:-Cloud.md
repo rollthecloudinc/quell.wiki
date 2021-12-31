@@ -4,16 +4,16 @@ This document will describe the curated cloud services being used and supported 
 
 ## Cognito
 
-Provides authentication and authorization for users.
+Authentication and authorization for users.
 
 ## Open Search
 
-Provides search capabilities.
+Search capabilities.
 
 ## S3
 
-Provides document and natural form entity storage.
-Provides CDN for application static assets like images, css, and javascript files.
+Document and natural form entity storage.
+CDN for application static assets like images, css, and javascript files.
 
 ## Lambda
 
