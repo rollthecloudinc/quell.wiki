@@ -4,8 +4,12 @@ This document will describe the curated cloud services being used and supported 
 
 ## Cognito
 
-Provides authentication and authorization services.
+Provides authentication and authorization for users.
 
 ## Open Search
 
+Provides search capabilities.
+
 ## S3
+
+Provides document and natural form entity storage.
