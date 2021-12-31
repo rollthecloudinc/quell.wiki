@@ -29,4 +29,4 @@ Hosts server-less function to render Angular universal express application.
 
 ## API Gateway
 
-Makes it possible for anyone to access an application.
+Makes it possible for anyone to access an application via the browser.
