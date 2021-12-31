@@ -32,4 +32,4 @@ Makes it possible for anyone to access an application via the browser.
 
 ## RDS
 
-Druid does not use relational databases. Instead data storage is distributed throughout other more appropriate, low cost, efficient, and modern cloud services. For example, open search and s3 storage combine to be a powerful scalable lower cost alternate traditional relational databases. 
+Druid does not use relational databases. Instead data storage is distributed throughout other more appropriate, low cost, efficient, and modern cloud services. For example, open search and s3 storage combine to be a feature rich scalable, low cost alternate when compared to traditional relational databases. 
