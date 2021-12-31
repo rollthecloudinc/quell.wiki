@@ -18,8 +18,7 @@ Search capabilities and foundation for dynamic route discovery.
 
 https://aws.amazon.com/s3/
 
-Document and natural form entity storage.
-CDN for application static assets like images, css, and javascript files.
+CDN for application static assets like images, css, and javascript files. Primary storage for saved content.
 
 ## Lambda
 
