@@ -33,3 +33,7 @@ Makes it possible for anyone to access an application via the browser.
 ## RDS
 
 Druid does not use relational databases. Instead data storage is distributed throughout other more appropriate, low cost, efficient, and modern cloud services. For example, open search and s3 storage combine to be a feature rich scalable, low cost alternate when compared to traditional relational databases. Furthermore, removing the need for schemas and storing data in natural form as JSON in many cases provides a much more delightful developer experience. Storage is greatly simplified when stored using schema-less options like s3 and open search.
+
+## Cloudfront
+
+Exposes private AWS cloud resources and services to the public facing web. For example, exposes s3 / CDN assets that are used as part of application build.
