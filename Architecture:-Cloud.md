@@ -1,0 +1,1 @@
+This document will describe the primary opinionated cloud services integrated with core.
