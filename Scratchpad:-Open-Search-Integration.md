@@ -1,4 +1,4 @@
-This is the original vert-go elastic search go template for panelpagelistitems.
+This is the original verti-go elastic search go template for panelpagelistitems.
 
 ```json
 { define "panelpages" }}
