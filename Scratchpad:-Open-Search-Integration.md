@@ -104,3 +104,15 @@ POST classified_panelpages/_search/template
  }
 }
 ```
+
+This is the template / script.
+
+```json
+POST _scripts/panelpagelistitems
+{
+  "script": {
+    "lang": "mustache",
+    "source": "{ \"from\": \"0\", \"size\": \"1000\", \"query\": { \"bool\": { \"filter\": [ { \"bool\": { \"must\": [ { \"bool\": { \"should\": [ {{#toJson}}path{{/toJson}} ] } } ] } } ] } } }"
+  }
+}
+```
