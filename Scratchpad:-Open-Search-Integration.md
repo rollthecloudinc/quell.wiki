@@ -161,3 +161,4 @@ This function inside the crud data service helper converts a query to a json rul
   }
 ```
 
+I think that the moment just implementing a valueQuery as part of the QueryMapping class to optionally select a value is enough.
