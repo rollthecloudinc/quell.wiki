@@ -161,4 +161,4 @@ This function inside the crud data service helper converts a query to a json rul
   }
 ```
 
-I think that the moment just implementing a valueQuery as part of the QueryMapping class to optionally select a value is enough.
+I think that the moment just implementing a valueQuery as part of the QueryMapping class to optionally select a value is enough. The queryValue will be a json path selector that is implemented using json path plus like in other parts of the platform.
