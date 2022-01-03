@@ -169,3 +169,9 @@ http://localhost:4000/opensearch/classified_panelpages/_search/template
 ```json
 {"id":"panelpagelistitems","params":{"path":"{\"term\":{\"path.keyword\":{\"value\":\"/formly/kitchensink/v1/blah\"}}}","site":"ipe"}}
 ```
+
+The query string is also being included which isn't right either.
+
+```json
+{"id":"panelpagelistitems","params":{"path":"{\"term\":{\"path.keyword\":{\"value\":\"/formly/kitchensink/v1/blah?hello","site":"ipe"}}
+```
