@@ -137,3 +137,27 @@ I think I may be going about this in the wrong way. Instead of making the open s
 
 I think this will actually be fairly straightforward. Instead of using the value an optional value transformer can be used. The value transformer accepts the value. The transformer can than transform the value anyway it wants.
 
+This function inside the crud data service helper converts a query to a json rules engine rule.
+
+```typescript
+
+  buildQueryRule({ params, config }: { params: QueryParams | string, config: CrudEntityConfigurationPlugin }): Observable<{ rule: Rule }> {
+    return new Observable<{ rule: Rule }>(obs => {
+      // const metadata = this.entityDefinitionService.getDefinition(this.entityName).metadata as CrudEntityMetadata<any, {}>;
+      const conditions: Array<NestedCondition> = [];
+      // KISS for now - use qs later - move to reusable function probably inside durl. First lets proof it out with one level.
+      if (typeof(params) === 'string') {
+        const pieces = params.split('&').map(p => p.split('=', 2)).reduce((p, [name, value]) => new Map<string, Array<any>>([ ...Array.from(p).filter(([k, _]) => k !== name) ,[ name, [ ...(p.has(name) ? p.get(name) : []), value ] ] ]), new Map<string, Array<any>>());
+        pieces.forEach((values, name) => 
+          conditions.push({ 
+            any: values.map(value => ({ fact: name === 'identity' ? 'identity' : 'entity', operator: config.queryMappings && config.queryMappings.has(name) && config.queryMappings.get(name).defaultOperator ? config.queryMappings.get(name).defaultOperator : 'equal', value, ...(name === 'identity' ? {} : { path: `$.${name}` }) }))
+           })
+        );
+      }
+      const rule = conditions.length > 0 ? new Rule({ conditions: { all: conditions }, event: { type: 'visible' } }) : undefined;
+      obs.next({ rule });
+      obs.complete();
+    });
+  }
+```
+
