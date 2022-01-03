@@ -118,3 +118,5 @@ POST _scripts/panelpagelistitems
 ```
 
 There are a few things here I'm not really a fan of. The first is the template has to be strpiped and escaped to be saved. This significantly reduces readability although a tool could be created to do this but that kind of deviates from the purpose of druid. The second is sending JSON in the query string. This is required at the moment because the crud query mechanism doesn't support array values. The path variable being used is broken up into array segments to match against existing panel page list items. Using this method of sending json tightly couples the query to open search. No longer can keyval be used unless a work around or conditional is implemented to change the behavior. That is a bit of a problem considering I would still like the demo to support discovery of panel page list items using idb / keyval.
+
+Mustache does not provide any elegant means to remove the trailing comma when looping through a list of string and building the should portion of the query by matching using each path as a term.
