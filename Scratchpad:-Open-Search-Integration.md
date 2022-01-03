@@ -179,3 +179,5 @@ The query string is also being included which isn't right either.
 The express proxies for s3 and open search need to include the bucket name (s3) and domain (open search) as part of the path. Those are currently hard coded in express so can't be used for other environments like prod at the moment.
 
 Another issue is that idb is not supported on the server.
+
+For the demo I'm able to circumvent that issue by only using the idb_keyval adaptor on the browser and excluding it from the server. For the purposes of the demo this works because everything everything is meant to be contained in the browser anyway.
