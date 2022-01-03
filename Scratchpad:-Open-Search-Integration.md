@@ -164,3 +164,8 @@ This function inside the crud data service helper converts a query to a json rul
 I think that the moment just implementing a valueQuery as part of the QueryMapping class to optionally select a value is enough. The queryValue will be a json path selector that is implemented using json path plus like in other parts of the platform.
 
 The crud adaptor open search template query also needs to support arrays. Currently it just uses the last value when multiple keys with the same name exists. Case and point as seen here with the optional arguments resulting in a 404 since no longer are the individual segments taken into account.
+
+http://localhost:4000/opensearch/classified_panelpages/_search/template
+```json
+{"id":"panelpagelistitems","params":{"path":"{\"term\":{\"path.keyword\":{\"value\":\"/formly/kitchensink/v1/blah\"}}}","site":"ipe"}}
+```
