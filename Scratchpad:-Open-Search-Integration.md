@@ -70,3 +70,37 @@ This is the original verti-go elastic search go template for panelpagelistitems.
 }
 {{end}}
 ```
+
+These are the current two variations being used as an open search template. One is to fetch all panel page list items using a wildcard match. The other is to fetch based on matching terms.
+
+```json
+POST classified_panelpages/_search/template
+{
+ "id": "panelpagelistitems",
+ "params": {
+   "path": {
+     "term": {
+       "path.keyword": {
+         "value": "/formly/marvel/char/select/v1"
+       }
+     }
+   }
+ }
+}
+```
+
+```json
+POST classified_panelpages/_search/template
+{
+ "id": "panelpagelistitems",
+ "params": {
+   "path": {
+     "wildcard": {
+       "path.keyword": {
+         "value": "*"
+       }
+     }
+   }
+ }
+}
+```
