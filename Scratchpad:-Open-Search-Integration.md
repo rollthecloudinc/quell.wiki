@@ -116,3 +116,5 @@ POST _scripts/panelpagelistitems
   }
 }
 ```
+
+There are a few things here I'm not really a fan of. The first is the template has to be strpiped and escaped to be saved. This significantly reduces readability although a tool could be created to do this but that kind of deviates from the purpose of druid. The second is sending JSON in the query string. This is required at the moment because the crud query mechanism doesn't support array values. The path variable being used is broken up into array segments to match against existing panel page list items. 
