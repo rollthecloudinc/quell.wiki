@@ -133,3 +133,5 @@ POST _scripts/panelpagelistitems2
 }
 ```
 
+I think I may be going about this in the wrong way. Instead of making the open search query compatible with the normalized crud query parsing perhaps it would be better to think about it from another perspective. The crud query for open search currently works. What has been broken is the idb query since the param values pass json compatible with open search template. Crud adaptors have queryMappings. The queryMappings are intended to be used to change the default behavior used to map a query param to a json rules engine rule.
+
