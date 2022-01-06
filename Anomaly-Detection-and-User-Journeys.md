@@ -1,0 +1,13 @@
+Translate user experience to text as a user journey 
+
+https://mermaid-js.github.io/mermaid/#/user-journey
+
+Translate state mutations to state diagram(s)
+
+https://mermaid-js.github.io/mermaid/#/stateDiagram
+
+Consume text into open search to provide suite of insights.
+
+* identify errors and trace back to origins
+* 
+
