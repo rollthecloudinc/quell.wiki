@@ -24,7 +24,7 @@ Long term goal is to create a platform that can learn and evolve automatically u
 * identify unusual behavior suspect to categories
   * bugs
   * hacking / security vulnerability
-* provide meaningful insights to site owners to improve experiences
+* provide visualizations of experiences to assist owners in improving experiences
 
 
 ## Reporting / Insights
