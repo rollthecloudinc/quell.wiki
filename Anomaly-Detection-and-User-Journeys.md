@@ -12,6 +12,9 @@ Long term goal is to create a platform that can learn and evolve automatically u
 ## Health Monitoring
 
 * identify explicit errors and trace to origins
+  * remote resource communication failures
+    * http requests 500, 400, etc.
+  * javascript errors, and warnings
 * baseline performance and deviation detection
   * outgoing http requests
   * datasource operation duration 
