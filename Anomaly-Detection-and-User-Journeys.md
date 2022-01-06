@@ -28,4 +28,4 @@ Long term goal is to create a platform that can learn and evolve automatically u
 ## Reporting / Insights
 
 * Visualizations of experiences
-  * Insights for owners to understand how visitors interact with content.
+  * Insights to understand how visitors interact with content.
