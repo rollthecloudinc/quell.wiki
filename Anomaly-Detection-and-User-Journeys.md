@@ -16,5 +16,7 @@ Long term goal is to create a platform that can learn and evolve automatically u
 
 ## Experience Monitoring
 
-* identify unusual behavior which could be sign of hacking or bugs
+* identify unusual behavior suspect to categories
+  * bugs
+  * hacking
 
