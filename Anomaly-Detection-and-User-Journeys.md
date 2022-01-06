@@ -10,5 +10,9 @@ Consume text into open search to provide suite of insights.
 
 ## Health Monitoring
 
-* identify errors and trace to origins
+* identify explicit errors and trace to origins
+
+## Experience Monitoring
+
+* identify unusual behavior which could be sign of hacking or bugs
 
