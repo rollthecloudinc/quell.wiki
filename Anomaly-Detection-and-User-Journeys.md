@@ -12,6 +12,7 @@ Long term goal is to create a platform that can learn and evolve automatically u
 ## Health Monitoring
 
 * identify explicit errors and trace to origins
+* baseline performance and deviation detection
 
 ## Experience Monitoring
 
