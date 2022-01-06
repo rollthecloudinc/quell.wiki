@@ -14,7 +14,7 @@ Long term goal is to create a platform that can learn and evolve automatically u
 * identify explicit errors and trace to origins
 * baseline performance and deviation detection
   * outgoing http requests
-  * datasource operation duration
+  * datasource operation duration 
 
 ## Experience Monitoring
 
@@ -22,3 +22,5 @@ Long term goal is to create a platform that can learn and evolve automatically u
   * bugs
   * hacking / security vulnerability
 
+
+## Reporting / Insights
