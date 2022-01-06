@@ -18,5 +18,5 @@ Long term goal is to create a platform that can learn and evolve automatically u
 
 * identify unusual behavior suspect to categories
   * bugs
-  * hacking
+  * hacking / security vulnerability
 
