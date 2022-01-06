@@ -8,6 +8,7 @@ https://mermaid-js.github.io/mermaid/#/stateDiagram
 
 Consume text into open search to provide suite of insights.
 
-* identify errors and trace back to origins
-* 
+* health monitoring
+ * errors, warnings
+ *  
 
