@@ -59,6 +59,10 @@ Every http request could be logged and pushed to s3. s3 provides cheap storage i
 * https://opensearch.org/docs/latest/observability/trace/index/
 * https://zipkin.io/pages/architecture.html
 
+instrumentation for vue which can be used as a reference to create an angular interceptor.
+
+https://github.com/elgris/zipkin-instrumentation-vue-resource
+
 ## Operational Panels
 
 Elastic search can be exposed to organizations. Orgs will be able to see default reporting and build their own reports using collected data. This way I don't have to build anything. It is basically all provided by open search and with open search integration with cognito that has already been wired up this should be easy yet powerful.
