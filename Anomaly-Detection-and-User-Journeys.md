@@ -1,5 +1,8 @@
 Many of the pieces needed for this are in open search. Identify the role each feature of open search dashboards plays and gaps not covered by open search features.
 
+What role does the app state place in all this?
+What role do dispatched events and side effects play?
+
 Translate user experience to text as a user journey 
 
 https://mermaid-js.github.io/mermaid/#/user-journey
