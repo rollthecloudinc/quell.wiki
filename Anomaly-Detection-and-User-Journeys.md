@@ -69,3 +69,5 @@ https://opensearch.org/docs/latest/observability/operational-panels/
 ## Open Search
 
 For cloud each domain / org needs aws account. Will need to automate creation of aws accounts and necessary resources.
+
+Does it make sense to be using cloudwatch and xray in that case? - varability of costs based on amount of data being collected - traffic.
