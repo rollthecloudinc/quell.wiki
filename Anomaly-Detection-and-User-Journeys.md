@@ -11,7 +11,7 @@ Long term goal is to create a platform that can learn and evolve automatically u
 
 ## Log Structure
 
-* who = 
+* who = Is who the visitor or actor
 * what =
 * where =
 * when =
