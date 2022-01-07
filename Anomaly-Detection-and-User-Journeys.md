@@ -24,6 +24,8 @@ Long term goal is to create a platform that can learn and evolve automatically u
 * datasources
 * http requests
 
+Every http request could be logged and pushed to s3. s3 provides cheap storage instead of clogging up open search with unnecessary data. When the data needs to be analyzed it can be loaded into elastic. In s3 there would be prefixes to create a hierarchy of calendar years. The date will be the primary top level facet to catalog the data. Other facets can be added using metadata attached to the s3 object.
+
 ## Experience Monitoring
 
 * identify unusual behavior suspect to categories
