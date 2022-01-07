@@ -11,6 +11,8 @@ Long term goal is to create a platform that can learn and evolve automatically u
 
 ## Log Structure
 
+https://opensearch.org/docs/latest/observability/log-analytics/
+
 * userId
 * device
 * location
