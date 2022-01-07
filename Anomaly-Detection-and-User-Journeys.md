@@ -55,4 +55,6 @@ https://opensearch.org/docs/latest/observability/trace/index/
 
 Elastic search can be exposed to organizations. Orgs will be able to see default reporting and build their own reports using collected data. This way I don't have to build anything. It is basically all provided by open search and with open search integration with cognito that has already been wired up this should be easy yet powerful.
 
+This will only be available for subscriptions in the cloud. It will probably require using dedicated open search domains to be most efficient and secure.
+
 https://opensearch.org/docs/latest/observability/operational-panels/
