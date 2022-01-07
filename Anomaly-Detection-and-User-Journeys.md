@@ -9,6 +9,14 @@ https://mermaid-js.github.io/mermaid/#/stateDiagram
 Consume text into open search to provide suite of insights.
 Long term goal is to create a platform that can learn and evolve automatically using machine learning and ai.
 
+## Global Log Info
+
+* who = 
+* what =
+* where =
+* why =
+* how =
+
 ## Health Monitoring
 
 * identify explicit errors and trace to origins
