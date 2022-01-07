@@ -1,4 +1,4 @@
-Many of the pieces needed for this are in open search. Just need to become familiar with them and figure out how they all fit together to achieve the ultimate goal.
+Many of the pieces needed for this are in open search. Identify the role each feature of open search dashboards plays and gaps not covered by open search features.
 
 Translate user experience to text as a user journey 
 
