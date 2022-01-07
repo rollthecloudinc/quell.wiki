@@ -67,3 +67,5 @@ This will only be available for subscriptions in the cloud. It will probably req
 https://opensearch.org/docs/latest/observability/operational-panels/
 
 ## Open Search
+
+For cloud each domain / org needs aws account. Will need to automate creation of aws accounts and necessary resources.
