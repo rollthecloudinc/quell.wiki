@@ -11,12 +11,12 @@ Long term goal is to create a platform that can learn and evolve automatically u
 
 ## Log Structure
 
-* user id
+* userId
 * device
 * location
 * ip
 * route
-* page
+* pageId
 * date
 
 ## Health Monitoring
