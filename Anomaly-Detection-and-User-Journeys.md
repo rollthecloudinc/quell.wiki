@@ -1,3 +1,5 @@
+Many of the pieces needed for this are in open search. Just need to become familiar with them and figure out how they all fit together to achieve the ultimate goal.
+
 Translate user experience to text as a user journey 
 
 https://mermaid-js.github.io/mermaid/#/user-journey
