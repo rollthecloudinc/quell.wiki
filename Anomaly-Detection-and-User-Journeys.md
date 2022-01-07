@@ -46,3 +46,7 @@ Every http request could be logged and pushed to s3. s3 provides cheap storage i
 
 * Visualizations of experiences
   * Insights to understand how visitors interact with content.
+
+## Trace Analytics
+
+https://opensearch.org/docs/latest/observability/trace/index/
