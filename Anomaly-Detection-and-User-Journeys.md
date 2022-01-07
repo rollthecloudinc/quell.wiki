@@ -20,6 +20,7 @@ Long term goal is to create a platform that can learn and evolve automatically u
   * datasource operation duration 
 
 ### Targets
+* global error handler
 * datasources
 * http requests
 
