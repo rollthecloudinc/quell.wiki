@@ -57,6 +57,7 @@ Every http request could be logged and pushed to s3. s3 provides cheap storage i
 ## Trace Analytics
 
 https://opensearch.org/docs/latest/observability/trace/index/
+https://zipkin.io/pages/architecture.html
 
 ## Operational Panels
 
