@@ -65,3 +65,5 @@ Elastic search can be exposed to organizations. Orgs will be able to see default
 This will only be available for subscriptions in the cloud. It will probably require using dedicated open search domains to be most efficient and secure.
 
 https://opensearch.org/docs/latest/observability/operational-panels/
+
+## Open Search
