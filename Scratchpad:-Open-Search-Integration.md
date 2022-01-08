@@ -182,4 +182,4 @@ Another issue is that idb is not supported on the server.
 
 For the demo I'm able to circumvent that issue by only using the idb_keyval adaptor on the browser and excluding it from the server. For the purposes of the demo this works because everything everything is meant to be contained in the browser anyway.
 
-There is a simpler way to do this. Just find the string or int in shin using a recursive discover process. 
+There is a simpler way to do this. Just find the string or int in json using a recursive discover process. I like that. Keep it kiss. Everyone loves kisses.
