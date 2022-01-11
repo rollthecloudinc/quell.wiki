@@ -1,0 +1,1 @@
+cost optimization for dev and prod local open search environments.
