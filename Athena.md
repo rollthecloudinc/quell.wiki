@@ -1,0 +1,1 @@
+Possibly using athena instead of or ontop of open search for route discovery. I think for now going with open search but research should be done on athena to see what advantages it might have in comparision to open search.
