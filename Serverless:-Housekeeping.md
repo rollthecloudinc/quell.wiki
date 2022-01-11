@@ -1,0 +1,1 @@
+https://github.com/claygregory/serverless-prune-plugin
