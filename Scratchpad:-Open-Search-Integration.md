@@ -184,6 +184,8 @@ For the demo I'm able to circumvent that issue by only using the idb_keyval adap
 
 There is a simpler way to do this. Just find the string or int in json using a recursive discover process. I like that. Keep it kiss. Everyone loves kisses.
 
-## Cost Optimiation
+## Cost Optimization
 
 Create cloud formation template from existing dev stack to easily tear down and bring up service when needed to avoid unnecessary cost. This will also make it possible to spin up parallel stacks for different purposes. For example, creating a domain to create a report, publish the report and after kill the stack.
+
+https://docs.aws.amazon.com/AWSCloudFormation/latest/UserGuide/aws-resource-opensearchservice-domain.html
