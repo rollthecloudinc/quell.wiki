@@ -186,4 +186,4 @@ There is a simpler way to do this. Just find the string or int in json using a r
 
 ## Cost Optimiation
 
-Create cloud formation template from existing dev stack to easily tear down and bring up service when needed to avoid unnecessary cost.
+Create cloud formation template from existing dev stack to easily tear down and bring up service when needed to avoid unnecessary cost. This will also make it possible to spin up parallel stacks for different purposes. For example, creating a domain to create a report, publish the report and after kill the stack.
