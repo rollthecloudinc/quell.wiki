@@ -42,7 +42,7 @@ skills and keywords related to resume.
 
 ## Undesired / Past Experience
 
-php
-magento
-drupal
-code igniter
+* php
+* magento
+* drupal
+* code igniter
