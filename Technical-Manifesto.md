@@ -1,7 +1,3 @@
-skills and keywords related to resume.
-
-Actually that is not what this is...
-
 Top of List
 * Angular
 * Serverless
