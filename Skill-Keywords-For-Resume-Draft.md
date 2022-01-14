@@ -7,6 +7,9 @@ skills and keywords related to resume.
 * undesired, past experience (legacy garbage)
 * overlaps between the two - carry over skills such as css and javascript
 
+There is also the laundry list of programming languages: c#, java, golang, nodejs, python
+- take it or leave it -- no preference really... as long as using modern solutions like building apis using known frameworks, libs, etc in each ecosystem. Although nodejs would probably be preference but companies are not creating apis with nodejs most likely java or c#.
+
 ## Categories
 * cloud
 * serverless
