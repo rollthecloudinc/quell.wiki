@@ -50,3 +50,4 @@ Probably things that should not match in search of documents related to position
 * drupal
 * code igniter
 * lamp
+* laravel (not trash in context of php ecosystem)
