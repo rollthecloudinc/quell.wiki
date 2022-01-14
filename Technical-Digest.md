@@ -1,6 +1,6 @@
 
 ## Foundation
+* JavaScript
 * HTML
-* Javascript
 * CSS
 
