@@ -3,6 +3,7 @@ skills and keywords related to resume.
 ## Groups
 * desired / current experience and intereset
 * current but undesired - java probably grails
+* -- between the two -- like mysql deal with it if I have to but rather be using alternative schemaless cloud storages
 * undesired, past experience (legacy garbage)
 * overlaps between the two - carry over skills such as css and javascript
 
