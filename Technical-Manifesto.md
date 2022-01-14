@@ -1,7 +1,7 @@
 Top of List
 * Angular
 * Serverless
-* Cloud
+* AWS
 
 ## Groups
 * desired / current experience and intereset
