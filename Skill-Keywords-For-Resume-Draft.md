@@ -43,6 +43,7 @@ skills and keywords related to resume.
 ## Undesired / Past Experience
 
 legacy trash as far I'm concern - no interest / negative effect on career expansion
+Probably things that should not match in search of documents related to positions.
 
 * php
 * magento
