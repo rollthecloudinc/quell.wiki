@@ -40,7 +40,7 @@ skills and keywords related to resume.
 * trace
 * log
 
-## Undesired / Past Experience
+## Undesired / Past Experience - legacy trash as far I'm concern - no interest / negative effect on career expansion
 
 * php
 * magento
