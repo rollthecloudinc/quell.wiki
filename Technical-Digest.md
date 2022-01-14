@@ -8,6 +8,6 @@
 ## Front-End
 
 Preference of Angular
-Other mvvm acceptable:
+but other mvvm acceptable:
 * React
 * Vue
