@@ -2,6 +2,7 @@ skills and keywords related to resume.
 
 Groups
 * desired / current experience and intereset
+* current but undesired - java probably grails
 * undesired, past experience (legacy garbage)
 * overlaps between the two - carry over skills such as css and javascript
 
