@@ -1,5 +1,10 @@
 skills and keywords related to resume.
 
+Groups
+* desired / current experience and intereset
+* undesired, past experience (legacy garbage)
+* overlaps between the two - carry over skills such as css and javascript
+
 * aws
 * serverless
 * angular
