@@ -11,6 +11,7 @@ skills and keywords related to resume.
 * serverless
 * aws (is this a category - probably...)
 * front-end / mvvm
+* back end / apis
 
 ## Current / Desired
 * aws
