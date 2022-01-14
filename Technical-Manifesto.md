@@ -6,6 +6,8 @@ Top of List
 Bottom of List
 * Containerization
 
+In the cloud paying for usage and not time hence serverless model.
+
 ## Groups
 * desired / current experience and intereset
 * current but undesired - java probably grails
