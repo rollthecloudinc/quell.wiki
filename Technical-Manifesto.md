@@ -1,7 +1,7 @@
 Top of List
 * Angular
 * Serverless
-* NoSQL
+* Cloud
 
 ## Groups
 * desired / current experience and intereset
