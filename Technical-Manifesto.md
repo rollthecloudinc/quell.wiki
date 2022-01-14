@@ -6,7 +6,7 @@ Top of List
 Bottom of List
 * Containerization
 
-In the cloud paying for usage and not time hence serverless model.
+In the cloud paying for usage and not time hence serverless model. Sometimes it can't be avoided but when possible usage always trumps time.
 
 ## Groups
 * desired / current experience and intereset
