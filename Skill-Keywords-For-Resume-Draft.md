@@ -5,6 +5,7 @@ Groups
 * undesired, past experience (legacy garbage)
 * overlaps between the two - carry over skills such as css and javascript
 
+## Current / Desired
 * aws
 * serverless
 * angular
