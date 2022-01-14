@@ -49,3 +49,4 @@ Probably things that should not match in search of documents related to position
 * magento
 * drupal
 * code igniter
+* lamp
