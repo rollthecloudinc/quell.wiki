@@ -1,5 +1,7 @@
 skills and keywords related to resume.
 
+Actually that is not what this is...
+
 ## Groups
 * desired / current experience and intereset
 * current but undesired - java probably grails
