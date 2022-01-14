@@ -6,6 +6,12 @@ Groups
 * undesired, past experience (legacy garbage)
 * overlaps between the two - carry over skills such as css and javascript
 
+Categories
+* cloud
+* serverless
+* aws (is this a category - probably...)
+* front-end / mvvm
+
 ## Current / Desired
 * aws
 * serverless
