@@ -39,3 +39,10 @@ skills and keywords related to resume.
 * monitor
 * trace
 * log
+
+## Undesired / Past Experience
+
+php
+magento
+drupal
+code igniter
