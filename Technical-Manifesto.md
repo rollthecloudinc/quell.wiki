@@ -2,6 +2,11 @@ skills and keywords related to resume.
 
 Actually that is not what this is...
 
+Top of List
+* Angular
+* Serverless
+* NoSQL
+
 ## Groups
 * desired / current experience and intereset
 * current but undesired - java probably grails
