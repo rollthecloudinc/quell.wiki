@@ -3,6 +3,9 @@ Top of List
 * Serverless
 * Cloud Services
 
+Bottom of List
+* Containerization
+
 ## Groups
 * desired / current experience and intereset
 * current but undesired - java probably grails
