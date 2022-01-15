@@ -1,0 +1,1 @@
+This document will describe the problems and solutions to transforming Druid into a orchestration platform for micro front-ends.
