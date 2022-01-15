@@ -1,1 +1,1 @@
-_never help anyone who is using outdated technology. Help is what perpetuates the legacy world. If no one helps anyone using these outdated techniques like php naturally they will cease to exist. Never help anyone with a php problem.
+Never help anyone who is using outdated technology. Help is what perpetuates the legacy world. If no one helps anyone using these outdated techniques like php naturally they will cease to exist. Never help anyone with a php problem.
