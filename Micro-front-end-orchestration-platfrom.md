@@ -2,4 +2,4 @@ This document will describe the problems and solutions to transforming Druid int
 
 What kubernetes is to the container world Druid will become to the front end world.
 
-Contextual info related to auth would be shared across embedded micro Frontenac.
+Contextual info related to auth would be shared across embedded micro Frontends.
