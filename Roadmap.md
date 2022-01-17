@@ -4,8 +4,14 @@ List of features and priorities internal use only.
 
 ### Cost Optimization
 ### Module Federation
+
+Druid as a micro-frontend shell. Embed external javascript created in any framework like react or vue using panel pages. Druid becomes the orchestration platform for combining, organizing, managing, and sharing common functionality between small, independent applications.
+
 ### Observability
 
+* logging
+* monitoring
+* tracing
 
 ## Demo App
 
