@@ -11,6 +11,7 @@ Druid as a micro-frontend shell. Embed external javascript created in any framew
 * layout creation
 * sharing state variables through context system
 * sharing authentication and authorization through pluggable architecture
+* pluggable, reusable datasources
 
 ### Observability
 
