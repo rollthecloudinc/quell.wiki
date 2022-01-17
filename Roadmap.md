@@ -1,5 +1,7 @@
 List of features and priorities internal use only.
 
+## Top Priorities
+
 * Cost Optimization
 * Module Federation
 * Observability
