@@ -5,13 +5,12 @@ List of features and priorities internal use only.
 ### Cost Optimization
 ### Module Federation
 
-Druid as a micro-frontend shell. Embed external javascript created in any framework like react or vue using panel pages. Druid becomes the orchestration platform for combining, organizing, managing, and sharing common functionality between small, independent front-end applications. This is comparable to what Kubernetes is to the container world. Additional possible support for applications created using Juypter notebooks.
+Druid as a micro-frontend shell. Embed external javascript created in any framework like react or vue using panel pages. Druid becomes the orchestration platform for combining, organizing, managing, and sharing common functionality between small, independent front-end applications. This is comparable to what Kubernetes is to the container world. Additional possible support for applications created using Juypter notebooks. Druid is in a unique position to handle such a task with several important parts already implemented.
 
-* pages
-* layout
-* context including auth info
-* auth integration using plugins shared current oidc
-* 
+* dynamic routing
+* layout creation
+* sharing state variables through context system
+* sharing authentication and authorization through pluggable architecture
 
 ### Observability
 
