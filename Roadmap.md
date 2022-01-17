@@ -1,5 +1,10 @@
 List of features and priorities internal use only.
 
+* Cost Optimization
+* Module Federation
+* Observability
+
+
 ## Demo App
 
 * Read and write to idb instead of remote APIs. This is nearly complete. Need to implement query for keyval crud adaptor. Once that is done register data service for panelpagelist using crud data service with idb so panel page discovery queries read from idb instead of remote elastic API abstracted by verti-go.
