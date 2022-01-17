@@ -2,9 +2,9 @@ List of features and priorities internal use only.
 
 ## Top Priorities
 
-* Cost Optimization
-* Module Federation
-* Observability
+### Cost Optimization
+### Module Federation
+### Observability
 
 
 ## Demo App
