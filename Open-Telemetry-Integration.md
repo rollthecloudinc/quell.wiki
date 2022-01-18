@@ -42,5 +42,7 @@
         * EXITED ..
         * ENTER panelpage[guid=b;version=2]
 
-Instrumentation for a panel page. Lower level would be instrumentation for a component.
-Instrumentation for ngrx events and most importantly entity events.
+## Instrumentation Opportunities
+
+* Instrumentation for a panel page render. Lower level would be instrumentation for a component.
+* Instrumentation for ngrx events and most importantly entity events.
