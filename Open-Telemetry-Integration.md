@@ -3,3 +3,41 @@
 * Lifcycle
 * Render pipeline
   * I think this is directly applicable to what I was trying to achieve with sparkle actually.
+
+
+## Original Spark Tracking
+
+* visitor BEGIN session
+  * WITH browser
+    * ENTERING panelpage[guid=a;version=1]
+        * RENDERING panel[guid=a;version=3]
+          * RENDERING pane[guid=a;version=1]
+            * RENDERING panelpage[guid=q;version=1]
+              * RENDERING panel[guid=d;version=1]
+                * RENDERING pane[guid=v;version=3]
+                  * RENDERED ..
+                  * VIEW ..
+                  * FOCUS input
+                    * TYPE text[value=hello]
+                  * RERENDERING pane[guid=v;version=3] - represents rerender?
+                    * RERENDERED ..
+                    * VIEW ..
+                    * FOCUS
+                * RENDERED ..
+                * VIEW ..
+              * RENDERED ..
+              * VIEW ..
+            * RENDERED ..
+            * VIEW ..
+          * RENDERED ..
+          * VIEW ..
+        * VIEW panel[guid=b;version=4]
+          * VIEW pane[guid=a;version=1]
+        * VIEW panel[guid=c;version=8]
+          * VIEW pane[guid=a;version=1]
+        * VIEW panel[guid=d;version=8]
+          * VIEW pane[guid=a;version=1]
+      * ENTERED ..
+      * EXITING panelpage
+        * EXITED ..
+        * ENTER panelpage[guid=b;version=2]
