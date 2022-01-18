@@ -5,7 +5,7 @@
   * I think this is directly applicable to what I was trying to achieve with sparkle actually.
 
 
-## Original Spark Tracking
+## Original Sparkle Tracking
 
 * visitor BEGIN session
   * WITH browser
