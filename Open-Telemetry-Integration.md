@@ -41,3 +41,5 @@
       * EXITING panelpage
         * EXITED ..
         * ENTER panelpage[guid=b;version=2]
+
+Instrumentation for a panel page. Lower level would be instrumentation for a component.
