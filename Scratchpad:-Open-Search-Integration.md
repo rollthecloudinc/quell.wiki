@@ -184,6 +184,8 @@ For the demo I'm able to circumvent that issue by only using the idb_keyval adap
 
 There is a simpler way to do this. Just find the string or int in json using a recursive discover process. I like that. Keep it kiss. Everyone loves kisses.
 
+Another idea which I actually really like is to create a custom operator that knows how to match an elastic search keyword term query and wildcard query. Also a combined operator where it attempts to match against multiple operators using any or any condition. I think this would be elegant way to easily support idb matching and query string in general with elastic search queries used in templates.
+
 ## Cost Optimization
 
 Create cloud formation template from existing dev stack to easily tear down and bring up service when needed to avoid unnecessary cost. This will also make it possible to spin up parallel stacks for different purposes. For example, creating a domain to create a report, publish the report and after kill the stack.
