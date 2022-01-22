@@ -11,6 +11,25 @@ do tel module?
 dopter
 
 
+Auto tracing using opentel js package.
+
+https://github.com/open-telemetry/opentelemetry-js
+
+note: BatchSpanProcessor can be used to batch traces which is probably what we want in prod.
+
+browser tracing setup
+
+https://opentelemetry.io/docs/instrumentation/js/getting-started/browser/
+
+server tracing setup
+
+https://opentelemetry.io/docs/instrumentation/js/getting-started/nodejs/
+
+otlp server registration and configuration
+
+https://opentelemetry.io/docs/instrumentation/js/exporters/
+
+
 ## Original Sparkle Tracking
 
 * visitor BEGIN session
