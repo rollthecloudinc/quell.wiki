@@ -6,6 +6,11 @@ vpc end-points are expensive. All the services currently being used are not usin
 
 # Open Search
 
+hourly + storage
+
+opportunity on dev to spin up when needed.
+on prod always should be available.
+
 # Cloudfront
 
 # Lambda
