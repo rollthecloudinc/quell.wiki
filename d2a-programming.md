@@ -8,6 +8,8 @@ This is a working example of such an application. All data is consumed via zero-
 
 https://e4cq5a4vfc.execute-api.us-east-1.amazonaws.com/dev-test-virtual-list-flex-v1/character/1011334
 
+# Zero-trust
+
 This programming model fully enforces modern cyber security best practices while also providing benefits of highly-available, scalable, simplified, low-cost, low-latency browser based applications.
 
 https://aws.amazon.com/security/zero-trust/
