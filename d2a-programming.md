@@ -18,7 +18,7 @@ https://aws.amazon.com/security/zero-trust/
 
 These are some curated technologies that fully support modern cyber security best practices like zero-trust, fine grained access control, and data encryption.
 
-# AWS Open search
+## AWS Open search
 
 Robust modern search solution that can completely replace a relational database for search operations and provides a slew of other powerful features like fine grained access control, template queries with params, faceting, etc.
 
@@ -28,7 +28,7 @@ AWS also offers their own hosted open search service in the cloud that is fairly
 
 https://aws.amazon.com/opensearch-service
 
-# AWS s3 object storage
+## AWS s3 object storage
 
 The cost of running open search domain in aws is astronomically less expensive than traditional relational databases with also a ton of features that those traditional relational databases don't have.
 
