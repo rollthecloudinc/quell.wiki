@@ -40,4 +40,18 @@ The demo provided above uses both these technologies and does so by making http 
 
 All of which have restful apis that can be used directly in browser using singed http requests. Additional investigation is needed regarding connecting to a websocket for pub/sub using this methodology without a middle layer for security.
 
+When no aws service fits the bill or migration to an aws service is more trouble than its worth. There are always lambda. Lambda provides a means to create custom apis and  augment events within aws such as; when an object is added to s3. Lambda supports many different languages such as; javascript, python, go, etc. Languages and frameworks with low cold start times are best for Lambda. Java/JVM and C#/.NET are not such languages and should probably be avoided. Although containers can also be used in Lambdas.
+
+https://aws.amazon.com/lambda/
+
+To expose lambdas to the outside world aws api gateway can be used. AWS api gateway provides a simple, low-cost means of making it possible to execute a http request and response compatible lambda functions.
+
+https://aws.amazon.com/api-gateway/
+
+Lambdas are key aspect to what is referred to as serverless computing. Serverless computing is another essential building block of allowing organizations to focus on apis and not the infrastructure since lambdas are auto scaling and completely managed in the cloud by the ecosystem vendor.
+
+A noteworthy mention for managing serverless computing like lambdas is serverless framework. Alternately the more direct route of using cloudfront templates or manually creating lambdas can be taken. Although manually creating lambdas in the console is probably not best for a well architected cloud environment only learning purposes.
+
+https://www.serverless.com/
+
 Lastly, although this discussion and approach has been centered on aws cloud. In theory the approach could also be used for any service or cloud vendor. However, the provider need implement key components like identity federation, fine grained access control, and signed http request to communicate with services within the ecosystem.
