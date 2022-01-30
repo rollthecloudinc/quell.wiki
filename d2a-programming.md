@@ -48,7 +48,11 @@ To expose lambdas to the outside world aws api gateway can be used. AWS api gate
 
 https://aws.amazon.com/api-gateway/
 
-Lambdas are key aspect to what is referred to as serverless computing. Serverless computing is another essential building block of allowing organizations to focus on apis and not the infrastructure since lambdas are auto scaling and completely managed in the cloud by the ecosystem vendor.
+Lambdas are key aspect to what is referred to as serverless computing. Serverless computing is another essential building block of allowing organizations to focus on apis and not the infrastructure since lambdas are auto scaling and completely managed in the cloud by the ecosystem vendor. 
+
+The demo provided above is actually being served via api gateway and lambda. The major advantage of this instead of using a static cdn is that server-side rendering environment is available. Therefore, SEO will not be impacted since the initial content will exist physically on the page. Although the demo above does not do this just yet there are some bugs to work out of the server-side rendering related to waiting until the page is "complete". For internal applications where SEO isn't necessary s3+cloudfront is the way to go. The browser webpack compiled javascript for the above demo is being served from cloudfront cdn.
+
+https://aws.amazon.com/cloudfront/
 
 A noteworthy mention for managing serverless computing like lambdas is serverless framework. Alternately the more direct route of using cloudfront templates or manually creating lambdas can be taken. Although manually creating lambdas in the console is probably not best for a well architected cloud environment only learning purposes.
 
