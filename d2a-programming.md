@@ -1,24 +1,22 @@
-# Overview
+This document will provide a modern recipe for building highly available, scalable, low-latency, low-cost serverless user/customer centric cyber secured browser experiences in the cloud. A prototype application will be provided for reference and curated list of solutions for common development problems will be provided.
 
-d2a *(direct 2 amazon)* programming is a change in the way browser based applications communicate with services. Traditionally there has been a false desire to create a middle layer of restful APIs or micro-services. However, with the evolution of the cloud and especially the innovations of AWS no longer this is necessary. Instead the costs and complexity of applications can be decreased while actively increasing scalability using secure, direct communication with services in the cloud in the browser alone. The entire monolithic or complex ecosystem of restful monoliths and/or complex containerized micro-services can be replaced with d2a. This frees up an organizations ability to focus on user experiences rather than architecting unnecessary domain modeled middle-men between the browser and cloud services. This is realized through signed http requests. All outgoing http requests can be signed to cement a zero-trust link between a browser application and cloud service such as aws. Applications built on this model allow organizations to focus completely on front-end development and aws cloud instead of managing complex, convoluted containers in kubernetes or legacy restful apis on outdated technologies.
+d2a *(direct 2 amazon)* programming is a change in the way browser based applications communicate with services. Traditionally there has been a false desire to create a middle layer of restful APIs or micro-services. However, with the evolution of the cloud and especially the innovations of AWS no longer this is necessary. Instead the costs and complexity of applications can be decreased while actively increasing scalability using secure, direct communication with services in the cloud in the browser alone. 
 
-# d2a Functional Prototype
+The entire monolithic or complex ecosystem of restful monoliths and/or complex containerized micro-services can be replaced with d2a. This frees up an organizations ability to focus on user experiences rather than architecting unnecessary domain modeled middle-men between the browser and cloud services. This is realized through signed http requests. All outgoing http requests can be signed to cement a zero-trust link between a browser application and cloud service such as aws. Applications built on this model allow organizations to focus completely on user experience and cloud instead of managing complex, convoluted containers in kubernetes or legacy restful apis on outdated technologies.
 
 This is a working example of such an application. All data is consumed via zero-trust signed http requests to aws in the browser.
 
 https://e4cq5a4vfc.execute-api.us-east-1.amazonaws.com/dev-test-virtual-list-flex-v1/character/1011334
 
-# Zero-trust
-
 This programming model fully enforces modern cyber security best practices while also providing benefits of highly-available, scalable, simplified, low-cost, low-latency browser based applications.
 
 https://aws.amazon.com/security/zero-trust/
 
-# Technologies
+The foundation of this approach and central most important aspect is security. AWS Cognito provides the capabilities necessary to achieve zero-trust links between a browser and aws cloud api. The innovation that is central this is federated security or federated identities in cognito. Federated identities allow authorization systems outside aws to transparently authenticate users and map them to roles with policies to grant access to aws cloud resources like a specific service or operation.
 
-These are some curated technologies that fully support modern cyber security best practices like zero-trust, fine grained access control, and data encryption.
+https://docs.aws.amazon.com/cognito/latest/developerguide/cognito-identity.html
 
-## Search
+Following is a curated list of highly available, scalable, low-cost, low latency aws services to replace more traditional relational databases or even more recent nosql solutions like mongo. All services on aws cloud can be used in combination with identity federation to have fine grained control over operations unauthenticated and authenticated users can perform on any given cloud service.
 
 Robust modern search solution that can completely replace a relational database for search operations and provides a slew of other powerful features like fine grained access control, template queries with params, faceting, etc.
 
@@ -28,10 +26,18 @@ AWS also offers their own hosted open search service in the cloud that is fairly
 
 https://aws.amazon.com/opensearch-service
 
-## Document Storage
-
 The cost of running open search domain in aws is astronomically less expensive than traditional relational databases with also a ton of features that those traditional relational databases don't have.
 
 Open search is really not meant for master document storage. For storing master documents like entities traditionally stored across a complex entanglement of relational tables a simple solution would be AWS s3 object storage. That complex entanglement can be made simple and straight-forward by simply storing documents/entities in natural form as json in s3.
 
 https://aws.amazon.com/pm/serv-s3
+
+The demo provided above uses both these technologies and does so by making http requests directly in the browser with a simple server-side proxy to circumvent CORS directly to aws apis. There are several other technologies that could be relevant building a full featured web experience. The detail will be left out but below are a few other aws services for common use cases in web development.
+
+* queue | AWS SQS | | https://aws.amazon.com/sqs/
+* email | AWS SES | https://aws.amazon.com/ses/
+* notifications (pub/sub) | https://aws.amazon.com/sns
+
+All of which have restful apis that can be used directly in browser using singed http requests. Additional investigation is needed regarding connecting to a websocket for pub/sub using this methodology without a middle layer for security.
+
+Lastly, although this discussion and approach has been centered on aws cloud. In theory the approach could also be used for any service or cloud vendor. However, the provider need implement key components like identity federation, fine grained access control, and signed http request to communicate with services within the ecosystem.
