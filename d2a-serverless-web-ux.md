@@ -6,7 +6,7 @@ The entire monolithic or complex ecosystem of restful monoliths and/or complex c
 
 This is a working example of such an application. All data is consumed via zero-trust signed http requests to aws in the browser.
 
-https://e4cq5a4vfc.execute-api.us-east-1.amazonaws.com/dev-test-virtual-list-flex-v1/character/1011334
+https://uhf0kayrs4.execute-api.us-east-1.amazonaws.com/dev-test-virtual-list-flex-v1/character/1011334
 
 This programming model fully enforces modern cyber security best practices while also providing benefits of highly-available, scalable, simplified, low-cost, low-latency browser based applications.
 
