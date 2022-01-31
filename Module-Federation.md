@@ -9,8 +9,10 @@ Module federation features
 
 These are the three established / known tiers of module federation as they relate to druid platform plugins.
 
-# Context
+# Plugins
 
-# Content Type
+## Context
 
-# Alias
+## Content Type
+
+## Alias
