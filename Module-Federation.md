@@ -7,12 +7,14 @@ Module federation features
 * Layout
 * Dynamic Routing
 
-These are the three established / known tiers of module federation as they relate to druid platform plugins.
-
 # Plugins
+
+These are the three established / known tiers of module federation as they relate to druid platform plugins.
 
 ## Context
 
 ## Content Type
 
 ## Alias
+
+# Shared
