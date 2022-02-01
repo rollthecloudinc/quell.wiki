@@ -41,7 +41,7 @@ outsider
 
 Lower level routing strategy independent of panel pages to simply take a route discovery and map it to a remote module.
 
-alien module
+alienalias module
 - alien alias
 
 # Shared
