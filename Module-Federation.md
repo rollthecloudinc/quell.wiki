@@ -15,18 +15,6 @@ These are the three established / known tiers of module federation as they relat
 
 Load new functionality at runtime into the panel page editor. Plugins in federated module become available immediately.
 
-guest
-- module context
-
-tenant - long term visitor
-- module context
-
-invader
-- module context
-
-visitor
-- module context
-
 tractorbeam
 - module context
 
