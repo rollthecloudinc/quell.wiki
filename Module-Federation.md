@@ -19,8 +19,12 @@ Load new functionality at runtime into the panel page editor. Plugins in federat
 
 Drag and drop content panes that are references to remote applications.
 
+outsider module
+
 ## Alias
 
 Lower level routing strategy independent of panel pages to simply take a route discovery and map it to a remote module.
+
+alienalias module
 
 # Shared
