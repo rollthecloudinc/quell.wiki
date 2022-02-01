@@ -27,6 +27,9 @@ invader
 visitor
 - module context
 
+tractorbeam
+- module context
+
 ## Content Type
 
 Drag and drop content panes that are references to remote applications.
