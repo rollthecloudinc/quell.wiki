@@ -16,7 +16,7 @@ These are the three established / known tiers of module federation as they relat
 Load new functionality at runtime into the panel page editor. Plugins in federated module become available immediately.
 
 guest
-- guest context
+- module context
 
 ## Content Type
 
