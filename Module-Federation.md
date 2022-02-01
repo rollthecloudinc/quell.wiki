@@ -18,6 +18,15 @@ Load new functionality at runtime into the panel page editor. Plugins in federat
 guest
 - module context
 
+tenant - long term visitor
+- module context
+
+invader
+- module context
+
+visitor
+- module context
+
 ## Content Type
 
 Drag and drop content panes that are references to remote applications.
