@@ -1,5 +1,6 @@
 ## Content Types
-* Snippet
-* Form Elements
-* Datasource
-* Outside App
+
+## Snippet
+## Form Elements
+## Datasource
+## Outside App
