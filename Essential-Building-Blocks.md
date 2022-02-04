@@ -1,7 +1,7 @@
 ## Aliases
 
-## Panel Page
-## Alien
+### Panel Page
+### Alien
 
 ## Content Types
 
