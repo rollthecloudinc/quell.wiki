@@ -6,3 +6,7 @@
 ### Outside App
 
 ## Crud Adaptors
+
+### Rest
+### AWS s3
+### AWS Open Search
