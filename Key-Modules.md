@@ -19,6 +19,11 @@ These are modules or base modules (collection like aw*) that provide key functio
 
 * alias
 
+Implementations:
+
+* pagealias
+* alienalias
+
 # Datasource
 
 * datasource
