@@ -31,3 +31,5 @@ npm publish dist/{lib}
   * Publish all libs to npm repository
 
 In the future these workflows will broken up into independent build processes probably using github actions. For the time being kiss using manual shell scripts.
+
+Major disadvanage of the current shell scripts is it can be difficult to identify failures and creating a new lib requires adding it manually to these scripts below dependencies. there is probably a better way to do this possibly even use a dependency graph with introspection to coordinate the sequence of the lib builds.
