@@ -25,3 +25,9 @@ These are modules or base modules (collection like aw*) that provide key functio
 * awos
 * awcog
 * awcog
+
+# Module Federation
+
+* alienalias
+* outsider
+* tractorbeam
