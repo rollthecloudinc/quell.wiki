@@ -66,6 +66,10 @@ Implementations:
 * awos
 * aws3
 
+## Rest
+
+* rest
+
 # App Orchestration
 
 ## Module Federation
