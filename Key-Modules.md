@@ -32,6 +32,13 @@ Implementations:
 
 # Persistence
 
+## Refinery
+
+* refinery
+
+Implementations:
+* crud
+
 ## Crud
 
 * crud
@@ -40,13 +47,6 @@ Implementations
 * aws3
 * awos
 * rest
-
-## Refinery
-
-* refinery
-
-Implementations:
-* crud
 
 # Search
 
