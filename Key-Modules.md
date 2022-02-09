@@ -30,17 +30,7 @@ Implementations:
 * pagealias
 * alienalias
 
-# Data Persistence and Search
-
-## Datasource
-
-* datasource
-
-Implementations:
-* transform
-* crud
-* loop
-* rest
+# Persistence
 
 ## Crud
 
@@ -58,7 +48,19 @@ Implementations
 Implementations:
 * crud
 
-# Cloud Storage
+# Search
+
+## Datasource
+
+* datasource
+
+Implementations:
+* transform
+* crud
+* loop
+* rest
+
+# Storage
 
 ## AWS
 
