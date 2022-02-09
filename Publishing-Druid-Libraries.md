@@ -1,4 +1,4 @@
-# Publishing to Local Repo
+# Local Repo Setup
 
 Add .npmrc file to project.
 
