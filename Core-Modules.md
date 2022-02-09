@@ -13,6 +13,8 @@ There should also be a page discussing key contributed modules like NgRx and pat
 
 # Extensibility
 
+Modules that play a key role in external programmatic customization without hacking core.
+
 ## Plugin
 
 * plugin
