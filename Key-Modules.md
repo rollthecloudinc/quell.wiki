@@ -34,9 +34,20 @@ Implementations:
 * loop
 * rest
 
+# Crud
+
+* crud
+
+Implementations
+* aws3
+* awos
+* rest
+
 # Refinery
 
 * refinery
+
+Implementations:
 * crud
 
 # AWS
