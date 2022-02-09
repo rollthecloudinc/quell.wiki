@@ -6,6 +6,8 @@ There should also be a page discussing key contributed modules like NgRx and pat
 
 # Security
 
+Modules that provide critical security capabilities.
+
 ## Auth
 
 * auth
