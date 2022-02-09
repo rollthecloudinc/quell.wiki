@@ -27,6 +27,7 @@ Implementations:
 * transform
 * crud
 * loop
+* rest
 
 # Refinery
 
