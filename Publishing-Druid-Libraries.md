@@ -30,4 +30,4 @@ npm publish dist/{lib}
 * bin/publish_libs.sh
   * Publish all libs to npm repository
 
-In the future these workflows will broken up into independent build processes probably using github actions. For the time being kiss using manually shell scripts.
+In the future these workflows will broken up into independent build processes probably using github actions. For the time being kiss using manual shell scripts.
