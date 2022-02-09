@@ -30,9 +30,9 @@ These are modules or base modules (collection like aw*) that provide key functio
 
 # AWS
 
+* awcog
 * awos
-* awcog
-* awcog
+* aws3
 
 # Module Federation
 
