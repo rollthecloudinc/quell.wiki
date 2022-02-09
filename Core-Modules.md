@@ -44,6 +44,8 @@ Implementations:
 
 # Persistence
 
+Modules that save data.
+
 ## Refinery
 
 * refinery
@@ -62,6 +64,8 @@ Implementations
 
 # Search
 
+Modules that search data.
+
 ## Datasource
 
 * datasource
@@ -74,6 +78,8 @@ Implementations:
 
 # Storage
 
+Modules that provide data stores.
+
 ## AWS
 
 * awcog
@@ -84,11 +90,15 @@ Implementations:
 
 ## Module Federation
 
+Modules that facilitate using Druid as a shell and embedding independent applications and modules.
+
 * alienalias
 * outsider
 * tractorbeam
 
 # Publishing
+
+Modules that make it possible for site builders to create Angular pages without coding.
 
 ## PanelPage
 
