@@ -29,6 +29,12 @@ Modules that play a key role in external programmatic customization without hack
 
 * attributes
 
+## Parsing
+
+* dparam
+* durl
+* token
+
 # Routing
 
 Modules responsible for routing requests to the appropriate module and component.
