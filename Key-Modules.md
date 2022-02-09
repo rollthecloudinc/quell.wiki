@@ -58,17 +58,13 @@ Implementations
 Implementations:
 * crud
 
-# Data Storage
+# Cloud Storage
 
 ## AWS
 
 * awcog
 * awos
 * aws3
-
-## Rest
-
-* rest
 
 # App Orchestration
 
