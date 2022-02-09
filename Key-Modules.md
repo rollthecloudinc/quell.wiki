@@ -15,6 +15,10 @@ These are modules or base modules (collection like aw*) that provide key functio
 
 * context
 
+# Datasource
+
+* datasource
+
 # Refinery
 
 * refinery
@@ -31,3 +35,12 @@ These are modules or base modules (collection like aw*) that provide key functio
 * alienalias
 * outsider
 * tractorbeam
+
+# PanelPage
+
+* panels
+* render
+* panelpage
+* editablepane
+* pages
+* pagealias
