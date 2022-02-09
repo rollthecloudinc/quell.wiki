@@ -2,6 +2,8 @@ key modules
 
 These are modules or base modules (collection like aw*) that provide key functionality and in many cases can be used mostly independent of many other druid modules. This will lay the ground work for dedicates pages for each of these features/categories.
 
+There should also be a page discussing key contributed modules like NgRx and patterns.
+
 # Security
 
 ## Auth
