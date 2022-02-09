@@ -29,6 +29,8 @@ Modules that play a key role in external programmatic customization without hack
 
 # Routing
 
+Modules responsible for routing requests to the appropriate module and component.
+
 ## Alias
 
 * alias
