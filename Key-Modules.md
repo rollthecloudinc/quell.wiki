@@ -66,7 +66,7 @@ Implementations:
 * awos
 * aws3
 
-# Micro app Orchestration
+# App Orchestration
 
 ## Module Federation
 
