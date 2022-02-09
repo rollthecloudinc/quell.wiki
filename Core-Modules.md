@@ -74,7 +74,7 @@ Implementations:
 * awos
 * aws3
 
-# App Orchestration
+# Orchestration
 
 ## Module Federation
 
@@ -82,7 +82,7 @@ Implementations:
 * outsider
 * tractorbeam
 
-# Content Publishing
+# Publishing
 
 ## PanelPage
 
