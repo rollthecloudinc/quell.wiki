@@ -48,3 +48,4 @@ These are modules or base modules (collection like aw*) that provide key functio
 * editablepane
 * pages
 * pagealias
+* layout
