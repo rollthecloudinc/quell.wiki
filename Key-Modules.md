@@ -7,6 +7,14 @@ These are modules or base modules (collection like aw*) that provide key functio
 * auth
 * odic
 
+# Plugin
+
+* plugin
+
+# Context
+
+* context
+
 # Refinery
 
 * refinery
