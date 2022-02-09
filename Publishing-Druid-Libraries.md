@@ -10,3 +10,15 @@ Add .npmrc file to project.
 This is currently using a local repository for initial testing.
 
 https://verdaccio.org/
+
+# Build lib for prod
+
+```bash
+ng run {lib}:build:production
+```
+
+# Publish lib
+
+```bash
+npm publish dist/{lib}
+```
