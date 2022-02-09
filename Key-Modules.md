@@ -23,6 +23,11 @@ These are modules or base modules (collection like aw*) that provide key functio
 
 * datasource
 
+Implementations:
+* transform
+* crud
+* loop
+
 # Refinery
 
 * refinery
