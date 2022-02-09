@@ -2,20 +2,26 @@ key modules
 
 These are modules or base modules (collection like aw*) that provide key functionality and in many cases can be used mostly independent of many other druid modules. This will lay the ground work for dedicates pages for each of these features/categories.
 
-# Auth
+# Security
+
+## Auth
 
 * auth
 * odic
 
-# Plugin
+# Extensibility
+
+## Plugin
 
 * plugin
 
-# Context
+## Context
 
 * context
 
-# Alias
+# Routing
+
+## Alias
 
 * alias
 
@@ -24,7 +30,9 @@ Implementations:
 * pagealias
 * alienalias
 
-# Datasource
+# Data Persistence and Search
+
+## Datasource
 
 * datasource
 
@@ -34,7 +42,7 @@ Implementations:
 * loop
 * rest
 
-# Crud
+## Crud
 
 * crud
 
@@ -43,26 +51,32 @@ Implementations
 * awos
 * rest
 
-# Refinery
+## Refinery
 
 * refinery
 
 Implementations:
 * crud
 
-# AWS
+# Data Storage
+
+## AWS
 
 * awcog
 * awos
 * aws3
 
-# Module Federation
+# Micro app Orchestration
+
+## Module Federation
 
 * alienalias
 * outsider
 * tractorbeam
 
-# PanelPage
+# Content Publishing
+
+## PanelPage
 
 * panels
 * render
