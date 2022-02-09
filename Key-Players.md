@@ -46,7 +46,7 @@ Implementations:
 
 # Persistence
 
-Modules that save data.
+Internal framework for saving data across multiple storages using a clear, well defined interface.
 
 ## Refinery
 
@@ -66,7 +66,7 @@ Implementations
 
 # Search
 
-Modules that search data.
+Internal framework for querying data across multiple storages using a clear, well defined interface.
 
 ## Datasource
 
