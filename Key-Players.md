@@ -80,7 +80,7 @@ Implementations:
 
 # Storage
 
-Modules that provide data stores.
+Crud based implementations to easily store information in the cloud or otherwise.
 
 ## AWS
 
