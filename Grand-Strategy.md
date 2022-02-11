@@ -5,3 +5,4 @@ Steps to achieve hosting goals:
 * Identify cause of panel pages not rendering after publishing packages using partial compilation.
 * Identity cause of server-side rendering being cut short.
 * Investigate alternatives to replace using proxy for aws services to circumvent CORS.
+* Work though any issues discovered with pre-rendering process.
