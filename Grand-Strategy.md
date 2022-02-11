@@ -6,3 +6,4 @@ Steps to achieve hosting goals:
 * Identity cause of server-side rendering being cut short.
 * Investigate alternatives to replace using proxy for aws services to circumvent CORS.
 * Work though any issues discovered with pre-rendering process.
+* Research and Strategize workflow location or cross vendor compatibility.
