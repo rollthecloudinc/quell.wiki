@@ -1,0 +1,1 @@
+When panel page is saved kick-off workflow to pre-render and upload to web experience group s3 bucket. This will provide a performant low cost, highly available, scalable and SEO friendly alternative to real-time server-side rendering. Effectively utilizing the concept of warm caching for all panel pages created.
