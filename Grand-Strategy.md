@@ -7,3 +7,8 @@ Steps to achieve hosting goals:
 * Investigate alternatives to replace using proxy for aws services to circumvent CORS.
 * Work though any issues discovered with pre-rendering process.
 * Research and Strategize workflow location or cross vendor compatibility.
+
+Going Further
+
+* Implement tractorbeam to load external Angular applications.
+* Create separate project with decentralized plugins like gundb integration for crud and datasource.
