@@ -37,6 +37,7 @@ Is it possible to use different terminology based on each letter in druid?
 
 other options:
 
+* r = reliable = highly available / always available
 * i = inexpensive = same as low cost
 
 Didn't even realize it but ui is actually part of the name. hmm...
