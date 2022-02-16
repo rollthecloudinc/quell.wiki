@@ -6,7 +6,7 @@ How does druid achieve this goals specifically.
 
 # Dependable
 
-Highly available, infinitely scalable low-latency across all tiers.
+Highly available, infinitely scalable with low-latency across all tiers.
 
 # Responsive
 
