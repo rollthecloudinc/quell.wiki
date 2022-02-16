@@ -1,5 +1,7 @@
 ## D r u i d
 
+Is a…
+
 # Dependable
 
 Highly available, infinitely scalable with low-latency across all tiers.
