@@ -5,9 +5,21 @@ How does druid achieve this goals specifically.
 ## D r u i d
 
 # Dependable
+
+Highly available
+
 # Responsive
+
+performant, optimized
+
 # User Centric
+
+delightful experience for everyone involved from user to developer.
+
 # Inexpensive
+
+Low-cost without sacrifice
+
 # ?
 
 
