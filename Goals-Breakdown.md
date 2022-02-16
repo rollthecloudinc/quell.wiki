@@ -21,7 +21,7 @@ Is it possible to use different terminology based on each letter in druid?
 * d = delightful | data
 * r = responsive | refined
 * u = user
-* i = interface
+* i = interface | internet
 * d = delivery
 
 Didn't even realize it but ui is actually part of the name. hmm...
