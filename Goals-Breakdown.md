@@ -19,7 +19,7 @@ How does druid achieve this goals specifically.
 Is it possible to use different terminology based on each letter in druid?
 
 * d = delightful
-* r =
+* r = responsive | reactive
 * u = user
 * i = interface
 * d =
