@@ -24,7 +24,7 @@ Is it possible to use different terminology based on each letter in druid?
   * users
     * performant, responsive, optimized
   * developers
-    * Vetted powerful tech stack
+    * Curated tech w/ endless extension capabiltiies
 * r = responsive | refined
 * u = user
 * i = interface | internet
