@@ -48,9 +48,9 @@ other
 
 * d = dependable = highly available / always available
 * r = responsive = performant, optimized
-* u
+* u = user experience
 * i = inexpensive = same as low cost
-* d
+* d = 
 
 
 Didn't even realize it but ui is actually part of the name. hmm...
