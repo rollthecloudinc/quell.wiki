@@ -22,5 +22,4 @@ Low-cost without sacrifice.
 
 Low dependance on specific infrastructure configurations or environments.
 
-   B r o w s e r 
-E x p e r i e n c e
+W e b A p p
