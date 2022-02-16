@@ -20,9 +20,11 @@ Is it possible to use different terminology based on each letter in druid?
 
 * d = delightful
 * r =
-* u =
-* i =
+* u = user
+* i = interface
 * d =
+
+Didn't even realize it but ui is actually part of the name. hmm...
 
 
 
