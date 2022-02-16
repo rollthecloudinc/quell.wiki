@@ -2,7 +2,7 @@ Create low cost, scalable, highly available, performant, and delightful modern w
 
 How does druid achieve this goals specifically.
 
-## Tiers
+## D r u i d
 
 # Dependable
 # Responsive
