@@ -2,17 +2,27 @@ Create low cost, scalable, highly available, performant, and delightful modern w
 
 How does druid achieve this goals specifically.
 
-tiers
+# Tiers
 
-# low-cost
+## Low Cost
 
-# highly available
+## Highly Available
 
-# performant
+## Performant
 
-# delightful
+## Delightful
 
-# modern
+## Modern
+
+# Thoughts
+
+Is it possible to use different terminology based on each letter in druid?
+
+* d = delightful
+* r =
+* u =
+* i =
+* d =
 
 
 
