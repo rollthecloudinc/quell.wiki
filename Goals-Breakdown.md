@@ -20,9 +20,9 @@ delightful experience for everyone involved from user to developer.
 
 Low-cost without sacrifice.
 
-# Development
+# Durable
 
-Realize best of all worlds web experiences for end consumers.
+Low dependance on specific infrastructure configurations or environments.
 
 
 
