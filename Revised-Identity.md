@@ -13,3 +13,4 @@ The Druid logo represents all the key elements of druid.
 * Inspired by chrome logo, evolution of internet
 * Web doubles as reference to potion bottle w/ mixture inside using color wheel.
 * Authority, subject matter expertise pentagon, badge like shape.
+* Design of icon representative of user centric, beautiful web experiences.
