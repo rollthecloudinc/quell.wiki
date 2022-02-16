@@ -12,3 +12,4 @@ The Druid logo represents all the key elements of druid.
 * Uses a key hole in the middle shaped like a pentagon to further reinforce safety, security. Doubles as a door way, gateway to building druid applications. 
 * Inspired by chrome logo, evolution of internet
 * Web doubles as reference to potion bottle w/ mixture inside using color wheel.
+* Authority, subject matter expertise pentagon, badge like shape.
