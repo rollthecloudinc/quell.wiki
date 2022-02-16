@@ -48,7 +48,7 @@ other
 
 * d = dependable = highly available / always available
 * r = responsive = performant, optimized
-* u = user experience
+* u = user centric
 * i = inexpensive = same as low cost
 * d = 
 
