@@ -4,9 +4,13 @@ How does druid achieve this goals specifically.
 
 # Tiers
 
-## Low Cost
+## Inexpensive
 
-## Highly Available
+low-cost
+
+## Reliable
+
+highly-available
 
 ## Performant
 
