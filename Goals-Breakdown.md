@@ -22,4 +22,4 @@ Low-cost without sacrifice.
 
 Low dependance on specific infrastructure configurations or environments.
 
-browser experience
+B r o w s e r  e x p e r i e n c e
