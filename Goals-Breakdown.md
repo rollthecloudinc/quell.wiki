@@ -18,11 +18,11 @@ delightful experience for everyone involved from user to developer.
 
 # Inexpensive
 
-Low-cost without sacrifice
+Low-cost without sacrifice.
 
 # Development
 
-Create modern web applications
+Realize best of all worlds web experiences for end consumers.
 
 
 
