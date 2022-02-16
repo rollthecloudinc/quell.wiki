@@ -22,6 +22,6 @@ Low-cost without sacrifice.
 
 Low dependance on specific infrastructure configurations or environments.
 
-p l a t f o r m
+c r e a t i o n
 
-## For Rapid Realization of web experiences
+## platform
