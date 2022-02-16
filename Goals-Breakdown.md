@@ -24,4 +24,4 @@ Low dependance on specific infrastructure configurations or environments.
 
 c r e a t i o n
 
-## platform
+## Platform
