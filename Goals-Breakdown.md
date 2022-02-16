@@ -22,7 +22,7 @@ Is it possible to use different terminology based on each letter in druid?
 * r = responsive
 * u = user
 * i = interface
-* d = design
+* d = delivery
 
 Didn't even realize it but ui is actually part of the name. hmm...
 
