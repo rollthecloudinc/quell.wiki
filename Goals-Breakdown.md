@@ -20,8 +20,11 @@ Is it possible to use different terminology based on each letter in druid?
 
 * d = delightful | data
   * wallet
+    * low cost
   * users
+    * performant, responsive, optimized
   * developers
+    * Vetted powerful tech stack
 * r = responsive | refined
 * u = user
 * i = interface | internet
