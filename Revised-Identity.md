@@ -17,5 +17,5 @@ The Druid logo represents all the key elements of druid.
 
 Angular version takes this even further
 
-* Colors mixed with design represents water and life buoy - framework for saving apps
+* Colors mixed with design represents water and life buoy - framework for rescuing apps
 * Angular color palette used
