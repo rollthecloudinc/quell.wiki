@@ -44,6 +44,15 @@ other options:
 * r = reliable = highly available / always available
 * i = inexpensive = same as low cost
 
+other
+
+* d = dependable = highly available / always available
+* r = responsive = performant, optimized
+* u
+* i = inexpensive = same as low cost
+* d
+
+
 Didn't even realize it but ui is actually part of the name. hmm...
 
 
