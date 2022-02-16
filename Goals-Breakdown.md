@@ -21,3 +21,7 @@ Low-cost without sacrifice.
 # Durable
 
 Low dependance on specific infrastructure configurations or environments.
+
+platform
+
+### For Rapid Realization of web experiences
