@@ -29,8 +29,11 @@ Is it possible to use different terminology based on each letter in druid?
   * developers
     * efficient quick, hot reload compiling
 * u = user
+  * 
 * i = interface | internet
+  *
 * d = delivery
+  *
 
 Didn't even realize it but ui is actually part of the name. hmm...
 
