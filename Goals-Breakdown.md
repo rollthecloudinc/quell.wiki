@@ -10,6 +10,8 @@ How does druid achieve this goals specifically.
 # Inexpensive
 # ?
 
+## platform
+
 
 
 # Tiers
