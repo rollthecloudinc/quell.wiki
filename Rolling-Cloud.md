@@ -1,0 +1,1 @@
+The rolling cloud is lift and shift architecture. Web experiences that can take full advantage of cloud as they evolve. Applications built to easily move between new cloud accounts and even vendors. Durable web apps that can be easily migrated between cloud accounts and separate vendors.
