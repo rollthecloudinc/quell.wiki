@@ -1,1 +1,3 @@
 Static pages generated with pre-rendering can be hosted on any cdn. Also do includes GitHub for organizational websites that don’t violate terms of service. Guthub has some strict and highly left winged restrictions. Any sites that are in that realm can be easily hosted else where.
+
+The simplest Druid site is made up of panel pages that use snippets and not data sources. An experience that fits this model is a blog or portfolio website.
