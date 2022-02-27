@@ -24,3 +24,5 @@ Either way databases cost money. That cost can be distributed by sharing the sam
 The opinionated search faculty of Druid is open search. The opinionated master object storage is s3. Storing master objects on s3 in natural form as json is nearly at no cost especially when it comes to the free tier. Druid has adaptors to persist and fetch objects from s3. Search adaptor unimplented because searching is one thing that s3 is not good for and when done at scale is expensive. So instead that task is relegated to open search domain.
 
 S3 + open search are a low latency, high availability, scalable, efficient low cust alternative to a whole mammoth expensive, convoluted relational database. Therefore, druid does not support that option at the moment in core although graph adaptors could be created to do so.
+
+Future alternative open search is Athena. Athena could be used in place of open search to support any search capabilities of sql but for s3 objects.
