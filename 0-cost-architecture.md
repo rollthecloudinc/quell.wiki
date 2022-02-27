@@ -25,4 +25,4 @@ The opinionated search faculty of Druid is open search. The opinionated master o
 
 S3 + open search are a low latency, high availability, scalable, efficient low cust alternative to a whole mammoth expensive, convoluted relational database. Therefore, druid does not support that option at the moment in core although graph adaptors could be created to do so.
 
-Future alternative open search is Athena. Athena could be used in place of open search to support any search capabilities of sql but for s3 objects.
+Future alternative open search is Athena. Athena could be used in place of open search to support any search capabilities of sql but for s3 objects. Athena is a pure serverless option that is appealing for cost reduction.
