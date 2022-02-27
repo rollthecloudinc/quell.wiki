@@ -14,3 +14,7 @@ Alternatives:
 * others
 
 The above area needs a bit more research about what type of content is restricted by vendors providing these services.
+
+An important price of this is being able to retain panel pages without cloud. Therefore, a adaptor for the file system, mongodb, or way to persist idb will be necessary.
+
+The next level uses a database. 
