@@ -5,3 +5,12 @@ The simplest Druid site is made up of panel pages that don’t use databases of 
 The above experiences can be deployed as a GitHub organizational pages site. So long as they don’t violate terms of service of GitHub. This architecture runs at no cost at all.
 
 The next level would be sites that could violate GitHub and Ernst of service. In that case an alternate cdn will be needed using a company with less strict / left wing content censorship mentality.
+
+Alternatives:
+
+* aws s3 + cloudfront 
+* azure
+* gitlab?
+* others
+
+The above area needs a bit more research about what type of content is restricted by vendors providing these services.
