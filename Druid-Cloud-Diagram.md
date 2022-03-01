@@ -1,4 +1,7 @@
 ```mermaid
 graph TD;
- id1[(Database)];
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
 ```
