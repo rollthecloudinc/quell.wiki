@@ -1,4 +1,4 @@
 ```mermaid
-graph LR;
-    id1[(Database)];
+graph TD;
+ id1[(Database)];
 ```
