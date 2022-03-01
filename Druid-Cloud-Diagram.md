@@ -1,4 +1,4 @@
 ```mermaid
-flowchart LR;
+graph LR;
     id1[(Database)];
 ```
