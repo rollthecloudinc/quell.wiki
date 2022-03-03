@@ -1,6 +1,6 @@
 For the time host and protocol tokens need to added to app server module.
 
-NOTE: Code changes no longer needed because proxy has been replaced with direct communication to aws using signed urls.
+NOTE: Code changes no longer needed because proxy has been replaced with direct communication to aws using signed urls. The only thing using the host and protocol tokens was the s3 and os modules but now they hit aws direct based on config values per enviornment.
 
 ```typescript
 import { NgModule } from '@angular/core';
