@@ -1,5 +1,7 @@
 For the time host and protocol tokens need to added to app server module.
 
+NOTE: Code changes no longer needed because proxy has been replaced with direct communication to aws using signed urls.
+
 ```typescript
 import { NgModule } from '@angular/core';
 import { ServerModule, ServerTransferStateModule } from '@angular/platform-server';
