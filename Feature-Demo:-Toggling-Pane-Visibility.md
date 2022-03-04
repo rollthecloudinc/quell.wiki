@@ -125,3 +125,5 @@ This is necessary so that the discovery mechanism for contexts knows that the co
 ### Content pane states.
 
 Content plugins will have state hoisted into the the scope of the containing pane. Users will be able to manipulate this state via a bridge method similar to how the state context. An example use case of this is providing asset loading progress for the media content pane. The media pane would expose state is manipulated within in the renderer so that users can create rules for for this state like hiding another pane with a throbber.
+
+This feature was completed a while back and can in theory replace the original panel page form architecture.
