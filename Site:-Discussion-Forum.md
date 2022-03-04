@@ -8,3 +8,5 @@ This document will discuss the ideas, research, architecture of building a moder
  * All posts / content could be markdown w/ added ability to upload media content somehow including audio, video, and images.
 * reporting / flagging content - violations of content / discussion guidelines
 * notifictions and notifiction supressions to prevent floods
+* banning users
+* managing users --> seperate app probably to be used for everything in ecosystem - higher level than aws cognito
