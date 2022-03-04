@@ -6,3 +6,4 @@ This document will discuss the ideas, research, architecture of building a moder
 * private messages / pms
 * advanced markdown capabilities including mermaid.js but mostly what is available in gitlab
  * All posts / content could be markdown w/ added ability to upload media content somehow including audio, video, and images.
+* reporting / flagging content - violations of content / discussion guidelines
