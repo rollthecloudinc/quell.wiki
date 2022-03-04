@@ -1,0 +1,1 @@
+This document will discuss the ideas, research, architecture of building a modern forum on the druid platform.
