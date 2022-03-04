@@ -47,4 +47,4 @@ Each item rendered is much more than just html content. Each item is a living br
 Every datasource will provide its own settings to configure it and probably the most obvious next data source would be REST. The rest datasource will be discussed in a future demo. However, the current marvel browser demo makes extensive use of datasource capabilities and can reviewed in the mean time.
 
 Marvel Character Browser Demo:
-https://dpxmq1mxvsyda.cloudfront.net/dev-test-virtual-list-flex-v1/character/1011334
+https://ng-druid.github.io/dev-test-virtual-list-flex-v1/character/1011334
