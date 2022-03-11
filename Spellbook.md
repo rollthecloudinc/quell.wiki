@@ -27,7 +27,3 @@ Docker container with image of core. Effectively a core only solution but contai
 ## Cloud
 
 Cloud hosted druid core or stand alone for an organization. Stand alone solution can be modified directly in the browser using containerization. Spells can be automatically installed from the spellbook to a target druid project owned by the organization by a person with the proper permissions to execute the operation.
-
-### Demos
-
-Easily host demos for projects using module federation. Druid can be used as shell app that contains the external micro-frontend app.
