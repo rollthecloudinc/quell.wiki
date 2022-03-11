@@ -4,4 +4,4 @@ Independent repository containing plugins for druid core. For example, a reposit
 
 # SpellBook
 
-Cloud druid marketplace for marketing, discovering, development research, etc. of spells.
+Druid marketplace for marketing, discovering, development research, etc. of spells.
