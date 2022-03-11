@@ -19,3 +19,7 @@ Stand alone Angular project with specific druid core modules installed. This opt
 ## Core Only
 
 Druid core can be cloned into a local repo on a machine. The libs can be installed and project ran using standard Angular commands or nx console in vs code. However, this option should only be used when using micro-frontends and spells to build pages. Core should never be hacked. Furthermore, to easily get up and running developers can begin with core and migrate to stand alone when the need arises.
+
+## Docker
+
+Docker container with image of core. Effectively a core only solution but containerized instead of running on a host machine.
