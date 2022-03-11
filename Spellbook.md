@@ -23,3 +23,7 @@ Druid core can be cloned into a local repo on a machine. The libs can be install
 ## Docker
 
 Docker container with image of core. Effectively a core only solution but containerized instead of running on a host machine.
+
+## Cloud
+
+Cloud hosted druid core or stand alone for an organization. Stand alone solution can be modified directly in the browser using containerization.
