@@ -8,7 +8,7 @@ Independent repository containing plugins for druid core. For example, a reposit
 
 Druid marketplace for marketing, discovering, development research, etc. of spells. Users will be able to search for spells and install on various environments local, remote easily.
 
-# Customization
+# Environments
 
 There are multiple ways to use druid depending on programming capabilities and needs.
 
