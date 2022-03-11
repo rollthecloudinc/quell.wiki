@@ -1,1 +1,4 @@
-c
+```mermaid
+flowchart TD
+  A-->B;
+```
