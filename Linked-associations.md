@@ -1,3 +1,4 @@
 * RxJs
 * Angular
 * AWS
+* Cloud
