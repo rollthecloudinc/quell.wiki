@@ -1,1 +1,1 @@
-Druid is branches that facilitate growth of companies.
+Druid is branches that facilitate growth of companies. The branch is the thing which enables companies and individuals to slowly understand what the t is to be developing experiences which reduce the negative impact we gave on the atmosphere.
