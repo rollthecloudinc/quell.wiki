@@ -1,0 +1,1 @@
+Going to need to generate a druid skeleton app for the shell of ever app. This will pull in all libs and allows builders to easily mod code separate from core.
