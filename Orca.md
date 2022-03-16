@@ -1,1 +1,1 @@
-Orca is a druid shell optimized for micro-frontend and extension orchestration. In this scenario NO plugins are registered with any of the plugin managers. Instead plugins would ALL be loaded as remote extensions. 
+Orca is a druid shell optimized for micro-frontend and extension orchestration. In this scenario NO plugins are registered with any of the plugin managers. Instead plugins would ALL be loaded as remote extensions. This is probably a far way out but worth considering the possibilities.
