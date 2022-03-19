@@ -16,3 +16,7 @@ JavaScript applications will enter a new erra with the evolution of webpack. Web
 
 Druid takes these innovations one step further by providing a powerful extensible editor. The editor can be extended using outside extensions that register their own plugins. The editor is designed for builders to use and doesn't necessarily require advanced programming knowledge. Instead content creators can build content unrestricted and deploy at 0 cost as a fully dynamic static Angular app. Programmers can build extensions hosted completely separate and pull in those extensions through the editor to make their plugins immediately available for use.
 
+# Drive Innovation
+
+As the founder and creator of Druid. I believe innovation is driven by cost. The more it cost to build something like a web app the less innovation there will be in the space. This is what allows tech oligarchs to reign supreme, go unchallenged, and conduct the type of censorship behavior well known. Druid is designed to use the size of tech oligarchs against them building platforms back better using 000 methodology.
+
