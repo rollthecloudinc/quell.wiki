@@ -14,5 +14,5 @@ JavaScript applications will enter a new erra with the evolution of webpack. Web
 
 # Druid
 
-Druid takes these innovations one step further by providing a powerful extensible editor. The editor can be extended using outside extensions that register their own plugins. The editor is designed for builders to use and doesn't necessarily require advanced programming knowledge. Instead content creators can build content unrestricted and deploy at 0 cost as a fully dynamic static Angular app.
+Druid takes these innovations one step further by providing a powerful extensible editor. The editor can be extended using outside extensions that register their own plugins. The editor is designed for builders to use and doesn't necessarily require advanced programming knowledge. Instead content creators can build content unrestricted and deploy at 0 cost as a fully dynamic static Angular app. Programmers can build extensions hosted completely separate and pull in those extensions through the editor to make their plugins immediately available for use.
 
