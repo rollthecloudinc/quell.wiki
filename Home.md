@@ -8,7 +8,7 @@ AWS has made secure communication with cloud services directly in the browser a 
 
 Relational databases will also be replaced by lower cost, highly available, scalable secured storage solutions in the cloud. For example, storage of entities once spread across a sewer of tables can easily be replaced by storing entities as json documents in s3 a near 0 cost solution in comparison to relational databases that can costs thousands or tens of thousands of dollars per year including employment of those dedicated to their maintianance. These costs can be completely eliminated by opting for a more modern cloud alternative like s3 for entity storage. Searching in relational databases can be replaced by open search which while not 0 cost is significantly less expensive and has dual purposes like that of observability features for insight into production applications usage and behavior on top of a powerful open source searching mechanism which is the predecessor to the ever so popular and dominant elastic search platform.
 
-# Micros All Over
+# MicrosAllOver
 
 JavaScript applications will enter a new erra with the evolution of webpack. Webpack 5 features module federation capabilities. Module federation makes it possible to easily orchestrate multiple independent JavaScript apps into a single shell app. This includes not only the capability to pull in external components but share resources and modules. This is a powerful feature that makes it possible to distribute complex apps across micro frontend and extension libraries hosted separately and completely independent of applications that can use them.
 
