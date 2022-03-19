@@ -18,5 +18,5 @@ Druid takes these innovations one step further by providing a powerful extensibl
 
 # Drive
 
-As the founder and creator of Druid. I believe innovation is driven by cost. The more it cost to build something like a web app the less innovation there will be in the space. This is what allows tech oligarchs to reign supreme, go unchallenged, and conduct the type of censorship behavior well known. Druid is designed to use the size of tech oligarchs against them building platforms back better using 000 methodology.
+As the founder and creator of Druid. I believe innovation is driven by cost. The more it cost to build something like a web app the less innovation there will be in the space. This is what allows tech oligarchs to reign supreme, go unchallenged, and conduct the type of censorship behavior well known. Druid is designed to use the size of tech oligarchs against them building platforms back better using 000 methodology. The druid editor is weapon in the fight against environmentally irresponsible and tech companies that rule with iron fists lacking remorse.
 
