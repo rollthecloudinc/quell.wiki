@@ -58,4 +58,8 @@ Forms module can be moved to extension.
 
 ## Formly
 
+## Pages::ContentTypes
+
+All content types defined inside pages module can be extracted into independent extension like base-plugins or something.
+
 Although deprecated formly module can be moved to extension.
