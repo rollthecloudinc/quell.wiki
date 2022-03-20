@@ -69,3 +69,7 @@ Although deprecated formly module can be moved to extension.
 ## Media
 
 Media can be independent extension to manage media. Although this kind of falls under forms as well because eventually forms will support different media capabilities like uploading images, videos, audio, etc.
+
+## Rest
+
+Error on the side of caution with rest since it is so useful. However, it could be part of an extension instead.
