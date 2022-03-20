@@ -51,3 +51,11 @@ All aws modules can be moved to extension.
 * awcog
 * awos
 * aws3
+
+## Forms
+
+Forms module can be moved to extension.
+
+## Formly
+
+Although deprecated formly module can be moved to extension.
