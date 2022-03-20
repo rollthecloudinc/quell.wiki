@@ -1,1 +1,1 @@
-s
+Spearhead is a slimmed down version of druid. In spearhead only plugin managers will exist with small exception of required plugins like for basic layouts.
