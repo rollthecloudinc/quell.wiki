@@ -65,3 +65,7 @@ Although deprecated formly module can be moved into extension.
 All content types defined inside pages module can be extracted into independent extension like base-plugins or something.
 
 Although deprecated formly module can be moved to extension.
+
+## Media
+
+Media can be independent extension to manage media. Although this kind of falls under forms as well because eventually forms will support different media capabilities like uploading images, videos, audio, etc.
