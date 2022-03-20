@@ -41,3 +41,13 @@ Spearhead is a slimmed down version of druid. In spearhead only required plugin 
 ## pagealias
 ## formly
 ## forms
+
+# Extensions
+
+## AWS
+
+All aws modules can be moved to extension.
+
+* awcog
+* awos
+* aws3
