@@ -1,1 +1,1 @@
-Spearhead is a slimmed down version of druid. In spearhead only plugin managers will exist with small exception of required plugins like for basic layouts.
+Spearhead is a slimmed down version of druid. In spearhead only required plugin managers will exist with small exception of required plugins like for basic layouts. Everything else will be factored out into separate, independent angular extensions that can be loaded either by a package manager as a lib or via module federation as a independent app. 
