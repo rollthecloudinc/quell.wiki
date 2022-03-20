@@ -1,1 +1,43 @@
 Spearhead is a slimmed down version of druid. In spearhead only required plugin managers will exist with small exception of required plugins like for basic layouts. Everything else will be factored out into separate, independent angular extensions that can be loaded either by a package manager as a lib or via module federation as a independent app. The primary goal of spearhead is to optimize druid for micro front-end and extension orchestration. To achieve this each module in druid will be scrutinized as to whether it can be omitted from core skeleton or needs some refactoring to move things out of it.
+
+# Audit
+
+## utils
+## auth
+## oidc
+## plugin
+## material
+## attributes
+## content
+## alias
+## token
+## snippet
+## bridge
+## dparam
+## durl
+## datasource
+## context
+## rules
+## refinery
+## crud
+## tractorbeam
+## alienalias
+## keyval
+## awcog
+## aws3
+## awos
+## deity
+## style
+## transform
+## outsider
+## panels
+## layout
+## state
+## loop
+## rest
+## render
+## media
+## pages
+## pagealias
+## formly
+## forms
