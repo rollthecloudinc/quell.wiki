@@ -13,3 +13,7 @@ Instead of hosting sites on github as pages repo which is limited. Move COMPLETE
 AWS code pipline will be used to pre-render panel pages and deploy. Pipelines cost $1 per month. So keep that in mind.
 
 There is also the other possibility of placing all druids in gitlab instead.
+
+* github -> 
+* aws -> (optional) aws s3 + cloudfront w/ dynamic rendering using edge functions
+* gitlab -> druids -> even hosted as pages
