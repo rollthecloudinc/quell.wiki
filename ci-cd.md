@@ -14,6 +14,6 @@ AWS code pipline will be used to pre-render panel pages and deploy. Pipelines co
 
 There is also the other possibility of placing all druids in gitlab instead.
 
-* github -> 
+* github -> druid libs and packages
 * aws -> (optional) aws s3 + cloudfront w/ dynamic rendering using edge functions
 * gitlab -> druids -> even hosted as pages
