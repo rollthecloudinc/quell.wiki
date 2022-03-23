@@ -3,3 +3,5 @@ ng-druid/platform continues to live on github. Setup actions to publish new vers
 ipe source is hosted on aws code deploy repo. This will make it easy to kick off processes that publish rendered pages to s3.
 
 ALL druids are hosted on aws code deploy. Makes it easy to integrate with existing dev tools on aws and ci/cd features.
+
+Need to look at pricing model for this.
