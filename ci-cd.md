@@ -20,4 +20,4 @@ There is also the other possibility of placing all druids in gitlab instead.
 
 I think it depends on aws developer tools cost.
 
-s3 -> replace object -> invalidate object in cloudfront
+render page -> upload / replace object HTML on s3 -> invalidate object in cloudfront
