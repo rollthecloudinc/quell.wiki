@@ -11,3 +11,5 @@ platform, extensions stay on github. Including github for hosting packages for n
 Instead of hosting sites on github as pages repo which is limited. Move COMPLETELY to aws s3 + cloudfront hosting. This includes the potential to route dynamic pages which have not been pre-rendered to lambda@edge running server-side.
 
 AWS code pipline will be used to pre-render panel pages and deploy. Pipelines cost $1 per month. So keep that in mind.
+
+There is also the other possibility of placing all druids in gitlab instead.
