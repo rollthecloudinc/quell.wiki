@@ -17,3 +17,5 @@ There is also the other possibility of placing all druids in gitlab instead.
 * github -> druid libs and packages
 * aws -> (optional) aws s3 + cloudfront w/ dynamic rendering using edge functions
 * gitlab -> druids -> even hosted as pages
+
+I think it depends on aws developer tools cost.
