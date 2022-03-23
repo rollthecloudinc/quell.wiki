@@ -5,3 +5,5 @@ ipe source is hosted on aws code deploy repo. This will make it easy to kick off
 ALL druids are hosted on aws code deploy. Makes it easy to integrate with existing dev tools on aws and ci/cd features.
 
 Need to look at pricing model for this.
+
+platform, extensions stay on github. Including github for hosting packages for now. I don't really see why we need to move to aws artifacts to host libs. That just seems counter productive considering the packages are public anyway.
