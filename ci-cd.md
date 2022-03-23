@@ -9,3 +9,5 @@ Need to look at pricing model for this.
 platform, extensions stay on github. Including github for hosting packages for now. I don't really see why we need to move to aws artifacts to host libs. That just seems counter productive considering the packages are public anyway.
 
 Instead of hosting sites on github as pages repo which is limited. Move COMPLETELY to aws s3 + cloudfront hosting. This includes the potential to route dynamic pages which have not been pre-rendered to lambda@edge running server-side.
+
+AWS code pipline will be used to pre-render panel pages and deploy. Pipelines cost $1 per month. So keep that in mind.
