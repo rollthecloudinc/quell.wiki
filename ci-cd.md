@@ -19,3 +19,5 @@ There is also the other possibility of placing all druids in gitlab instead.
 * gitlab -> druids -> even hosted as pages
 
 I think it depends on aws developer tools cost.
+
+s3 -> replace object -> invalidate object in cloudfront
