@@ -40,6 +40,8 @@ Dashboard is the main home screen displayed upon login.
 
 Feature requirements and architectural break down of compose feature on twitter. Including modifications necessary to facilitate within context of druid ipe builder.
 
+This doesn't necessarily need to be a modal. Although it would be nice to have druid support modals. I think it might be worth exploring further.
+
 ![](https://smeskey-github-prod.s3.amazonaws.com/projects/twitter/twitter_home.png)
 
 ## Message
