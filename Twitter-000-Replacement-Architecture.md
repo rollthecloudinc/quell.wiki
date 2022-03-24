@@ -36,6 +36,8 @@ Dashboard is the main home screen displayed upon login.
 * etc.
 * aggregated list / tags
 
+The blocks are nothing more than relevancy searches. This can be done using open search to aggregate data. For this type of data all of it can probably be stored inside open search. I don't think s3 is really needed here.
+
 # Compose Form Modal
 
 Feature requirements and architectural break down of compose feature on twitter. Including modifications necessary to facilitate within context of druid ipe builder.
