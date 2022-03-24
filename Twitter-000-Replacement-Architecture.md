@@ -10,6 +10,8 @@ Feature requirements and architectural break down of compose feature on twitter.
 
 ### Upload Media
 
+Upload video, audio, images, docs (pdf) files.
+
 ### Gif
 
 Insert gif from media library of categories gifs. Possibly from external aggregated sources.
