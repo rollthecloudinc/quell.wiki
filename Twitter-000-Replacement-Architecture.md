@@ -6,7 +6,11 @@ Feature requirements and architectural break down of compose feature on twitter.
 
 ![](https://smeskey-github-prod.s3.amazonaws.com/projects/twitter/twitter_home.png)
 
-## Form
+## Message
+
+Char limited input message.
+
+## Actions
 
 ### Upload Media
 
