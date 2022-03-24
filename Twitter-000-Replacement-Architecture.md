@@ -4,6 +4,26 @@ This document will outline architecture for building a 000 replica of twitter.
 
 Dashboard is the main home screen displayed upon login.
 
+## Panels
+
+### Left
+
+### Actions
+
+## Middle
+
+### Feed
+
+## Right
+
+### Blocks
+
+* Search
+* Trending
+* Featured
+* etc.
+* aggregated list / tags
+
 # Compose Form Modal
 
 Feature requirements and architectural break down of compose feature on twitter. Including modifications necessary to facilitate within context of druid ipe builder.
