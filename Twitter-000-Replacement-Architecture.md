@@ -6,6 +6,8 @@ This document targets twitter for replacement as a 000 druid.
 * Architect
 * Implement
 
+The ultimate goal is to create a more usable twitter that can run at low cost in the cloud using druid and 000 methodology.
+
 # Dashboard
 
 Dashboard is the main home screen displayed upon login.
