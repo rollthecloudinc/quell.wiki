@@ -58,6 +58,8 @@ Char limited input message.
 
 Upload video, audio, images, docs (pdf) files.
 
+This can be achieved with a new s3 crud adaptors for multipart data. The s3 client also supports Credential providers so zero trust can easy be used using standard s3 high level api for multipart uploads. Just need to build it.
+
 ### Gif
 
 Insert gif from media library of categories gifs. Possibly from external aggregated sources.
