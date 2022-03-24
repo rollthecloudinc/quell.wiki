@@ -1,4 +1,4 @@
-This document will outline architecture for building a 000 replica of twitter.
+This document targets twitter for replacement as a 000 druid.
 
 # Dashboard
 
