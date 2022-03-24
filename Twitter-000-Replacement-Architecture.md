@@ -1,5 +1,11 @@
 This document targets twitter for replacement as a 000 druid.
 
+* Audit
+* Discover
+* Document
+* Architect
+* Implement
+
 # Dashboard
 
 Dashboard is the main home screen displayed upon login.
