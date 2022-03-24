@@ -82,5 +82,5 @@ This is just a matter of adding an optional date time to a post and using a open
 
 Comments
 
-Root comments
-Replies to comments in thread
+* Root comments
+* Replies to comments in thread
