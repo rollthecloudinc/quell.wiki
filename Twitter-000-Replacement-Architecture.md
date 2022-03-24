@@ -1,0 +1,1 @@
+This document will outline architecture for building a 000 replica of twitter.
