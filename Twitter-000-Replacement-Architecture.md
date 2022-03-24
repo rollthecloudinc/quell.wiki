@@ -8,6 +8,10 @@ This document targets twitter for replacement as a 000 druid.
 
 The ultimate goal is to create a more usable twitter that can run at low cost in the cloud using druid and 000 methodology. Unbounded by the complexities stacked up over time and censorship regulations plaguing the tech industry.
 
+# Profiles
+
+User profile including avatar and marketing mumbo jumbo.
+
 # Dashboard
 
 Dashboard is the main home screen displayed upon login.
