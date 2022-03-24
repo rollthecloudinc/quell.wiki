@@ -42,6 +42,8 @@ Feature requirements and architectural break down of compose feature on twitter.
 
 This doesn't necessarily need to be a modal. Although it would be nice to have druid support modals. I think it might be worth exploring further.
 
+A modal is necessary to manage libraries. For example, to display emojis, gifs, etc. for selection to include in post. This can also pave the way to full fledge media library modal which would be really cool.
+
 ![](https://smeskey-github-prod.s3.amazonaws.com/projects/twitter/twitter_home.png)
 
 ## Message
