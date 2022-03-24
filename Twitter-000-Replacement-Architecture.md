@@ -5,3 +5,25 @@ This document will outline architecture for building a 000 replica of twitter.
 Feature requirements and architectural break down of compose feature on twitter. Including modifications necessary to facilitate within context of druid ipe builder.
 
 ![](https://smeskey-github-prod.s3.amazonaws.com/projects/twitter/twitter_home.png)
+
+## Form
+
+### Upload Media
+
+### Gif
+
+Insert gif from media library of categories gifs. Possibly from external aggregated sources.
+
+### Poll
+
+Embed poll / survey. View results and aggregate results.
+
+### Emoji
+
+Insert emoji from emoji library.
+
+### Schedule
+
+Schedule tweet in advance using date time.
+
+## Location ???
