@@ -1,0 +1,1 @@
+This document will outline the architecture of a tiktok / youtube 000 architecture replacement.
