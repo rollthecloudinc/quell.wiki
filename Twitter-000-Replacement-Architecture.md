@@ -106,3 +106,5 @@ Find all zings that include @accountname as a word.
 # Tags / Cateorization
 
 #tagname
+
+Find all zings that include #tag as a word.
