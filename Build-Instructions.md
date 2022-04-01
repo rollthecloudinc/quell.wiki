@@ -21,3 +21,11 @@ Publish libs to github.
 Post commit hook to kick off druid apps update using new published libs, maybe…
 
 # Ipe
+
+## Site
+
+Rebuild entire site as pre-rendered angular app.
+
+## Page
+
+Rebuild specific subset of pages.
