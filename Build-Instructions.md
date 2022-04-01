@@ -18,6 +18,6 @@ Publish libs to github.
 
 ### Update Apps
 
-Post commit hook to kick off druid apps update using new published libs
+Post commit hook to kick off druid apps update using new published libs, maybe…
 
 # Ipe
