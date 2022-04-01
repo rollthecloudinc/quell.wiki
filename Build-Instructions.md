@@ -28,4 +28,4 @@ Rebuild entire site as pre-rendered angular app.
 
 ## Page
 
-Rebuild specific subset of pages.
+Rebuild specific subset of pre-rendered pages.
