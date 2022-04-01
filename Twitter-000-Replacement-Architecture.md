@@ -98,3 +98,5 @@ sns? - can sns be queried for all users notifications easily or should they be r
 # Mentions
 
 search query
+
+Account was mentioned in a zing @accountname
