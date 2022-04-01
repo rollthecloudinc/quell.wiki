@@ -106,6 +106,8 @@ Respond - hierarchical model in open search.
 
 sns? - can sns be queried for all users notifications easily or should they be replicated into open search for easily searching.
 
+This might be extracted into an extension or separate micro front-end that can be used across multiple apps. The concept of a notification can be generic I think.
+
 # Mentions
 
 * entity: Mention
