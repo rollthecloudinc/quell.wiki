@@ -118,6 +118,8 @@ Respond - hierarchical model in open search.
 
 * entity: Notification
 
+Derived from a template query in open search.
+
 sns? - can sns be queried for all users notifications easily or should they be replicated into open search for easily searching.
 
 This might be extracted into an extension or separate micro front-end that can be used across multiple apps. The concept of a notification can be generic I think. Unless only interested in mentions derived from zing. hmm...
@@ -125,6 +127,8 @@ This might be extracted into an extension or separate micro front-end that can b
 # Mentions
 
 * entity: Mention
+
+Derived from a template query in open search.
 
 search query
 
