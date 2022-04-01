@@ -1,0 +1,1 @@
+This page will document the design, architecture, and content of the druid main site.
