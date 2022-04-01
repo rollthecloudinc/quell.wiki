@@ -80,6 +80,8 @@ This is just a matter of adding an optional date time to a post and using a open
 
 ### Location ???
 
+Geo forms field or location autocomplete like on locator prototype
+
 # Zing
 
 Comments
