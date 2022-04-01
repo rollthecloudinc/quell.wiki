@@ -20,7 +20,7 @@ Publish libs to github.
 
 Post commit hook to kick off druid apps update using new published libs, maybe…
 
-# Ipe
+# Druid
 
 ## Site
 
