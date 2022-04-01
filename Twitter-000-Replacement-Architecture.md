@@ -16,6 +16,8 @@ Gaps either need to be generisized enough to me part of druid core, extensions, 
 
 Zings are forever unless deleted before response.
 
+twitter is really not much more than a forum. This architecture can probably be reused for a forum. A forum could be built first than down graded / stripped of features to a twitter derivative.
+
 # Profiles
 
 User profile including avatar and marketing mumbo jumbo.
