@@ -80,7 +80,7 @@ This is just a matter of adding an optional date time to a post and using a open
 
 ### Location ???
 
-# Post
+# Zing
 
 Comments
 
