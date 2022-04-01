@@ -84,6 +84,9 @@ Geo forms field or location autocomplete like on locator prototype
 
 # Zing
 
+* index: zingarus_zing
+* entity: Zing
+
 Comments
 
 * Root comments
@@ -93,9 +96,13 @@ Respond - hierarchical model in open search.
 
 # Notifications
 
+* entity: Notification
+
 sns? - can sns be queried for all users notifications easily or should they be replicated into open search for easily searching.
 
 # Mentions
+
+* entity: Mention
 
 search query
 
@@ -104,6 +111,8 @@ Account was mentioned in a zing @accountname
 Find all zings that include @accountname as a word.
 
 # Tags / Categorization
+
+* entity: Tag
 
 #tagname
 
