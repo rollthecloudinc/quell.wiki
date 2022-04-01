@@ -142,4 +142,6 @@ Find all zings that include @accountname as a word.
 
 #tagname
 
+Derived from a template query.
+
 Find all zings that include #tag as a word.
