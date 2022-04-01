@@ -10,6 +10,8 @@ The ultimate goal is to create a more usable twitter that can run at low cost in
 
 All open search entities related to zingurus will be prefixed with zingarus
 
+I think we begin by modeling what we can and fill in gaps as we go.
+
 # Profiles
 
 User profile including avatar and marketing mumbo jumbo.
