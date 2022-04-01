@@ -12,6 +12,8 @@ All open search entities related to zingurus will be prefixed with zingarus
 
 I think we begin by modeling what we can and fill in gaps as we go.
 
+Gaps either need to be generisized enough to me part of druid core, extensions, micro-frontends, or live as components, services, etc. dedicated to specific druid site living in shell app. Could also be a separate lib.
+
 # Profiles
 
 User profile including avatar and marketing mumbo jumbo.
