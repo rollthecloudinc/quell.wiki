@@ -86,6 +86,10 @@ Geo forms field or location autocomplete like on locator prototype
 
 * index: zingarus_zing
 * entity: Zing
+* templates:
+  * main feed
+  * user account feed
+  * feed w/ filter options like specific tag could be merged with above.
 
 Comments
 
