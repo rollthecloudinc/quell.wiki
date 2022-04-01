@@ -93,4 +93,8 @@ Respond - hierarchical model in open search.
 
 # Notifications
 
+sns? - can sns be queried for all users notifications easily or should they be replicated into open search for easily searching.
+
 # Mentions
+
+search query
