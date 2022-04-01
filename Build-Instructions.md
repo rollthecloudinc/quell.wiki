@@ -22,6 +22,8 @@ Post commit hook to kick off druid apps update using new published libs, maybeâ€
 
 # Druid App
 
+Shell druid app like ipe.
+
 ## Site
 
 Rebuild entire site as pre-rendered angular app.
