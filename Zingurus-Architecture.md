@@ -116,6 +116,8 @@ Comments are just a hierarchy of zings or zings in response to a root level zing
 
 Respond - hierarchical model in open search.
 
+Nested and repeating sections are not needed for a zing. Therefore, it is not critical to complete their data repopulation in druid forms before beginning work on this.
+
 # Notifications
 
 * entity: Notification
