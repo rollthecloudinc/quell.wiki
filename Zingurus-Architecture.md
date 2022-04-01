@@ -1,4 +1,4 @@
-This document targets twitter for replacement as a 000 druid.
+This is the architectural document for zingurus.com.
 
 * Audit
 * Discover
