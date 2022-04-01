@@ -147,3 +147,5 @@ Derived from a template query.
 Find all zings that include #tag as a word.
 
 # Follow
+
+Need to easily run search of recent zings ranking all followers to top followed by most active, popular.
