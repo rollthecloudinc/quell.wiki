@@ -1,0 +1,1 @@
+Zingurus.com is a twitter alternative built on 000 methodology as a druid site. The site will promote and respect traditional American values. Allowing freedom of expression and thought for all without political censorship.
