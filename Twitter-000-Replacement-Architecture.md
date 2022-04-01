@@ -103,7 +103,7 @@ Account was mentioned in a zing @accountname
 
 Find all zings that include @accountname as a word.
 
-# Tags / Cateorization
+# Tags / Categorization
 
 #tagname
 
