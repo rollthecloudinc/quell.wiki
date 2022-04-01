@@ -104,6 +104,8 @@ Comments
 * Root comments
 * Replies to comments in thread
 
+Comments are just a hierarchy of zings or zings in response to a root level zing.
+
 Respond - hierarchical model in open search.
 
 # Notifications
