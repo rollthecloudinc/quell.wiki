@@ -31,3 +31,5 @@ This will need to include micro-frontends / extensions so that shared druid core
 ## Page
 
 Rebuild specific subset of pre-rendered pages.
+
+Pages that introduce new extensions will need to have the micros / extensions shared druid core libs updated to match versions like with the site build.
