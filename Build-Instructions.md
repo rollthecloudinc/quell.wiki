@@ -20,11 +20,13 @@ Publish libs to github.
 
 Post commit hook to kick off druid apps update using new published libs, maybe…
 
-# Druid
+# Druid App
 
 ## Site
 
 Rebuild entire site as pre-rendered angular app.
+
+This will need to include micro-frontends / extensions so that shared druid core libs match. Otherwise all the micro-frontends / extensions will need to be modified manually which could become tedious and error prone.
 
 ## Page
 
