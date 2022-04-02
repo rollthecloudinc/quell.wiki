@@ -1,0 +1,1 @@
+mamama approved is dedicated to the exposure and awareness of inappropriate educational material for children. This will achieved by providing a platform for users to easily upload inappropriate school content to a website for all to see.
