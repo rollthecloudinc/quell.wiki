@@ -4,7 +4,9 @@ This bucket is private. The bucket is dedicated to hosting app releases and user
 
 druid-assets-{prod | dev}
 
-This is a public bucket dedicated to hosting site specific assets. A single app can have multiple sites. 
+This is a public bucket dedicated to hosting site specific assets. A single app can have multiple sites.
+
+The site name token needs to be dynamic rather than part of environment file in Angular to achieve this. 
 
 cloud (rollthecloud.com)
 
