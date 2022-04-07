@@ -9,3 +9,7 @@ This is a public bucket dedicated to hosting site specific assets. A single app 
 cloud (rollthecloud.com)
 
 rollthecloud.com will have a single druid release with multiple sites all sharing resources. The paid model will provide dedicated resources like independent app for a org or site. Independent apps can than have code changed and also offer online virtual environments for code changes using containers. Paid model will have dedicated repo hosted on github or aws code manage.
+
+open search
+
+shared model with access to dashboards for org/site resources.
