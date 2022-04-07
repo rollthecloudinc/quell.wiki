@@ -27,3 +27,5 @@ The rollthecloud dashboard for orgs and sites.
 cassandra
 
 I think cassadra has a role to play especially with chat. Now that verti-go is back up and running the stream can be added back. I think it makes a lot of sense to use the esisting stream api to manage cassandra based data workflows like chat. This can also be used as a dev and testing ground for panel pages datasources websocket integration.
+
+cassandra could be a great option for routing instead of open search. I actually really like that. This way we wouldn't need open search as part of the stack. Open search could be optional and possibly even a upsell.
