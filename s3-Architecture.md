@@ -6,7 +6,7 @@ druid-assets-{prod | dev}
 
 This is a public bucket dedicated to hosting site specific assets. A single app can have multiple sites.
 
-The site name token needs to be dynamic rather than part of environment file in Angular to achieve this. 
+The site name token needs to be dynamic rather than part of environment file in Angular to achieve this. The site name is responsible for limiting searches like on routes to that of a specific site rather than the entire ecosystem since all routes will be part of the same index.
 
 cloud (rollthecloud.com)
 
