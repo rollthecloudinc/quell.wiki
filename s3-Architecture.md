@@ -4,4 +4,8 @@ This bucket is private. The bucket is dedicated to hosting app releases and user
 
 druid-assets-{prod | dev}
 
-This is a public bucket dedicated to hosting site specific assets. A single app can have multiple sites. For example, rollthecloud.com will have a single druid release with multiple sites all sharing resources. The paid model will provide dedicated resources like independent app for a org or site. Independent apps can than have their code changed and also offer online virtual environments for code changes using containers.
+This is a public bucket dedicated to hosting site specific assets. A single app can have multiple sites. 
+
+cloud (rollthecloud.com)
+
+rollthecloud.com will have a single druid release with multiple sites all sharing resources. The paid model will provide dedicated resources like independent app for a org or site. Independent apps can than have code changed and also offer online virtual environments for code changes using containers. Paid model will have dedicated repo hosted on github or aws code manage.
