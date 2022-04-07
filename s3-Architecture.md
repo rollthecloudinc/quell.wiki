@@ -13,3 +13,5 @@ rollthecloud.com will have a single druid release with multiple sites all sharin
 open search
 
 shared model with access to dashboards for org/site resources.
+
+- users are provided with dashboards url
