@@ -19,3 +19,7 @@ Automatic save of changes to styles made inside dev inspector.
 # Frameworks
 
 ## Tailwind
+
+For now using cdn file in index.html template.
+
+@todo: Best method to parse panel pages dynamically. 
