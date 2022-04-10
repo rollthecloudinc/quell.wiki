@@ -2,14 +2,20 @@
 * External CSS File
 * Managed CSS
 
-# Global
+# Druid
+
+## Global
 
 Add global styles to shell styles.scss file.
 
-# External
+## External
 
 Include url to css file in panel page props.
 
-# Managed
+## Managed
 
 Automatic save of changes to styles made inside dev inspector. 
+
+# Frameworks
+
+## Tailwind
