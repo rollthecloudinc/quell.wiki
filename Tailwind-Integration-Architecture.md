@@ -93,8 +93,10 @@ The rebuild function seems to be the kickoff of where the magic happens.
       }
 ```
 
-That leads us to hear.
+That leads us to here.
 
 ```javascript
 import tailwind from './processTailwindFeatures'
 ```
+
+https://github.com/tailwindlabs/tailwindcss/blob/master/src/processTailwindFeatures.js
