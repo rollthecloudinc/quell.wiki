@@ -12,4 +12,4 @@ Include url to css file in panel page props.
 
 # Managed
 
-Save changes to styles inside inspector. 
+Automatic save of changes to styles made inside dev inspector. 
