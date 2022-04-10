@@ -12,6 +12,8 @@ Add global styles to shell styles.scss file.
 
 Include url to css file in panel page props.
 
+Caveats: This currently requires s3 because linked file is expected to be json version.
+
 ## Managed
 
 Automatic save of changes to styles made inside dev inspector. 
