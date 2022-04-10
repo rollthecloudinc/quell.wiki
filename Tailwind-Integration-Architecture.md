@@ -55,3 +55,7 @@ watcher.on('change', async (file) => {
     })
   }
 ```
+
+When a file is added or changed the watcher triggers a chain execution.
+
+I suspect the chain execution is responsible for altering the css rules that included int he stylesheet.
