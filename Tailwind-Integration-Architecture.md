@@ -59,3 +59,36 @@ watcher.on('change', async (file) => {
 When a file is added or changed the watcher triggers a chain execution.
 
 I suspect the chain execution is responsible for altering the css rules that are included in the stylesheet.
+
+The rebuild function seems to be the kickoff of where the magic happens.
+
+```javascript
+   async function rebuild(config) {
+      env.DEBUG && console.time('Finished in')
+
+      let tailwindPlugin = () => {
+        return {
+          postcssPlugin: 'tailwindcss',
+          Once(root, { result }) {
+            env.DEBUG && console.time('Compiling CSS')
+            tailwind(({ createContext }) => {
+              console.error()
+              console.error('Rebuilding...')
+
+              return () => {
+                if (context !== null) {
+                  context.changedContent = changedContent.splice(0)
+                  return context
+                }
+
+                env.DEBUG && console.time('Creating context')
+                context = createContext(config, changedContent.splice(0))
+                env.DEBUG && console.timeEnd('Creating context')
+                return context
+              }
+            })(root, result)
+            env.DEBUG && console.timeEnd('Compiling CSS')
+          },
+        }
+      }
+```
