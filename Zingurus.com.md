@@ -29,3 +29,4 @@ Types
 * any url [freeform]
 * title only
   * forum thread
+* category [optional]
