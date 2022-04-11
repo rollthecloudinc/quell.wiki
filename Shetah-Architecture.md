@@ -20,3 +20,26 @@ When style has name but no value that could be a flag to remove rule like the co
     * blah
       * 1
 
+
+
+override props
+* style
+* class
+* data-input-*
+* data-output-*
+
+# Style
+
+Styles added in inspector to elements.
+
+# Class
+
+Classes added and removed in insepector.
+
+# Data Input
+
+Add data inputs to components.
+
+# Data Outputs
+
+Add data output handler bindings.
