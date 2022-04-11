@@ -17,3 +17,5 @@ Zing
 
 * Instead of @ just use repeating form, why not w/ auto complete for user.
 * Instead of # just use repeating form, why not - input text
+
+@ and # in comment can auto add.
