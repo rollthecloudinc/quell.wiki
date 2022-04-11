@@ -26,3 +26,4 @@ Types
 * products
 * businesses / companies
 * media such as; videos, images, NFTs, artwork
+* any url
