@@ -19,3 +19,9 @@ Zing
 * Instead of # just use repeating form, why not - input text
 
 @ and # in comment can auto add.
+
+Types
+* news articles
+* products
+* businesses / companies
+* media such as; videos, images, NFTs, artwork
