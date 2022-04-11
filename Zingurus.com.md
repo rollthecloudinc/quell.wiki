@@ -11,4 +11,5 @@ People can paste in target urls and conversations become categorized roll-up of 
 Zing
 
 * Target / URL: input text field
+  * This could be dynamic - url, video upload, image, document, etc.
 * comment: Textarea (KISS)
