@@ -18,7 +18,7 @@ Zings are forever unless deleted before response.
 
 twitter is really not much more than a forum. This architecture can probably be reused for a forum. A forum could be built first than down graded / stripped of features to a twitter derivative. Not really sure that is the direction to head. Sharing to much and making things to abstract can become a nightmare to manage. Especially when you start talking about building a hierarchy of parent-child sites.
 
-A zing is typically a conversation about content published on the web to ridicule, make fun of or poke at.
+A zing is typically a conversation about content published on the web to ridicule, make fun of or poke at. In a nutshell the only real purpose people still use sites like twitter these days.
 
 # Poc
 
