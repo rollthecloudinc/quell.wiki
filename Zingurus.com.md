@@ -30,3 +30,5 @@ Types
 * title only
   * forum thread
 * category [optional]
+
+Types can have optional form fields associated with them.
