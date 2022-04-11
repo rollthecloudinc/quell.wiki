@@ -27,3 +27,4 @@ Types
 * businesses / companies
 * media such as; videos, images, NFTs, artwork
 * any url [freeform]
+* title only
