@@ -32,3 +32,8 @@ Types
 * category [optional]
 
 Types can have optional form fields associated with them.
+
+Implicit
+* target owner
+  * Example: cnn news article the owner is cnn.
+    * This can be hierarchical and have owners below like publisher, editor name.
