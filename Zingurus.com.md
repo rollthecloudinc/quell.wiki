@@ -22,6 +22,7 @@ Zing
 
 Types
 * news articles
+* blog content
 * products
 * businesses / companies
 * media such as; videos, images, NFTs, artwork
