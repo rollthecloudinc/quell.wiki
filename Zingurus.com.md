@@ -9,4 +9,4 @@ Initial Architecture: https://github.com/ng-druid/platform/wiki/Twitter-000-Repl
 People can paste in target urls and conversations become categorized roll-up of those posts/zings.
 
 * Target / URL: input text field
-* comment
+* comment: Textarea (KISS)
