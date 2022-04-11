@@ -14,5 +14,5 @@ Zing
   * This could be dynamic - url, video upload, image, document, etc.
 * comment: Textarea (KISS)
 
-Instead of @ just use repeating form, why not w/ auto complete for user.
-Instead of # just use repeating form, why not - input text
+* Instead of @ just use repeating form, why not w/ auto complete for user.
+* Instead of # just use repeating form, why not - input text
