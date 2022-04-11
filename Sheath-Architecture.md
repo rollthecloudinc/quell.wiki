@@ -34,13 +34,15 @@ override props
 
 Styles added in inspector to elements.
 
-- dynamic references including data inputs, and props.
+- dynamic references including data inputs, and props. @todo
 
 # Class
 
 Classes added and removed in insepector.
 
 - dynamic references including data inputs, and props on component. @todo
+- integrate with tail wind somehow to build styles for classes part of lib
+  - this could go for any framework really that is class based.
 
 # Data Input
 
