@@ -5,3 +5,5 @@ Twitter features such as posts (zings) will be distributed across druid extensio
 A zings are typically a conversation about content published on the web to ridicule, make fun of or poke at. In a nutshell the only real purpose people still use sites like twitter these days. A place to laugh and make fun of without remorse all the stupid things that are happening in the world unsrestricted.
 
 Initial Architecture: https://github.com/ng-druid/platform/wiki/Twitter-000-Replacement-Architecture
+
+People can paste in target urls and conversations become categorized roll-up of those posts/zings.
