@@ -32,14 +32,26 @@ override props
 
 Styles added in inspector to elements.
 
+- dynamic references including data inputs, and props.
+
 # Class
 
 Classes added and removed in insepector.
+
+- dynamic references including data inputs, and props on component. @todo
 
 # Data Input
 
 Add data inputs to components.
 
+- access to bridge 
+
 # Data Outputs
 
 Add data output handler bindings.
+
+- access to bridge
+
+# Inline Events ?
+
+Add click handler directly to element and call bridge. Seems usful.
