@@ -7,3 +7,6 @@ A zings are typically a conversation about content published on the web to ridic
 Initial Architecture: https://github.com/ng-druid/platform/wiki/Twitter-000-Replacement-Architecture
 
 People can paste in target urls and conversations become categorized roll-up of those posts/zings.
+
+* Target / URL: input text field
+* comment
