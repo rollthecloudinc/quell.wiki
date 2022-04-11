@@ -12,6 +12,7 @@ Zing
 
 * Target / URL: input text field
   * This could be dynamic - url, video upload, image, document, etc.
+  * nested dynamic form time!
 * comment: Textarea (KISS)
 
 * Instead of @ just use repeating form, why not w/ auto complete for user.
