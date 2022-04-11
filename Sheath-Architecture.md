@@ -1,3 +1,5 @@
+Use the inspector to override classes, styles, inputs, outputs, and events on dom elements. These modifications are saved and restored upon visiting the page again. They are stored separate from the panel page.
+
 Shetah | Sheath ? - I kind of like Shetah
 
 Anyway...
