@@ -1,3 +1,3 @@
-Servers container ship
-Infrastructure damn
-Database 
+* Servers container ship
+* Infrastructure damn
+* Database swamp
