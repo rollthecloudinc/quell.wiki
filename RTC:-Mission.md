@@ -10,6 +10,8 @@ The green web
 
 # Secondary: Relieving Poverty
 
+* Provide education and resources to build climate conscious web sites and apps.
+
 # Community Betterment
 
 * Push for community members to use environment friendly alternative websites.
