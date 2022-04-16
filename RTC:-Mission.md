@@ -2,8 +2,8 @@
 
 # Primary: Environmental Conservation and Advocacy
 
-Reduce global energy consumption by producing energy efficient alternatives to popular apps and websites.
-Spreading awareness that developers can take active role on front-line against harmful technology.
+* Reduce global energy consumption by producing energy efficient alternatives to popular apps and websites.
+* Spreading awareness of harmful technology to the environment and providing education of greener alternatives.
 
 # Secondary: Relieving Poverty
 
