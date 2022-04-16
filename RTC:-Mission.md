@@ -10,5 +10,9 @@ The green web
 
 # Secondary: Relieving Poverty
 
+# Community Betterment
+
+* Push for community members to use environment friendly alternative websites.
+
 
  
