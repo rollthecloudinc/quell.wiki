@@ -5,7 +5,7 @@
 * Cloud education and promotion.
  * Universities
  * Correctional Facilities
- * 0 Cost Accessible educations
+ * 0 Cost Accessible education
    * inperson session
    * online material
    * online session and videos
