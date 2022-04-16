@@ -1,6 +1,6 @@
 RollTheCloud (RTC)
-The green web
-low power web
+* The green web
+* low power web
 
 Move the web forward on low power web experiences.
 
