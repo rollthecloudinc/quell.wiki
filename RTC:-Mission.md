@@ -7,7 +7,7 @@ The green web
 
 * Educate and inspire others to make climate conscious decisions when solving web development problems.
 
-* Inform community members of environment friendly alternative websites and apps.
+* Persuade community to use websites and apps that protect the environment.
 
 
  
