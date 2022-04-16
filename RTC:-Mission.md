@@ -7,7 +7,7 @@ The green web
 
 * Educate to create climate conscious web sites and apps.
 
-* Inform community members of environment friendly alternative websites.
+* Inform community members of environment friendly alternative websites and apps.
 
 
  
