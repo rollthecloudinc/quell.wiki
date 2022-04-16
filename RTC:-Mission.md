@@ -2,7 +2,7 @@
 
 # Environmental Conservation
 
-* Produce low energy efficient websites and apps
+* Reduce global energy consumption by producing energy efficient alternatives to popular apps and websites.
 
 # Relieving Poverty
 
