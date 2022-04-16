@@ -5,7 +5,7 @@ The green web
 
 * Reduce global energy consumption by producing energy efficient alternatives to popular apps and websites.
 
-* Educate to create climate conscious web sites and apps.
+* Educate and inspire others to make climate conscious decisions when solving web development problems.
 
 * Inform community members of environment friendly alternative websites and apps.
 
