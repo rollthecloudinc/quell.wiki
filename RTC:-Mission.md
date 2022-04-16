@@ -7,13 +7,9 @@ The green web
 
 * Reduce global energy consumption by producing energy efficient alternatives to popular apps and websites.
 
-# Secondary: Relieving Poverty
+* Educate to create climate conscious web sites and apps.
 
-* Provide education and resources to build climate conscious web sites and apps.
-
-# Community Betterment
-
-* Push for community members to use environment friendly alternative websites.
+* Inform community members of environment friendly alternative websites.
 
 
  
