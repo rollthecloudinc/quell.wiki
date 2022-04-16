@@ -9,5 +9,6 @@ Move the web forward on low power web experiences.
 
 * Persuade community to use websites and apps that protect the environment.
 
+Move the web forward on low power web experiences.
 
  
