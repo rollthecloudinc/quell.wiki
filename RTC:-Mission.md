@@ -2,6 +2,8 @@
 
 Move the web forward.
 
+Web experiences doing more with less
+
 # Primary: Environmental Conservation and Advocacy
 
 * Reduce global energy consumption by producing energy efficient alternatives to popular apps and websites.
