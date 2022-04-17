@@ -10,7 +10,7 @@ Meet Druid, the CMS that fights the climate crisis. Create secure websites while
 * button = druid git
 * button = druid cloud
 
-RollTheCloud produces low cautious low energy web sites by removing out dated technology.
+RollTheCloud produces environment cautious low energy web sites by removing out dated technology.
 
 * 0 Servers (container ship)
 * 0 Infrastructure (damn)
