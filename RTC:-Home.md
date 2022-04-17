@@ -14,8 +14,8 @@ Meet Druid, the CMS that fights the climate crisis. Create secure websites while
 
 RollTheCloud produces environment cautious low energy web sites by removing out dated technology.
 
-* 0 Servers (container ship)
-* 0 Infrastructure (damn)
-* 0 Databases (swamp)
+* 0 Servers [dirty old disgusting container ship]
+* 0 Infrastructure [brittle damn that can be easily washed away]
+* 0 Databases [disgusting swamp filled dangerous creators]
 
 As83838ux
