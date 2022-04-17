@@ -5,6 +5,8 @@ With RollTheCloud Save time, cost building the web back better to save our plane
 One CMS
 Zero Trust and Zero Servers
 
+[Druid Logo over backdrop of trees on git]
+
 Meet Druid, the CMS that fights the climate crisis. Create secure websites while also securing the environment.
 
 * button = druid git
