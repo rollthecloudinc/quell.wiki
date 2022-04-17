@@ -10,6 +10,6 @@ Each level will have a color leading up to GOLD status.
 1. Begin using druids
 1. Planting druids
 1. Nurturing druids
-1. Multiple Druids
+1. Multiple druids
 1. Advocate of druids
 1. Contributing to ecosystem
