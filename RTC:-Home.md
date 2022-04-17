@@ -25,8 +25,9 @@ Meet Druid, the CMS that fights the climate crisis. Create secure websites while
 * button = druid cloud
 
 # Multiple Sites
+Massive environmental impact
 
-* zingurus.com – The low energy green twitter alternative for those that take action rather than virtue signal
-* classifieds-ui.com
+* zingurus.com – The low energy green twitter alternative
+* classifieds-ui.com – 
 
 As83838ux
