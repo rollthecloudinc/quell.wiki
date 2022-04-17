@@ -4,6 +4,8 @@ Participant in fight to protect climate against irresponsible use of technology.
 
 # Levels
 
+Each level will have a color leading up to GOLD status.
+
 1. Signup
 1. Begin using druids
 1. Planting druids
