@@ -1,7 +1,7 @@
 1. rollthecloud.com
 1. zingurus.com
 1. classifieds-ui.com
-1. Druid Cloud
+1. druid0.com
 
 # RollTheCloud.com
 
@@ -15,6 +15,6 @@ Energy efficient twitter alternative.
 
 Energy efficient classifieds website across multiple categories like real estate, autos, and jobs.
 
-# Druid Cloud
+# Druid0.com
 
 Rapid realization engine to create low energy websites and apps.
