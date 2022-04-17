@@ -29,5 +29,6 @@ Massive impact
 
 * zingurus.com – The low energy green twitter alternative
 * classifieds-ui.com – Classified ads in real estate, autos, jobs, etc. for the preservation evangelist
+* druid cloud – Roll your own and become a war fighter specialist.
 
 As83838ux
