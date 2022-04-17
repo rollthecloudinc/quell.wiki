@@ -16,20 +16,4 @@ Simplification is RollTheClouds weapon for producing environment cautious low en
 * 0 Infrastructure (damn)
 * 0 Databases (swamp)
 
-
-
------
-
-* Servers container ship
-* Infrastructure damn
-* Database swamp
-
-
-
-Initiatives 
-
-* zingurus.com
-* classifieds-ui.com
-* rollthecloud.com
-
 As83838ux
