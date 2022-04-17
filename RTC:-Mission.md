@@ -1,5 +1,5 @@
 # RollTheCloud [RTC]
-Realizing the eco friendly web
+A eco-friendly web
 
 * Reduce global energy consumption by producing energy efficient alternatives to popular apps and websites.
 
