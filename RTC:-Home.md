@@ -7,6 +7,9 @@ With RollTheCloud Save time, cost building the web back better to save our plane
 
 [Email Address Input for Notifications]
 
+# Leave Legacy Behind
+# Save the planet
+
 # One CMS
 Zero Trust and Zero Servers
 
