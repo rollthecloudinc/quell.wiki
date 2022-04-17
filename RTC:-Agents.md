@@ -1,6 +1,6 @@
 # 00D
 
-Champion in fight to protect climate against irresponsible use of technology.
+War fighter protecting climate against irresponsible use of technology.
 
 # Levels
 
