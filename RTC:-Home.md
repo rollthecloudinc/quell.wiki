@@ -1,6 +1,6 @@
 
 
-Become an agent of change to preserve a climate in crisis.
+# Become an agent of change to preserve a climate in crisis.
 
 With RollTheCloud Save time, cost building the web back better to save our planet. Combat technology harmful to the the climate using alternative environmentally cautious software solutions. Become a master technical evangelist spearheading the greener web.
 
@@ -8,7 +8,7 @@ With RollTheCloud Save time, cost building the web back better to save our plane
 
 -----
 
-One CMS
+# One CMS
 Zero Trust and Zero Servers
 
 [Druid Logo over backdrop of trees on git]
