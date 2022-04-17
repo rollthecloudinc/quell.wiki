@@ -28,6 +28,6 @@ Meet Druid, the CMS that fights the climate crisis. Create secure websites while
 Massive impact
 
 * zingurus.com – The low energy green twitter alternative
-* classifieds-ui.com – 
+* classifieds-ui.com – Classified ads in real estate, autos, jobs, etc. for the preservation evangelist
 
 As83838ux
