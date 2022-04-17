@@ -10,22 +10,18 @@ With RollTheCloud Save time, cost building the web back better to save our plane
 # Leave old ways behind
 Save the planet
 
-# One CMS
-Zero Trust and Zero Servers
-
-[Druid Logo over backdrop of trees on git]
-
-Meet Druid, the CMS that fights the climate crisis. Create secure websites while also securing the environment.
-
-* button = druid git
-* button = druid cloud
-
-------------------
-
 RollTheCloud produces environment cautious low energy web sites by removing out dated technology.
 
 * 0 Servers [dirty old disgusting container ship]
 * 0 Infrastructure [brittle damn that can be easily washed away]
 * 0 Databases [disgusting swamp filled with dangerous creators]
+
+# One CMS
+Zero Trust and Zero Servers
+
+Meet Druid, the CMS that fights the climate crisis. Create secure websites while also securing the environment.
+
+* button = druid git
+* button = druid cloud
 
 As83838ux
