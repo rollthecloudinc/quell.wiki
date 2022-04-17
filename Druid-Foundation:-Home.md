@@ -7,6 +7,9 @@ Zero Trust and Zero Servers
 
 Meet Druid, the CMS that fights the climate crisis. Create secure websites while also securing the environment.
 
+button = druid git
+button = druid cloud
+
 * Servers container ship
 * Infrastructure damn
 * Database swamp
