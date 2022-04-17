@@ -1,5 +1,5 @@
 # RollTheCloud [RTC]
-Secured eco-friendly web
+Secured sites and climate
 
 * Reduce global energy consumption by producing energy efficient alternatives to popular apps and websites.
 
