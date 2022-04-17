@@ -10,6 +10,12 @@ Meet Druid, the CMS that fights the climate crisis. Create secure websites while
 * button = druid git
 * button = druid cloud
 
+Druid does away with dated technology replacing it with environment friendly alternatives.
+
+0 Servers (container ship)
+0 Infrastructure (damn)
+0 Databases (swamp)
+
 
 -----
 
