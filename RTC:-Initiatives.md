@@ -20,6 +20,6 @@ Energy efficient twitter alternative.
 
 Energy efficient classifieds website across multiple categories like real estate, autos, and jobs.
 
-# RollWithDruid.com.com
+# RollWithDruid.com
 
 Rapid realization engine to create low energy websites and apps.
