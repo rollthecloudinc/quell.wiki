@@ -1,0 +1,3 @@
+# Allies
+
+# Adversaries
