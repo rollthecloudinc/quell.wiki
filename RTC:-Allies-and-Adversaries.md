@@ -35,6 +35,11 @@ CMSs:
 * Drupal
 * ModX
 
+Frameworks:
+* Laravel
+* Symfony
+* CodeIgniter
+
 Vendors/Services:
 * Shopify
 * Wix
