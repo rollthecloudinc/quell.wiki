@@ -1,3 +1,5 @@
+In the fight against destructive software many enemies exist. Friends become foes as the web is pushed forward for a greener future. We try to make up for the destruction we have caused on the environment by completely re-evaluating web development methodologies and tools.
+
 # Allies
 
 Modern technology stacks well suited for eco-friendly websites and apps. These technologies don't require servers and can run completely in the browser or using server less functions with low start-up cost. Applications should be built with a static first approach using distributed resources limiting servers to a minimum.
