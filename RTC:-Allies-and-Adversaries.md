@@ -7,6 +7,7 @@ Modern technology stacks well suited for eco-friendly websites and apps. These t
 * python
 * HTML
 * CSS
+* Golang
 
 # Adversaries
 
