@@ -44,6 +44,8 @@ Frameworks:
 * Ruby on Rails
 * Doctrine
 * Hibernate
+* ActiveRecord
+* ORM
 
 Vendors/Services:
 * Shopify
