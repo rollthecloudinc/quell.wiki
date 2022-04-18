@@ -1,9 +1,13 @@
 The initial pipeline for moving towards a greener web. 
 
-1. RollTheCloud.com
-1. RollWithZings.com
-1. RollWithClassifieds.com
-1. RollWithDruid.com
+* RollTheCloud.com
+* RollWithZings.com
+* RollWithClassifieds.com
+  * RollWithRealEstate.com
+  * RollWithAutos.com
+  * RollWithApartments.com
+  * RollWithJobs.com
+* RollWithDruid.com
 
 # RollTheCloud.com
 
@@ -15,10 +19,10 @@ Energy efficient twitter alternative.
 
 # RollWithClassifieds.com
 
-1. RollWithRealEstate.com
-1. RollWithAutos.com
-1. RollWithApartments.com
-1. RollWithJobs.com
+* RollWithRealEstate.com
+* RollWithAutos.com
+* RollWithApartments.com
+* RollWithJobs.com
 
 Energy efficient classifieds website across multiple categories like real estate, autos, and jobs.
 
