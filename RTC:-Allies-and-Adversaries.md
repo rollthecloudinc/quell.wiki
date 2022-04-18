@@ -12,7 +12,7 @@ Languages:
 * CSS
 * Golang
 
-Newage CMSs
+Static CMSs:
 * Druid
 * Razden
 
