@@ -42,6 +42,8 @@ Frameworks:
 * .NET
 * Spring
 * Ruby on Rails
+* Doctrine
+* Hibernate
 
 Vendors/Services:
 * Shopify
