@@ -1,5 +1,7 @@
 # Allies
 
+Modern technology stacks well suited for eco-friendly websites and apps. These technologies don't require servers and can run completely in the browser or using server less functions with low start-up cost.
+
 * JavaScript
 * NodeJS
 * python
