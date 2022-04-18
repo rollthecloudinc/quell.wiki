@@ -6,7 +6,7 @@ https://www.conserve-energy-future.com/daily-habits-human-beings-that-killing-en
 
 >> Spending most of our time in front of the TV or any other screen for that matter is a daily human habit that drains the energy out of the device or requires the use of electricity. With almost 11 hours of the day spent before some sort of screen, it increases electricity load.
 
-# Keeping Electronics On
+# Always On Electronics
 
 >> Probably you’d have heard of it thousands of times before but turning off the electronic gadgets when they are not in use does make a difference to the environment. Not only it would help you to reduce your monthly electricity bill but also helps reduce your carbon footprint on the environment.
 
