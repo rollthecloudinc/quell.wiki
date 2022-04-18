@@ -6,7 +6,7 @@ https://www.conserve-energy-future.com/daily-habits-human-beings-that-killing-en
 
 >> Spending most of our time in front of the TV or any other screen for that matter is a daily human habit that drains the energy out of the device or requires the use of electricity. With almost 11 hours of the day spent before some sort of screen, it increases electricity load.
 
-Rather than decreasing usage the websites and apps can be further optimized to have less of a footprint on the environment.
+Rather than decreasing usage the websites and apps can be further optimized to have less of a footprint on the environment. This is one fo the fundamental means to achieving an eco-friendly web.
 
 # Always On Electronics
 
