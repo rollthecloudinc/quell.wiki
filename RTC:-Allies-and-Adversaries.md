@@ -21,7 +21,7 @@ Services:
 
 # Adversaries
 
-The commonality amongst enemy technology is requiring a server to run. Servers must also be one and available. Therefore, any technology that requires a server to run is an enemy of our mission to achieve an eco-friendly web. Also technologies that don't translate well or perform very poorly in the new age server less web but can in theory be used in that context.
+The commonality amongst enemy technology is requiring a server to run. Servers must also be on and available. Therefore, any technology that requires a server to run is an enemy of our mission to achieve an eco-friendly web. Also technologies that don't translate well or perform very poorly in the new age server less web but can in theory be used in that context.
 
 Languages:
 * php
