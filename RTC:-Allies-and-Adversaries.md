@@ -39,6 +39,9 @@ Frameworks:
 * Laravel
 * Symfony
 * CodeIgniter
+* .NET
+* Spring
+* Ruby on Rails
 
 Vendors/Services:
 * Shopify
