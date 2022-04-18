@@ -9,7 +9,5 @@ Spending most of our time in front of the TV or any other screen for that matter
 Probably you’d have heard of it thousands of times before but turning off the electronic gadgets when they are not in use does make a difference to the environment. Not only it would help you to reduce your monthly electricity bill but also helps reduce your carbon footprint on the environment.
 
 1. Online Shopping
-With eCommerce companies expanding their reach every year and technology available on the hand to order items online as and when required, today online shopping has become terrible for the environment in many ways.
-
-Emissions from the trucks carrying items and the plastic wrapping of the items that go to the landfill sites are creating some serious issues that need to be looked into.
+With eCommerce companies expanding their reach every year and technology available on the hand to order items online as and when required, today online shopping has become terrible for the environment in many ways. Emissions from the trucks carrying items and the plastic wrapping of the items that go to the landfill sites are creating some serious issues that need to be looked into.
 
