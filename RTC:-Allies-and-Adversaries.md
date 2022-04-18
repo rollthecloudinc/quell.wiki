@@ -14,7 +14,7 @@ Languages:
 
 Static CMSs:
 * Druid
-* Razden
+* Razden [requires database]
 
 Services:
 * AWS
