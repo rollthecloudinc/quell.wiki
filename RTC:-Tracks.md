@@ -1,4 +1,4 @@
-RollTheCloud has multiple tracks that both coincide with the ultimate vision of a more environmentally friendly web. Those tracks can further be grouped into three primary groups.
+RollTheCloud has multiple tracks that all coincide with the ultimate vision of a more environmentally friendly web. Those tracks can further be grouped into three primary groups.
 
 * druid
 * cloud
