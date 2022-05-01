@@ -4,6 +4,6 @@
 
 # Druid
 
-+ cloud
++ cloud storage
 + zero-trust
 + serverless+
