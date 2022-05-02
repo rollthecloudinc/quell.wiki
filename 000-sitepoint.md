@@ -22,3 +22,5 @@ JavaScript
 Typescript 
 Reactive programming 
 Rx
+
+Cloud can be broken down into many sub topics. Might actually deserve it’s own dedicated forum.
