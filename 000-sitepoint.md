@@ -18,3 +18,7 @@ Cloud
 Aws
 Subtacks
 Azure
+JavaScript
+Typescript 
+Reactive programming 
+Rx
