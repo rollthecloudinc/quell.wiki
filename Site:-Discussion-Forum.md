@@ -10,3 +10,7 @@ This document will discuss the ideas, research, architecture of building a moder
 * notifictions and notifiction supressions to prevent floods
 * banning users
 * managing users --> seperate app probably to be used for everything in ecosystem - higher level than aws cognito
+
+
+forum_post
+forum_category
