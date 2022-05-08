@@ -1,0 +1,1 @@
+https://www.google.com/amp/s/www.computerworld.com/article/3431148/why-data-centres-are-the-new-frontier-in-the-fight-against-climate-change.amp.html
