@@ -28,6 +28,8 @@ Druid does away will this less. Managing ec2 instances, kubernetes clusters its 
 
 >> Evaluate migrating your workload to a PaaS where possible. Typically, PaaS solutions are sized more appropriately for their workload and can run those workloads at a high utilization on their underlying compute resources.
 
+Druid cloud will be a PaaS solution that enables a large ecosystem of independent web experiences to share the same cloud resources. In this way the energy cost of web experiences can be greatly reduced with sacrificing latency, availability, scalability, responsiveness.
+
 >> Consider using auto-scaling or burst capabilities for your compute resources over statically allocating compute resources for maximum capacity at all times. These capabilities allow you to increase and decrease your compute resources based on demand while keeping the utilization high on those compute resources.
 
 >> If you have many logical layers in a physical tier, consider increasing your physical tiers and reorganizing where your logical layers run. The increased physical tiers with a more granular organization of logical layers allows you more flexibility to scale the logical layers independently. This flexibility allows you to keep utilization high on your compute resources and avoid idle logical layers.
