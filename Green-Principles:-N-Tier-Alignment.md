@@ -44,6 +44,8 @@ Optimizing which database you use as well as how the data is stored can reduce t
 
 >> Ensure you are using the best database for interacting with your data set. For example, if you are running many relational queries on your data set, a relational database is better suited and likely more efficient to use than NoSQL database.
 
+Druid does away with draconian clunky relational databases and the inefficient queries closely tied to that architecture at scale.
+
 >> If no single database is designed to handle all the ways you interact with you data set, consider keeping redundant copies of your data in different databases and using each database for the subset of interactions best suited for that database.
 
 >> Consider using index if your database offers it.
