@@ -32,4 +32,6 @@ Druid cloud will be a PaaS solution that enables a large ecosystem of independen
 
 >> Consider using auto-scaling or burst capabilities for your compute resources over statically allocating compute resources for maximum capacity at all times. These capabilities allow you to increase and decrease your compute resources based on demand while keeping the utilization high on those compute resources.
 
+Druid promotes using alternative cloud friendly services. Ideally those that auto scale and/or serverless. Services like Athena are being considered in place of Open Search considering its serverless nature. However, open search that runs on ec2 instances is still a very powerful search solution that is difficult to overlook and still aligns with the green software based its scalability between multiple independent apps.
+
 >> If you have many logical layers in a physical tier, consider increasing your physical tiers and reorganizing where your logical layers run. The increased physical tiers with a more granular organization of logical layers allows you more flexibility to scale the logical layers independently. This flexibility allows you to keep utilization high on your compute resources and avoid idle logical layers.
