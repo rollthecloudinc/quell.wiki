@@ -15,3 +15,5 @@ This is an area that could be improved. In some cases things are cached and othe
 CDN is built into the architecture of druid at both data storage and hosting level. Data is stored in natural form using JSON on a CDN as a flat file. Media assets are also uploaded to a CDN for storage. Lastly, druid web experiences can be deployed as static sites on a CDN.
 
 >> Where possible, reduce the size and optimize your bundles and static assets. Consider using compression and decompression for data you transmit over the network. Compression and decompression is usually takes less overall energy than transmitting uncompressed data over the network.
+
+The original rest api in go compressed s3 json assets. However, this was abandoned when moving completely to in browser communication. I didn't have much luck finding a good client solution to uncompress compressed files fetched directly from s3.
