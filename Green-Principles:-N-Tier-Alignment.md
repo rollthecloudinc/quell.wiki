@@ -24,6 +24,8 @@ Update your workload distribution and compute resources so that you use less res
 
 >> If using virtual machines for compute resources and they have low utilization, consider reducing the size of those virtual machines to increase utilization. Smaller virtual machines with higher utilization usually use less energy than larger virtual machines with lower utilization given the same workload.
 
+Druid does away will this less. Managing ec2 instances, kubernetes clusters its all a massive waste. Instead druid promotes cloud purity without middle men in between. This is one of key methodologies that enables web experiences to be built as light weight as possible. Instead a focus is placed on ui and user experience rather than building middle men to manage data management workflows.
+
 >> Evaluate migrating your workload to a PaaS where possible. Typically, PaaS solutions are sized more appropriately for their workload and can run those workloads at a high utilization on their underlying compute resources.
 
 >> Consider using auto-scaling or burst capabilities for your compute resources over statically allocating compute resources for maximum capacity at all times. These capabilities allow you to increase and decrease your compute resources based on demand while keeping the utilization high on those compute resources.
