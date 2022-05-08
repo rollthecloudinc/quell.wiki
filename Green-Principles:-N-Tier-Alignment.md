@@ -48,8 +48,16 @@ Druid does away with draconian clunky relational databases and the inefficient q
 
 >> If no single database is designed to handle all the ways you interact with you data set, consider keeping redundant copies of your data in different databases and using each database for the subset of interactions best suited for that database.
 
+Druid embraces this philosophy as it relates to leveraging aws cloud in-particular.
+
 >> Consider using index if your database offers it.
+
+No relational databases are currently directly supported unless integrating with custom rest api. However, druid takes a hard stand against relational databases.
 
 >> Consider evaluating and optimizing your queries.
 
+Considerations to follow.
+
 >> Consider using a database cache. In some cases, caching can reduce redundant queries to the database and decrease energy usage by the database, especially for complex or compute-intensive queries.
+
+Considerations to follow.
