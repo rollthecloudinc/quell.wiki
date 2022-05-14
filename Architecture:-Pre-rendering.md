@@ -286,3 +286,9 @@ Command to generate demo pages using route file.
 ```bash
 ng run ipe:prerender --routes-file ./data/demo_routes.txt
 ```
+
+In all external druids the angular cache needs to be cleared before pre-rendering. I think this is because the server is killed at the end of the first initiation but cache thinks its still available. However, this is not happening inside this repo on ipe for some reason. Like the cache is being ignored automtaically here and not on other druids.
+
+```
+rm -rf .angular/cache
+```
