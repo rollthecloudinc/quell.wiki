@@ -60,6 +60,8 @@ Druid embraces this philosophy as it relates to leveraging aws cloud in-particul
 
 No relational databases are currently directly supported unless integrating with custom rest api. However, druid takes a hard stand against relational databases.
 
+Aws aurora is a serverless relational database compatible with MySQL that is worth exploration. This could be combined with app sync to enable secure graph queries in the browser directly.
+
 >> Consider evaluating and optimizing your queries.
 
 Considerations to follow.
