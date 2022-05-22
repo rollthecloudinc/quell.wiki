@@ -14,6 +14,8 @@ Instead of using the aws sdk to fetch panel pages from s3 panel pages can become
 
 This could be taken even further eliminating the request for the panel page json completely. The json could be included as physical typescript files with a static array of all panel pages.
 
+This is probably the most optimal approach. Users will develop pages on dev and promote to prod which kicks of a build and deploy with the panel pages json embedded in the compiled JavaScript.
+
 >> Consider using a CDN to distribute your application's static assets closer to the source of a request. This distribution of assets reduces the distance all requests for static assets has to travel over the network.
 
 CDN is built into the architecture of druid at both data storage and hosting level. Data is stored in natural form using JSON on a CDN as a flat file. Media assets are also uploaded to a CDN for storage. Lastly, druid web experiences can be deployed as static sites on a CDN.
