@@ -7,3 +7,4 @@ In order to achieve this goal content needs to talk about specific features as t
 * forms
 * lists
 * tables
+* data tables
