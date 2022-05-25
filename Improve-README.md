@@ -2,6 +2,8 @@ Engagement activities could be higher. Reevaluate content of main readme for hig
 
 In order to achieve this goal content needs to talk about specific features as they relate directly content publishing of builders rather than perhaps dev. Advanced topics with REST integration can be kept to dev documentation or advanced features. Datasources will be discussed but only on the surface using static data sets rather than remote APIs initially. It may be worth considering how using remote APIs can be made more none developer friendly.
 
+Begin with explaining using demos the building blocks of a druid page.
+
 * html pages
 * markdown pages
 * forms
