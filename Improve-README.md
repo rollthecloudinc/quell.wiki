@@ -2,6 +2,8 @@ Engagement activities could be higher. Reevaluate content of main readme for hig
 
 In order to achieve this goal content needs to talk about specific features as they relate directly content publishing of builders rather than perhaps dev. Advanced topics with REST integration can be kept to dev documentation or advanced features.
 
-* writing html
-* writing markdown
-* 
+* html pages
+* markdown pages
+* forms
+* lists
+* tables
