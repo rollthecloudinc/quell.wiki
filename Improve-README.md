@@ -11,4 +11,4 @@ Begin with explaining how to implement key components of content publishing usin
 * tables
 * data tables
 
-Druid is a new kind of publishing platform that will run on 100% renewable energy by 2025. In addition to running on clean energy additional measures have been taken to significantly reduce energy consumption. Druid achieves this feat via eliminating servers and infrastructure from the web hosting equation.
+Druid is a new kind of publishing platform that will run on 100% renewable energy by 2025. In addition to running on clean energy additional measures have been taken to significantly reduce energy consumption. Druid achieves this feat via eliminating servers and infrastructure from the web hosting equation. In contrast to traditional websites druids run completely in the browser and communicate securely directly with resources in the cloud when necessary.
