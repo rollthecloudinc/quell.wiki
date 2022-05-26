@@ -10,3 +10,5 @@ Begin with explaining how to implement key components of content publishing usin
 * lists
 * tables
 * data tables
+
+Druid is a new kind of publishing platform that will run on 100% renewable energy by 2025. In addition to running on clean energy additional measures have been taken to significantly reduce energy consumption when compared to other well known publishing platforms like Wordpress, Magento, and Drupal.
