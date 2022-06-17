@@ -19,6 +19,6 @@ AWS open search. I don't see a better option.
 
 ## Auth
 
-## AWS Cognito
+AWS Cognito
 
 Exploring alternatives for master auth that provide better integration with other vendors like Okta. Okta also provides discounts for charities which is nice.
