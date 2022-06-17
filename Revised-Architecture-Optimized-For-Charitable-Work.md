@@ -5,6 +5,6 @@
 
 Successful in establishing a continuous deployment pipeline that can be reused for all druids.
 
-* ipe _(demos and regression testing core)_
+* ipe _(demos and regression testing druid core)_
 * rtc _(basic static site guinnia pig)_
 * spearhead _(skeleton/starter druid war chest)_
