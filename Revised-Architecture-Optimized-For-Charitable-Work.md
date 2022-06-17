@@ -1,3 +1,5 @@
+The strategy for Druid and Nte0Web is to reduce the system boundaries of a website or app by removing as much unnecessary resources as possible This results in less energy consumption and reveals more accurate carbon measurement. The more stuff that can be rmeoved the easier it will be to have a true picture of the overall carbon / impact of the environment without resorting to simple flawed, generisized estimations.
+
 ## Hosting
 
 * Preferred: Microsoft Azure Static web apps.
