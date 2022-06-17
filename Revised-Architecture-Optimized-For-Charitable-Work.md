@@ -1,4 +1,6 @@
 ## Hosting
 
 * Preferred: Microsoft Azure Static web apps.
-* Reason: Ease of deployment, flexibility, and grant coverage
+* Reason: renewable energy+offsets, Ease of deployment, flexibility, and grant coverage
+
+Successful in establishing a continuous deployment pipeline that can be reused for all druids.
