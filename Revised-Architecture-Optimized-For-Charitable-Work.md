@@ -8,3 +8,17 @@ Successful in establishing a continuous deployment pipeline that can be reused f
 * ipe _(demos and regression testing druid core)_
 * rtc _(basic static site guinnia pig)_
 * spearhead _(skeleton/starter druid war chest)_
+
+## Storage
+
+At the moment the data structures that make up a renderable page configuration are stored as JSON documents on AWS s3. However, we have learned that there are increasingly more environment friendly solutions to object storage. Potentially even saving directly to the repo on Github rathe then storing separate on a CDN. This would completely eliminate the need for a CDN and AWS except for auth and search.
+
+## Search
+
+AWS open search. I don't see a better option.
+
+## Auth
+
+## AWS Cognito
+
+Exploring alternatives for master auth that provide better integration with other vendors like Okta. Okta also provides discounts for charities which is nice.
