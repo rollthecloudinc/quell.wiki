@@ -10,4 +10,4 @@ An individual web page or partial page on a website. Panel pages are stored as J
 
 ## Datasource
 
-## Crud
+## Crud Adaptor
