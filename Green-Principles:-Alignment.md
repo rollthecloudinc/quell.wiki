@@ -16,7 +16,7 @@ CDN is built into the architecture of druid at both data storage and hosting lev
 
 >> Where possible, reduce the size and optimize your bundles and static assets. Consider using compression and decompression for data you transmit over the network. Compression and decompression is usually takes less overall energy than transmitting uncompressed data over the network.
 
-The original rest api in go compressed s3 json assets. However, this was abandoned when moving completely to in browser communication. I didn't have much luck finding a good client solution to uncompress compressed files fetched directly from s3.
+JSON will be stored gzipped on the cloud and future media optimization made available.
 
 # Increase your compute utilization
 
