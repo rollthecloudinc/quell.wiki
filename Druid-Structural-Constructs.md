@@ -10,6 +10,10 @@ An individual web page or partial page on a website. Panel pages are stored as J
 
 Add HTML and markdown content to a page.
 
+## Form Element
+
+Add element to collect data from user.
+
 ## Datasource
 
 Include dynamic data on a page.
