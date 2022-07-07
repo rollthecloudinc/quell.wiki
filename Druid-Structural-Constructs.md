@@ -24,4 +24,4 @@ Embed external app into web page using module federation.
 
 ## Module Context
 
-Add extension to web page.
+Add extension to web page using module federation.
