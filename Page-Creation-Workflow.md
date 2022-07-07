@@ -1,0 +1,8 @@
+1. Create Page in Editor
+1. Page saved to github repo {sitename}-objects directory /panelpage
+1. New Build kicked off in github repo {sitename}
+1. Build Includes new page as page panelpages2.ts file.
+1. Build generators routes file including new page
+1. Build kicks of pre-render
+1. Build is uploaded to {sitename}-build
+1. Azure site is replaced with new build under {sitename}-build 
