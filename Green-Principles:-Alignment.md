@@ -8,13 +8,7 @@ Reduce the amount of traffic your architecture creates per operation as well as 
 
 >> Consider using caching headers, which allows browser caches and proxy caches to have enough information to confidently cache static assets. Caching static assets at the browser or proxy level allows future requests for those assets to be handled by those caches and reduces network traffic to your application.
 
-This is an area that could be improved. In some cases things are cached and others not. There are some usability concerns with this when it comes to updating panel pages on the fly. Aggressive caching strategies can result in stale content and frustration. The same is true for the automated panel pages and classes json files.
-
-Instead of using the aws sdk to fetch panel pages from s3 panel pages can become part of build included as Angular assets. Once this is done panel page Flat json files would be indirectly cached.
-
-This could be taken even further eliminating the request for the panel page json completely. The json could be included as physical typescript files with a static array of all panel pages.
-
-This is probably the most optimal approach. Users will develop pages on dev and promote to prod which kicks of a build and deploy with the panel pages json embedded in the compiled JavaScript.
+Network traffic is eliminated by compiling page configuration directly into source code as JSON objects during the build process. Frequently changing data sets like those for posts on a social media site can either be updated as part of the app assets or included in a separate repo or CDN.
 
 >> Consider using a CDN to distribute your application's static assets closer to the source of a request. This distribution of assets reduces the distance all requests for static assets has to travel over the network.
 
