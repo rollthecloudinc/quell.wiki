@@ -8,6 +8,12 @@ An individual web page or partial page on a website. Panel pages are stored as J
 
 ## Snippet
 
+Add HTML and markdown content to a page.
+
 ## Datasource
 
+Include dynamic data on a page.
+
 ## Crud Adaptor
+
+Save information collected on a page.
