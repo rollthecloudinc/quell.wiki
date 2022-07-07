@@ -1,5 +1,5 @@
 1. Create Page in Editor
-1. Page saved to github repo {sitename}-objects directory /panelpage
+1. Page saved to github repo {sitename}-objects/dev directory /panelpage
 
 # Dev
 
