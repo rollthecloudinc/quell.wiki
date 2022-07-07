@@ -17,3 +17,11 @@ Include dynamic data on a page.
 ## Crud Adaptor
 
 Save information collected on a page.
+
+## Outside App
+
+Embed external app into web page using module federation.
+
+## Module Context
+
+Add extension to web page.
