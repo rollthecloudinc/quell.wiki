@@ -10,7 +10,7 @@ Technology solutions that go against the grain and make sustainability a central
 
 ## Greenwashing
 
-Call out and identify those that mislead others to thinking they care about the environment.
+Call out and identify those that mislead others into thinking they care about the environment.
 
 ## Green Jobs
 ## Show & Tell
