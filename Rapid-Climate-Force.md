@@ -17,6 +17,9 @@ Call out and identify those that mislead others into thinking they care about th
 Join the fight directly and become involved on the front lines with an organization dedicated to climate.
 
 ## Show & Tell
+
+Strut your stuff inspire others to make their impact on the world and become a climate avenger.
+
 ## NetZero News
 ## Events
 ## Portfolio Growth
