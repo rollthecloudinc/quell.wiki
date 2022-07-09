@@ -43,3 +43,8 @@ Collaborate with others that share the same love for our planet through virtual 
 ## Portfolio Growth
 
 Purse smart investments that are good for your pocket book and the world.
+
+# Architecture
+
+* Landing Page
+  * List most recent post activity
