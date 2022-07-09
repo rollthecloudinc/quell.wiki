@@ -1,7 +1,7 @@
 Categories:
 ## Lower Your Impact
 
-Practices in everyday life that individuals can pursue to reduce their impact on the envrionment.
+Practices in everyday life that individuals can pursue to reduce their impact on the environment.
 
 ## Sustainable Tech
 ## Offsets
