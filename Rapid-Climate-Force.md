@@ -1,6 +1,6 @@
 Categories:
 * Lower Your Impact
-* Technology
+* Sustainable Tech
 * Offsets
 * Greenwashing
 * Green Jobs
