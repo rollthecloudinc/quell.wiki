@@ -1,5 +1,5 @@
 Categories:
-* Green Health
+* Personal
 * Technology
 * Offsets
 * Greenwashing
