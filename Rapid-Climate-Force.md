@@ -8,7 +8,7 @@ Browse by locality, even country, language even perhaps. This will be a global c
 
 Practices in everyday life that individuals can pursue to reduce their impact on the environment.
 
-## Sustainable Tech
+## Climate Tech
 
 Build technology solutions that go against the grain and make sustainability a central focus of their existence.
 
