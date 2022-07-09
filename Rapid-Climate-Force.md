@@ -29,4 +29,7 @@ Strut your stuff inspire others to make their impact on the world and become a c
 Journalism dedicated to promoting and shining light on informative climate change action.
 
 ## Events
+
+Collaborate with others that share the same love for our planet through virtual meet-ups and live events.
+
 ## Portfolio Growth
