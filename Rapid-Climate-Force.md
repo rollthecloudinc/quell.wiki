@@ -26,7 +26,7 @@ Strut your stuff inspire others to make their impact on the world and become a c
 
 ## NetZero News
 
-Journalism dedicated to promoting and shining light on informative climate change action.
+Promote journalism that has 
 
 ## Events
 
