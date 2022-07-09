@@ -5,3 +5,4 @@ Categories:
 * Greenwashing
 * Green Jobs
 * Show & Tell
+* NetZero News
