@@ -54,3 +54,5 @@ Purse smart investments that are good for your pocket book and the world.
   * List of all topics w/ cut-off date - can search archives manually kiss
 * Form to create post under topic
 * Form to respond to post
+
+Private communication between members
