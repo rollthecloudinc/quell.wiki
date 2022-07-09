@@ -47,4 +47,10 @@ Purse smart investments that are good for your pocket book and the world.
 # Architecture
 
 * Landing Page
-  * List most recent post activity
+  * Each Topic as section
+  * Table below of few most recent posts or active/engaging conversations
+  * Button to see full topic page
+* Topic Page
+  * List of all topics w/ cut-off date - can search archives manually kiss
+* Form to create post under topic
+* Form to respond to post
