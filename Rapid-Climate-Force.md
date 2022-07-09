@@ -13,6 +13,9 @@ Technology solutions that go against the grain and make sustainability a central
 Call out and identify those that mislead others into thinking they care about the environment.
 
 ## Green Jobs
+
+Join the fight directly and become involved on the front lines with an organization dedicated to climate.
+
 ## Show & Tell
 ## NetZero News
 ## Events
