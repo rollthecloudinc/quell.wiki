@@ -8,7 +8,7 @@ Practices in everyday life that individuals can pursue to reduce their impact on
 
 ## Sustainable Tech
 
-Technology solutions that go against the grain and make sustainability a central focus of their existence.
+Build technology solutions that go against the grain and make sustainability a central focus of their existence.
 
 ## Offsets
 
