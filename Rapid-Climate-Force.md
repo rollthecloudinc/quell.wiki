@@ -34,7 +34,7 @@ Strut your stuff inspire others to make their impact on the world and become a c
 
 ## Net-Zero News
 
-Go around the global discovering story tellers dedicated to the net zero future.
+Explore the global from the sofa discovering story tellers dedicated to the net zero future.
 
 ## Events
 
