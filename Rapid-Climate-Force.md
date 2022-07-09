@@ -1,5 +1,5 @@
 Categories:
-* Personal
+* Lower Your Impact
 * Technology
 * Offsets
 * Greenwashing
