@@ -6,3 +6,4 @@ Categories:
 * Green Jobs
 * Show & Tell
 * NetZero News
+* Events
