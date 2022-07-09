@@ -25,5 +25,8 @@ Join the fight directly and become involved on the front lines with an organizat
 Strut your stuff inspire others to make their impact on the world and become a climate avenger.
 
 ## NetZero News
+
+Journalism dedicated to promoting and shining light on informative climate change action around the world.
+
 ## Events
 ## Portfolio Growth
