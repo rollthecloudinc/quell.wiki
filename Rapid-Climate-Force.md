@@ -55,5 +55,7 @@ Purse smart investments that are good for your pocket book and the world.
 * Form to create post under topic
 * Form to respond to post
 
-Private communication between members
-Curation w/ legal mumbo jumbo
+---------
+
+* Private communication between members
+* Curation w/ legal mumbo jumbo
