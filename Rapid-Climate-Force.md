@@ -28,7 +28,6 @@ Strut your stuff inspire others to make their impact on the world and become a c
 
 ## NetZero News
 
-Promote journalism that has 
 
 ## Events
 
