@@ -1,3 +1,7 @@
+rapidclimateforce.com
+
+Rapid climate force is a community dedicated to protecting the environment. Providing an open forum to discuss all things related to climate.
+
 ## Lower Your Impact
 
 Practices in everyday life that individuals can pursue to reduce their impact on the environment.
