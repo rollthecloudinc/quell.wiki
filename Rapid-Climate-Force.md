@@ -7,7 +7,11 @@ Practices in everyday life that individuals can pursue to reduce their impact on
 Technology solutions that go against the grain and make sustainability a central focus of their existence.
 
 ## Offsets
+
 ## Greenwashing
+
+Call out and identify those that mislead others to thinking they care about the environment.
+
 ## Green Jobs
 ## Show & Tell
 ## NetZero News
