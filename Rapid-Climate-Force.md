@@ -4,6 +4,8 @@ Rapid climate force is a community dedicated to protecting the environment. Prov
 
 Browse by locality, even country, language even perhaps. This will be a global community. Therefore, translation comes into the picture. Need to determine best way to allow everyone to participate in conversations regardless of spoken language.
 
+This forum will also practice what it preaches running on reduced energy tech solutions and green cloud vendors.
+
 ## Lower Your Impact
 
 Practices in everyday life that individuals can pursue to reduce their impact on the environment.
