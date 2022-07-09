@@ -34,3 +34,5 @@ Strut your stuff inspire others to make their impact on the world and become a c
 Collaborate with others that share the same love for our planet through virtual meet-ups and live events.
 
 ## Portfolio Growth
+
+Purse smart investments that are good for your pocket book and the world.
