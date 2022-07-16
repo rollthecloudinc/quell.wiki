@@ -20,7 +20,7 @@ Build technology solutions that go against the grain and make sustainability a c
 
 ## Carbon Capture
 
-## Offets
+## Offsets
 
 ## Greenwashing
 
