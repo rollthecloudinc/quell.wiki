@@ -18,7 +18,7 @@ Practices in everyday life that individuals can pursue to reduce their impact on
 
 Build technology solutions that go against the grain and make sustainability a central focus of their existence.
 
-## Offsets
+## Carbon Capture
 
 ## Greenwashing
 
