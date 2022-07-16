@@ -20,6 +20,8 @@ Build technology solutions that go against the grain and make sustainability a c
 
 ## Carbon Capture
 
+## Offets
+
 ## Greenwashing
 
 Call out and identify those that mislead others into thinking they care about the environment.
