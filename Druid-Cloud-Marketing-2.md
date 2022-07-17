@@ -18,7 +18,7 @@ Follows the principles of green software engineering. Websites hosted on the Mic
 
 ## Collaborative
 
-All RollTheCloud Inc. projects are publicly available hosted on Github. Druid core is closed for modification but open for extension. Unlimited customizations is made possible by an extension architecture built into core architecture.
+All RollTheCloud Inc. projects are publicly available hosted on Github. Druid core is closed for modification but open for extension. Unlimited customizations is made possible by an extension architecture built into core architecture using cutting edge module federation approach.
 
 ## Polyglot
 
