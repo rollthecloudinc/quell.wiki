@@ -22,4 +22,4 @@ All RollTheCloud Inc. projects are publicly available hosted on Github. Druid co
 
 ## Polyglot
 
-Supports any modern JavaScript framework (angular, react, vue, svelte, etc.)
+Supports any modern JavaScript framework (angular, react, vue, svelte, etc.). Druid core is built on top of the battle tested Angular framework by Google. However, druids can also be used as app shells for micro-frontends created in other mvvm JavaScript frameworks.
