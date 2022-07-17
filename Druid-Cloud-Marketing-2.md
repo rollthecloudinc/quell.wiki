@@ -10,7 +10,7 @@ smart | distributed | colaborative | polygot
 
 ## Smart
 
-Quickly go from prototype to green, environmentally friendly website with low carbon emissions in hours instead of weeks or months.
+Quickly go from prototype to green, environmentally friendly website in hours instead of weeks or months.
 
 ## Distributed
 
