@@ -14,4 +14,8 @@ smart | distributed | colaborative | polygot
 
 ## Collaborative
 
+open source with extension capabilities (open close principle)
+
 ## Polyglot
+
+Supports any modern JavaScript framework (angular, react, vue, svelte, etc.)
