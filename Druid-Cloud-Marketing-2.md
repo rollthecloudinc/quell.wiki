@@ -1,6 +1,6 @@
-# Druid
-# Next generation CMS
-# by RollTheCloud Inc.
+## Druid
+## Next generation CMS
+## by RollTheCloud Inc.
 
 subscribe to updates
 
