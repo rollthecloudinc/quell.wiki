@@ -4,7 +4,7 @@ Built from scratch, based on 15 years of experience developing CMSs. Druid uses 
 
 ## Smart
 
-Quickly go from prototype to green, environmentally friendly website in hours instead of weeks or months. Under the hood rests a sophisticated  design engine arming content creators with code less web publishing tools regardless of requirement complexity.
+Quickly go from prototype to green, environmentally friendly website in hours instead of weeks or months. Under the hood rests a sophisticated  design engine that can easily render pages stored as JSON too modern, sleek web experiences running completely in the browser.
 
 ## Distributed
 
