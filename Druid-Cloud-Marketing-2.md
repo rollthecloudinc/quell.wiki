@@ -10,11 +10,15 @@ smart | distributed | colaborative | polygot
 
 ## Smart
 
+Quickly go from prototype to website in hours instead of weeks or months.
+
 ## Distributed
+
+Follows the principles of green software engineering.
 
 ## Collaborative
 
-open source with extension capabilities (open close principle)
+open source all code hosted on github with extension capabilities (open close principle)
 
 ## Polyglot
 
