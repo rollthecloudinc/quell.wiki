@@ -14,7 +14,7 @@ Quickly go from prototype to green, environmentally friendly website in hours in
 
 ## Distributed
 
-Follows the principles of green software engineering hosted on the Microsoft Azure cloud the cleanest, lowest carbon cloud around.
+Follows the principles of green software engineering. Websites hosted on the Microsoft Azure cloud – the cleanest, lowest carbon cloud around.
 
 ## Collaborative
 
