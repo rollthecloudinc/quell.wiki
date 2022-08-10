@@ -1,0 +1,1 @@
+Explain plugin automation
