@@ -1,0 +1,1 @@
+All spells will typically be some kind of integration. However, not all integrations are created equal. For example, integrating with mongo is different from melisearch. Mini mongo is lower level where as melisearch is higher level. Perhaps vendor or cloud label could be used to differentiate the types. Perhaps there origin. One would be npm the other vendor/cloud/partner. Idk
