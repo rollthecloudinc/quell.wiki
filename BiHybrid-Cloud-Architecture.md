@@ -6,7 +6,7 @@ App Breakdown
 * vertigo = serverless api
 
 ```mermaid
-flowchart BT
+flowchart TB
 browser-->staticwebapps
 staticwebapps-->browser
 pages-->browser
@@ -19,17 +19,18 @@ vertigo-->cognito
 vertigo-->opensearch
 vertigo-->s3
 vertigo-->graphql
+subgraph github
+graphql
+pages
+end
 subgraph azure
 staticwebapps
 end
 subgraph aws
+vertigo
 cognito
 opensearch
 s3
-end
-subgraph github
-graphql
-pages
 end
 ```
 
