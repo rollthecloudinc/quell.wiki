@@ -1,7 +1,7 @@
 ```mermaid
 flowchart TB
 druid-->vertigo
-vertigo-->github
 vertigo-->aws
+vertigo-->github
 vertigo-->azure
 ```
