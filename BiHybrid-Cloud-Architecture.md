@@ -11,6 +11,9 @@ Lines of Communication
 * druid to github is an unsecure line of communication via access to content published through pages sites.
 * vertigo communicates with aws securely using internal credential provider.
 * vertigo communicates with github securely using access token
+* vertigo communicates with azure securely using security token.
+* When required druid communicates with vertigo securely using jwt.
+* User authentication is managed by aws cognito.
 
 ```mermaid
 flowchart TB
