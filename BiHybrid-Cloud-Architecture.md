@@ -11,6 +11,7 @@ browser-->staticwebapps
 staticwebapps-->browser
 browser-->cognito
 browser-->opensearch
+browser-->s3
 browser-->pages
 browser-->vertigo
 vertigo-->cognito
@@ -22,6 +23,7 @@ end
 subgraph aws
 cognito
 opensearch
+s3
 end
 subgraph github
 graphql
