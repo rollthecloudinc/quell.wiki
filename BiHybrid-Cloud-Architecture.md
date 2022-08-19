@@ -1,4 +1,4 @@
-Bidirectional hybrid cloud architecture where neither the client nor server own the relationship to the vendor.
+Bidirectional hybrid cloud architecture where neither the client nor api own the relationship to the vendor.
 
 * duid = browser app
 * vertigo = serverless api
