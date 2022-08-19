@@ -17,10 +17,20 @@ Lines of Communication
 
 ```mermaid
 flowchart TB
-druid-->aws
+druid-->cognito
+druid-->opensearch
 druid-->vertigo
-druid-->github
-vertigo-->aws
+druid-->pages
+vertigo-->cognito
+vertigo-->opensearch
 vertigo-->azure
-vertigo-->github
+vertigo-->graphql
+subgraph aws
+cognito
+opensearch
+end
+subgraph github
+graphql
+pages
+end
 ```
