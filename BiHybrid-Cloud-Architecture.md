@@ -13,6 +13,7 @@ browser-->cognito
 browser-->opensearch
 browser-->s3
 browser-->pages
+pages-->browser
 browser-->vertigo
 vertigo-->cognito
 vertigo-->opensearch
