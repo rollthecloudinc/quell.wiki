@@ -1,7 +1,7 @@
 Bidirectional hybrid cloud architecture where neither the client nor server own the relationship to the vendor.
 
 * duid = browser app
-* verti-go = serverless api
+* vertigo = serverless api
 
 ```mermaid
 flowchart TB
