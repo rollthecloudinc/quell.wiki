@@ -5,9 +5,9 @@ Bidirectional hybrid cloud architecture where neither the app client nor api own
 
 ```mermaid
 flowchart TB
+druid-->aws
 druid-->vertigo
 vertigo-->aws
 vertigo-->azure
 vertigo-->github
-druid-->aws
 ```
