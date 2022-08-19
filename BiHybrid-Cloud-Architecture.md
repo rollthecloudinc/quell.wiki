@@ -3,7 +3,8 @@ Bidirectional hybrid cloud architecture where neither the app client nor api own
 * duid = browser app
 * vertigo = serverless api
 
-druid to aws is a secure line of communication via zero-trust signed requests.
+* druid to aws is a secure line of communication via zero-trust signed requests.
+* druid to github is an unsecure line of communication via access to content published through pages sites.
 
 ```mermaid
 flowchart TB
