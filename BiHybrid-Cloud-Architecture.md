@@ -6,7 +6,7 @@ App Breakdown
 * vertigo = serverless api
 
 ```mermaid
-flowchart TB
+flowchart BT
 browser-->staticwebapps
 staticwebapps-->browser
 pages-->browser
