@@ -16,6 +16,7 @@ browser-->pages
 browser-->vertigo
 vertigo-->cognito
 vertigo-->opensearch
+vertigo-->s3
 vertigo-->graphql
 subgraph azure
 staticwebapps
