@@ -9,4 +9,5 @@ druid-->vertigo
 vertigo-->aws
 vertigo-->azure
 vertigo-->github
+druid-->aws
 ```
