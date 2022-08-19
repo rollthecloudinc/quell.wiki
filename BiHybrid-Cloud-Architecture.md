@@ -17,14 +17,18 @@ Lines of Communication
 
 ```mermaid
 flowchart TB
-druid-->cognito
-druid-->opensearch
-druid-->vertigo
-druid-->pages
+browser-->staticwebapps
+staticwebapps-->browser
+browser-->cognito
+browser-->opensearch
+browser-->pages
+browser-->vertigo
 vertigo-->cognito
 vertigo-->opensearch
-vertigo-->azure
 vertigo-->graphql
+subgraph azure
+staticwebapps
+end
 subgraph aws
 cognito
 opensearch
