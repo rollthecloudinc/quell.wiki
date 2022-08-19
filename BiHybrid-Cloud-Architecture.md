@@ -14,11 +14,11 @@ browser-->cognito
 browser-->opensearch
 browser-->s3
 browser-->pages
-browser-->vertigo
-vertigo-->cognito
-vertigo-->opensearch
-vertigo-->s3
-vertigo-->graphql
+browser-->apigateway
+apigateway-->cognito
+apigateway-->opensearch
+apigateway-->s3
+apigateway-->graphql
 repos-->staticwebapps
 subgraph github
 graphql
@@ -29,7 +29,7 @@ subgraph azure
 staticwebapps
 end
 subgraph aws
-vertigo
+apigateway
 cognito
 opensearch
 s3
