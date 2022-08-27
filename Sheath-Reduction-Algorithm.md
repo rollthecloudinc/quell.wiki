@@ -4,7 +4,7 @@ Sheath arms designers and content creators with the ability to style panel pages
 
 ## Explaination
 
-This page will describe the sheath reduction algorithm and ways to improve accuracy.
+Explaination of sheath reduction algorithm and ways to improve accuracy.
 
 ```typescript
 const path = domElementPath.default(record.target);
