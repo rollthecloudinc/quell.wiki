@@ -40,6 +40,12 @@ The second rebuild of the selector.
 .panel-page .panel-0 .pane-1 .panel-page .panel-0 .pane-0 
 ```
 
+After stripping the root panel page.
+
+```
+.panel-0 .pane-1 .panel-page .panel-0 .pane-0
+```
+
 ```typescript
 if (optimizedSelector.selector.length !== 0) {
   // console.log('after selector', k.slice(optimizedSelector.lastIndex))
