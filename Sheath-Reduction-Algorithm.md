@@ -20,6 +20,17 @@ const optimizedSelector = pieces.reduce((p, c, i) => c.indexOf('.pane-') !== -1 
 
 The path is than converted to an array for each part of the selector separated by a space. An **optimized selector** is generated using only elements that identify as a panel, pane, or nested panel page. All other elements in the path are discarded.
 
+Example of an **unoptimized** RAW path from dom element path.
+
+```
+html > body > app-root > div > div.outlet-wrapper > classifieds-ui-panel-page-router > classifieds-ui-panel-page.panel-page > div.ng-untouched.ng-pristine.ng-valid > classifieds-ui-gridless-layout-renderer > classifieds-ui-gridless-layout > div.layout-wrapper > div.layout-inner > div > div.grid-item-inner > classifieds-ui-render-panel.panel-0.panel.ng-untouched.ng-pristine.ng-valid > div.render-panel.ng-untouched.ng-pristine.ng-valid > classifieds-ui-render-pane.pane-1.pane > div.ng-untouched.ng-dirty.ng-invalid > classifieds-ui-panel-page.panel-page.ng-untouched.ng-dirty.ng-invalid > div.ng-untouched.ng-pristine.ng-valid > classifieds-ui-gridless-layout-renderer > classifieds-ui-gridless-layout > div.layout-wrapper > div.layout-inner > div > div.grid-item-inner > classifieds-ui-render-panel.panel-0.panel.ng-untouched.ng-pristine.ng-valid > div.render-panel.ng-untouched.ng-pristine.ng-valid > classifieds-ui-render-pane.pane-0.pane.flex-1
+```
+
+The split apart path.
+
+<img width="1440" alt="Screen Shot 2022-08-27 at 7 17 15 PM" src="https://user-images.githubusercontent.com/73197190/187051190-506acbfc-a713-457c-997f-2549ffcfd223.png">
+
+
 ```typescript
 if (optimizedSelector.selector.length !== 0) {
   // console.log('after selector', k.slice(optimizedSelector.lastIndex))
