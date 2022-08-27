@@ -19,3 +19,13 @@ const optimizedSelector = pieces.reduce((p, c, i) => c.indexOf('.pane-') !== -1 
 ```
 
 The path is than converted to an array for each part of the selector separated by a space. An **optimized selector** is generated using only elements that identify as a panel, pane, or nested panel page. All other elements in the path are thrown away.
+
+```typescript
+if (optimizedSelector.selector.length !== 0) {
+  // console.log('after selector', k.slice(optimizedSelector.lastIndex))
+  rebuiltSelector = ( optimizedSelector.selector.join(' ') + ' ' + path.slice(optimizedSelector.lastIndex).split('>').join('')).replace(/(\.ng\-[a-zA-Z0-9_-]*)/gm,'');
+  if (rebuiltSelector.indexOf('.panel-page') === 0) {
+    rebuiltSelector = rebuiltSelector.substr(12).trim();
+  }
+}
+```
