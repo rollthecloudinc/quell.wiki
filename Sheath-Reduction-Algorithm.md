@@ -30,6 +30,9 @@ The split apart path.
 
 <img width="1440" alt="Screen Shot 2022-08-27 at 7 17 15 PM" src="https://user-images.githubusercontent.com/73197190/187051190-506acbfc-a713-457c-997f-2549ffcfd223.png">
 
+FIRST phase optimized selector object.
+
+<img width="1434" alt="Screen Shot 2022-08-27 at 7 18 47 PM" src="https://user-images.githubusercontent.com/73197190/187051216-2eae3073-2705-4fdf-a964-5d88d639a585.png">
 
 ```typescript
 if (optimizedSelector.selector.length !== 0) {
