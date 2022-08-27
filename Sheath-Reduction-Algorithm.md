@@ -1,3 +1,9 @@
+## Summary
+
+Sheath arms designers and content creators with the ability to style panel pages directly inside browser dev tools and retain those changes when the page is reloaded.
+
+## Explaination
+
 This page will describe the sheath reduction algorithm and ways to improve accuracy.
 
 ```typescript
