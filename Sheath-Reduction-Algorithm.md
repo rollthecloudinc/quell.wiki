@@ -18,7 +18,7 @@ const pieces = path.split(' ');
 const optimizedSelector = pieces.reduce((p, c, i) => c.indexOf('.pane-') !== -1 || c.indexOf('.panel-') !== -1 ? { selector: [ ...p.selector, c.replace(/^(.*?)(\.pane-|\.panel-page|\.panel-)([0-9]*)(.*?)$/,'$2$3') ], chars: p.chars + c.length, lastIndex: p.chars + i + c.length } : { ...p, chars: p.chars + c.length }, { selector: [], chars: 0, lastIndex: 0 });
 ```
 
-The path is than converted to an array for each part of the selector separated by a space. An **optimized selector** is generated using only elements that identify as a panel, pane, or nested panel page. All other elements in the path are thrown away.
+The path is than converted to an array for each part of the selector separated by a space. An **optimized selector** is generated using only elements that identify as a panel, pane, or nested panel page. All other elements in the path are discarded.
 
 ```typescript
 if (optimizedSelector.selector.length !== 0) {
