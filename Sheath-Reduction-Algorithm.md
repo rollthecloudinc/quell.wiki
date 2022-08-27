@@ -57,3 +57,9 @@ After stripping the root panel page.
 ```
 .panel-0 .pane-1 .panel-page .panel-0 .pane-0
 ```
+
+```typescript
+const selectorValid = isSelectorValid({ selector: rebuiltSelector, document: this.document });
+```
+
+Verify current selector is valid.
