@@ -34,6 +34,12 @@ FIRST phase optimized selector object.
 
 <img width="1434" alt="Screen Shot 2022-08-27 at 7 18 47 PM" src="https://user-images.githubusercontent.com/73197190/187051216-2eae3073-2705-4fdf-a964-5d88d639a585.png">
 
+The second rebuild of the selector.
+
+```
+.panel-page .panel-0 .pane-1 .panel-page .panel-0 .pane-0 
+```
+
 ```typescript
 if (optimizedSelector.selector.length !== 0) {
   // console.log('after selector', k.slice(optimizedSelector.lastIndex))
