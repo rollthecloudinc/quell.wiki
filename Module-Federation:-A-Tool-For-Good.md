@@ -1,5 +1,7 @@
 This document describes the use of wepback 5 module federation to accelerate the feature rich sustainable web. 
 
+https://webpack.js.org/concepts/module-federation/
+
 These demos are built on the back of angular architects module federation articles and experiments.
 
 This is the angular architects workflow designer showcasing module federation with 2 separate modules each with 2 components.
