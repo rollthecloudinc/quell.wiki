@@ -31,4 +31,6 @@ This is the repo with workflow designer adapted for compatibility with our micro
 
 https://github.com/rollthecloudinc/workflow-designer
 
-This all leads to having as many devs working on as many extensions in parallel as we wish without needing to modify core code. Instead devs will build extensions in completely separate repos and deploy those  extensions as GitHub pages websites. Once deployed as a GitHub pages site site builders than load available extensions into the app shell dynamically with no code inside the editor to build modern sustainable web pages at rapid pace. This is the engine that will power our vision of a feature rich, collaborative, inclusive, low energy, low code sustainable suite of websites.
+This all leads to having as many devs working on as many extensions in parallel as we wish without needing to modify core code. Instead devs will build extensions in completely separate repos and deploy those  extensions as GitHub pages websites. Once deployed as a GitHub pages site site builders than load available extensions into the app shell dynamically with no code inside the editor to build modern sustainable web pages at rapid pace. 
+
+This is the engine that powers our vision of a feature rich, collaborative, inclusive, low energy, low code sustainable web.
