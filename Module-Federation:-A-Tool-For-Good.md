@@ -4,6 +4,8 @@ https://webpack.js.org/concepts/module-federation/
 
 The below demos are built on the back of angular architects module federation articles and experiments.
 
+https://www.angulararchitects.io/en/aktuelles/the-microfrontend-revolution-part-2-module-federation-with-angular/
+
 This is the angular architects workflow designer showcasing module federation with 2 separate modules each with 2 components.
 
 https://demo.druidcloud.io/workflow-designer-v2
