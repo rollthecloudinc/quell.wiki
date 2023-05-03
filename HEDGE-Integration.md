@@ -3,3 +3,6 @@ A panel page for data entry will be created when a HEDGE contract/entity is uplo
 Docs will also be created to easily navigate and test each entity/contract within an objects repo. Including a master list of all entities and  detail page with data entry form, extra meta data about entity persistence.
 
 This will be bidirectional to support climate aware console. Users will be able to create json schema / contracts using panel page editor. The panel page created can be uploaded as a contract for data entry integrity.
+
+* contract -> panel page
+* panel page -> contract
