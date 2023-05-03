@@ -1,0 +1,1 @@
+A panel page for data entry will be created when a HEDGE contract/entity is uploaded.
