@@ -1,4 +1,4 @@
-Druid modules enable devs, builders and editors to quickly realize usable, modern web experiences optimised for 0 server, 0 trust, and 0 cost cloud hosting.
+HEDGE _(previously known as druid and quell)_ modules enable devs, builders and editors to quickly realize usable, modern web experiences optimised for 0 server, 0 trust, and 0 cost cloud hosting.
 
 ## Security
 
