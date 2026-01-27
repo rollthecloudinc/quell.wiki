@@ -1,10 +1,3 @@
-Here is a polished, complete GitHub‑wiki–style page you can paste directly into your documentation.  
-It uses neutral formatting (no Markdown tables, no heavy markdown), and stays readable in any viewer.
-
----
-
-# Panel Page Decorators
-
 ## Overview
 
 Panel Page Decorators are special panel pages that act as layout wrappers around other panel pages. They allow you to apply shared structure, navigation, styling, and reusable layout logic across multiple pages without duplicating layout code. A decorator does not represent a standalone page. Instead, it becomes the “outer shell” that wraps a normal panel page when selected by routing and selection rules.
